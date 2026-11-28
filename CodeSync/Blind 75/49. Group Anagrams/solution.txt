@@ -1,25 +1,29 @@
 /*
  * Platform: LeetCode
  * Problem: 49. Group Anagrams
- * URL: https://leetcode.com/problems/group-anagrams/description/
- * Language: Problem List
+ * URL: https://leetcode.com/problems/group-anagrams/description/?envType=study-plan-v2&envId=top-interview-150
+ * Language: Top Interview 150
  * Difficulty: Medium
  * Topics: Array, Hash Table, String, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-06T06:46:49.178Z
+ * Synced: 2026-11-28T18:45:44.176Z
  */
 
 class Solution {
     public List<List<String>> groupAnagrams(String[] strs) {
-     HashMap<String,List<String>>ans=new HashMap<>();
-     for(String s:strs){
-        char ch[]=s.toCharArray();
-        Arrays.sort(ch);
-        String key=String.valueOf(ch);
-        ans.computeIfAbsent(key,k->new ArrayList<>()).add(s);
-     }
-     return new ArrayList<>(ans.values());
-   }
 
+        Map<String, List<String>> map = new HashMap<>();
+
+        for (String str : strs) {
+            char[] arr = str.toCharArray();
+            Arrays.sort(arr);
+
+            String key = new String(arr);
+
+            map.computeIfAbsent(key, k -> new ArrayList<>()).add(str);
+        }
+
+        return new ArrayList<>(map.values());
     }
+}
