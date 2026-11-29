@@ -454,3 +454,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 415 | [Valid Phone Numbers](https://leetcode.com/problems/valid-phone-numbers/) | LeetCode | Easy | 26 Nov 2026 | 11:53 pm |
 | 416 | [Path Exists Between Two Vertices](https://www.geeksforgeeks.org/problems/path-exists/1) | GeeksForGeeks | Easy | 28 Nov 2026 | 12:39 am |
 | 417 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | LeetCode | Medium | 28 Nov 2026 | 02:56 pm |
+| 418 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | LeetCode | Hard | 29 Nov 2026 | 09:44 am |
