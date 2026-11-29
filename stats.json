@@ -1,12 +1,12 @@
 {
-  "totalSolved": 418,
+  "totalSolved": 419,
   "currentStreak": 2,
   "maxStreak": 36,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 148,
-    "medium": 234,
+    "medium": 235,
     "hard": 22,
     "basic": 14
   },
@@ -428,7 +428,8 @@
     "LeetCode_Maximum_Number_of_Items_From_Sale_II": true,
     "LeetCode_Process_Restricted_Friend_Requests": true,
     "LeetCode_Lexicographically_Smallest_Beautiful_String": true,
-    "GeeksForGeeks_Minimum_Edges_Between_Two_Vertices": true
+    "GeeksForGeeks_Minimum_Edges_Between_Two_Vertices": true,
+    "LeetCode_Bulls_and_Cows": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -493,7 +494,7 @@
     "2026-11-25": 2,
     "2026-11-26": 4,
     "2026-11-28": 2,
-    "2026-11-29": 3
+    "2026-11-29": 4
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -911,6 +912,7 @@
     "Maximum Number of Items From Sale II",
     "Process Restricted Friend Requests",
     "Lexicographically Smallest Beautiful String",
-    "Minimum Edges Between Two Vertices"
+    "Minimum Edges Between Two Vertices",
+    "Bulls and Cows"
   ]
 }
