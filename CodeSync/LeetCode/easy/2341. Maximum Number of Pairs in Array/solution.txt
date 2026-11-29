@@ -7,11 +7,11 @@
  * Topics: Array, Hash Table, Counting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T06:57:35.080Z
+ * Synced: 2026-11-29T06:58:29.674Z
  */
 
 class Solution {
     public int[] numberOfPairs(int[] nums) {
-        int freq[]=new 
+        int freq[]=new int[10]
     }
 }
