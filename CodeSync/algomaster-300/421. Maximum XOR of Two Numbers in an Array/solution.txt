@@ -7,10 +7,10 @@
  * Topics: Array, Hash Table, Bit Manipulation, Trie
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T06:08:30.217Z
+ * Synced: 2026-11-29T06:08:41.185Z
  */
 
-int max = 0,mask = 0;
+int max = 0, mask = 0;
 
         for (int bit = 31; bit >= 0; bit--) {
 
@@ -18,10 +18,8 @@ int max = 0,mask = 0;
 
             HashSet<Integer> set = new HashSet<>();
 
-            for (int num : nums) {
-                set.add(num & mask);
-            }
-
+            for (int num : nums) set.add(num & mask);
+            
             int candidate = max | (1 << bit);
 
             for (int prefix : set) {
@@ -33,6 +31,7 @@ int max = 0,mask = 0;
         }
 
     public int findMaximumXOR(int[] nums) {
-
 class Solution {
         return max;
+    }
+}
