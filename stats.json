@@ -1,12 +1,12 @@
 {
-  "totalSolved": 421,
+  "totalSolved": 422,
   "currentStreak": 2,
   "maxStreak": 36,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
     "easy": 148,
-    "medium": 237,
+    "medium": 238,
     "hard": 22,
     "basic": 14
   },
@@ -431,7 +431,8 @@
     "GeeksForGeeks_Minimum_Edges_Between_Two_Vertices": true,
     "LeetCode_Bulls_and_Cows": true,
     "LeetCode_Make_Number_of_Distinct_Characters_Equal": true,
-    "LeetCode_Maximum_XOR_of_Two_Numbers_in_an_Array": true
+    "LeetCode_Maximum_XOR_of_Two_Numbers_in_an_Array": true,
+    "GeeksForGeeks_Geek's_Training": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -496,7 +497,7 @@
     "2026-11-25": 2,
     "2026-11-26": 4,
     "2026-11-28": 2,
-    "2026-11-29": 6
+    "2026-11-29": 7
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -917,6 +918,7 @@
     "Minimum Edges Between Two Vertices",
     "Bulls and Cows",
     "Make Number of Distinct Characters Equal",
-    "Maximum XOR of Two Numbers in an Array"
+    "Maximum XOR of Two Numbers in an Array",
+    "Geek's Training"
   ]
 }
