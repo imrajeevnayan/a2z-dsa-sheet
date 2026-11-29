@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, Counting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T07:00:09.763Z
+ * Synced: 2026-11-29T07:00:15.250Z
  */
 
 class Solution {
@@ -20,5 +20,5 @@ class Solution {
         }
     }
             left+=f%2;
-        return new int[]{}
+        return new int[]{pairs,le}
 }
