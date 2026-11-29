@@ -1,11 +1,11 @@
 {
-  "totalSolved": 417,
+  "totalSolved": 418,
   "currentStreak": 2,
   "maxStreak": 36,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 147,
+    "easy": 148,
     "medium": 234,
     "hard": 22,
     "basic": 14
@@ -427,7 +427,8 @@
     "GeeksForGeeks_Path_Exists_Between_Two_Vertices": true,
     "LeetCode_Maximum_Number_of_Items_From_Sale_II": true,
     "LeetCode_Process_Restricted_Friend_Requests": true,
-    "LeetCode_Lexicographically_Smallest_Beautiful_String": true
+    "LeetCode_Lexicographically_Smallest_Beautiful_String": true,
+    "GeeksForGeeks_Minimum_Edges_Between_Two_Vertices": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -492,7 +493,7 @@
     "2026-11-25": 2,
     "2026-11-26": 4,
     "2026-11-28": 2,
-    "2026-11-29": 2
+    "2026-11-29": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -909,6 +910,7 @@
     "Path Exists Between Two Vertices",
     "Maximum Number of Items From Sale II",
     "Process Restricted Friend Requests",
-    "Lexicographically Smallest Beautiful String"
+    "Lexicographically Smallest Beautiful String",
+    "Minimum Edges Between Two Vertices"
   ]
 }
