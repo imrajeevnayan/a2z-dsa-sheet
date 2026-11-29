@@ -7,31 +7,11 @@
  * Topics: String, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T04:15:52.949Z
+ * Synced: 2026-11-29T04:15:53.262Z
  */
 
 class Solution {
-
-    class DSU {
-        int[] parent;
-        int[] rank;
-
-        DSU(int n) {
-            parent = new int[n];
-            rank = new int[n];
-
-            for (int i = 0; i < n; i++) {
-                parent[i] = i;
-            }
-        }
-
-        int find(int x) {
-            if (parent[x] != x) {
-                parent[x] = find(parent[x]);
-            }
-            return parent[x];
-        }
-
-        void union(int x, int y) {
-            int px = find(x);
-            int py = find(y);
+    public String smallestBeautifulString(String s, int k) {
+        
+    }
+}
