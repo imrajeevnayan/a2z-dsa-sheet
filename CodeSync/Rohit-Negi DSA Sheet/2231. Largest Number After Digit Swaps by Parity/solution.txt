@@ -7,11 +7,32 @@
  * Topics: Sorting, Heap (Priority Queue)
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T04:15:39.105Z
+ * Synced: 2026-11-29T04:15:38.733Z
  */
 
-class Solution {
-    public int largestInteger(int num) {
-        
+int pu = dsu.find(u);
+            int pv = dsu.find(v);
+
+            boolean valid = true;
+
+            for (int[] r : restrictions) {
+
+                int px = dsu.find(r[0]);
+                int py = dsu.find(r[1]);
+
+                if ((px == pu && py == pv) ||
+                    (px == pv && py == pu)) {
+                    valid = false;
+                    break;
+                }
+            }
+
+            if (valid) {
+                dsu.union(u, v);
+                ans[i] = true;
+            }
+        }
+
+        return ans;
     }
 }
