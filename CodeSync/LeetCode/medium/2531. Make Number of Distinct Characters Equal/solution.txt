@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2531. Make Number of Distinct Characters Equal
+ * URL: https://leetcode.com/problems/make-number-of-distinct-characters-equal/description/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Hash Table, String, Counting
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-11-29T06:04:42.789Z
+ */
+
+Input: word1 = "ac", word2 = "b"
+Output: false
+Explanation: Any pair of swaps would yield two distinct characters in the first string, and one in the second string.
