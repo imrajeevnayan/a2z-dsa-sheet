@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 299. Bulls and Cows
- * URL: https://leetcode.com/problems/bulls-and-cows/?envType=problem-list-v2&envId=hash-table
+ * URL: https://leetcode.com/problems/bulls-and-cows/submissions/2205611007/?envType=problem-list-v2&envId=hash-table
  * Language: Hash Table
  * Difficulty: Medium
  * Topics: Hash Table, String, Counting
  * Runtime: 3 ms
- * Memory: N/A
- * Synced: 2026-11-29T06:04:19.916Z
+ * Memory: 42.96 MB
+ * Synced: 2026-11-29T06:07:00.797Z
  */
 
 public String getHint(String secret, String guess) {
@@ -20,6 +20,7 @@ public String getHint(String secret, String guess) {
             int g = guess.charAt(i) - '0';
 
             if (s == g) bulls++;
+
             else {
                 if (count[s] < 0) cows++;
                 if (count[g] > 0) cows++;
@@ -28,7 +29,6 @@ public String getHint(String secret, String guess) {
                 count[g]--;
             }
         }
-
         return bulls + "A" + cows + "B";
     }
 }
