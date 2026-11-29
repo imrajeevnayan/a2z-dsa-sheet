@@ -1,41 +1,43 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: C++ Solution || Easy Approach and Step by Step Explanation
- * URL: https://www.geeksforgeeks.org/problems/range-vowel-count-queries-static/1
- * Language: class Solution { public: vector<int> countVowels(string &s, vector<vector<int>> &queries) { // code here int n = s.size(); int cntVowels = 0; vector<int> vowelsCnt(n, 0); vector<int> result; unordered_set<char> st{'a', 'e', 'i', 'o', 'u'}; for (int i = 0; i < n; ++i) { char ch = s[i]; if (st.find(ch) != st.end()) cntVowels++; vowelsCnt[i] = cntVowels; } for (auto &query : queries) { int l = query[0] - 1, r = query[1]; int rVowels = vowelsCnt[r]; int lVowels = 0; if (l >= 0) lVowels = vowelsCnt[l]; result.push_back(rVowels - lVowels); } return result; } };
+ * URL: https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1
+ * Language: def minEdges(self, adj: list[list[int]], u: int, v: int) -> int: from collections import deque if u == v: return 0 n = len(adj) visited = [False] * n visited[u] = True q = deque([u]) for steps in range(1, n): for _ in range(len(q)): a = q.popleft() for b in adj[a]: if visited[b]: continue visited[b] = True if b == v: return steps q.append(b) return -1
  * Difficulty: Unknown
- * Topics: Expected Complexities, Topic Tags, Prefix Sum, Strings, Related Articles
+ * Topics: Expected Complexities, Company Tags NPCI, Company Tags, NPCI, Topic Tags, Graph, DFS, BFS
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-26T06:59:09.350Z
+ * Synced: 2026-11-29T04:18:35.479Z
  */
 
 class Solution {
-    public ArrayList<Integer> countVowels(String s, int[][] queries) {
-        int n = s.length();
+    public int minEdges(ArrayList<ArrayList<Integer>> adj, int u, int v) {
 
-        int[] prefix = new int[n + 1];
+        int n = adj.size();
 
-        for (int i = 0; i < n; i++) {
-            char ch = s.charAt(i);
+        int[] dist = new int[n];
+        Arrays.fill(dist, -1);
 
-            prefix[i + 1] = prefix[i];
+        Queue<Integer> q = new LinkedList<>();
+        q.offer(u);
+        dist[u] = 0;
 
-            if (ch == 'a' || ch == 'e' || ch == 'i' ||
-                ch == 'o' || ch == 'u') {
-                prefix[i + 1]++;
+        while (!q.isEmpty()) {
+
+            int node = q.poll();
+
+            if (node == v)
+                return dist[node];
+
+            for (int nei : adj.get(node)) {
+
+                if (dist[nei] == -1) {
+                    dist[nei] = dist[node] + 1;
+                    q.offer(nei);
+                }
             }
         }
 
-        ArrayList<Integer> ans = new ArrayList<>();
-
-        for (int[] q : queries) {
-            int l = q[0];
-            int r = q[1];
-
-            ans.add(prefix[r + 1] - prefix[l]);
-        }
-
-        return ans;
+        return -1;
     }
 }
