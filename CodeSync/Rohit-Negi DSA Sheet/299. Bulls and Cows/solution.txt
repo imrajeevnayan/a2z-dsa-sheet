@@ -7,11 +7,10 @@
  * Topics: Hash Table, String, Counting
  * Runtime: 3 ms
  * Memory: N/A
- * Synced: 2026-11-29T06:04:12.413Z
+ * Synced: 2026-11-29T06:04:19.916Z
  */
 
-class Solution {
-    public String getHint(String secret, String guess) {
+public String getHint(String secret, String guess) {
 
         int bulls = 0, cows = 0;
         int[] count = new int[10];
@@ -20,9 +19,8 @@ class Solution {
             int s = secret.charAt(i) - '0';
             int g = guess.charAt(i) - '0';
 
-            if (s == g) {
-                bulls++;
-            } else {
+            if (s == g) bulls++;
+            else {
                 if (count[s] < 0) cows++;
                 if (count[g] > 0) cows++;
 
