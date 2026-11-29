@@ -458,3 +458,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 419 | [Lexicographically Smallest Beautiful String](https://leetcode.com/problems/lexicographically-smallest-beautiful-string/) | LeetCode | Hard | 29 Nov 2026 | 09:46 am |
 | 420 | [Minimum Edges Between Two Vertices](https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1) | GeeksForGeeks | Easy | 29 Nov 2026 | 09:48 am |
 | 421 | [Bulls and Cows](https://leetcode.com/problems/bulls-and-cows/) | LeetCode | Medium | 29 Nov 2026 | 11:34 am |
+| 422 | [Make Number of Distinct Characters Equal](https://leetcode.com/problems/make-number-of-distinct-characters-equal/) | LeetCode | Medium | 29 Nov 2026 | 11:36 am |
