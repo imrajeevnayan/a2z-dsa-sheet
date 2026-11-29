@@ -2,16 +2,16 @@
  * Platform: LeetCode
  * Problem: 2076. Process Restricted Friend Requests
  * URL: https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29
- * Language: Text
+ * Language: Daily Question
  * Difficulty: Hard
  * Topics: Union-Find, Graph Theory
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T04:13:38.496Z
+ * Synced: 2026-11-29T04:13:41.065Z
  */
 
-Input: n = 3, restrictions = [[0,1]], requests = [[0,2],[2,1]]
-Output: [true,false]
-Explanation:
-Request 0: Person 0 and person 2 can be friends, so they become direct friends. 
-Request 1: Person 2 and person 1 cannot be friends since person 0 and person 1 would be indirect friends (1--2--0).
+class Solution {
+    public boolean[] friendRequests(int n, int[][] restrictions, int[][] requests) {
+        
+    }
+}
