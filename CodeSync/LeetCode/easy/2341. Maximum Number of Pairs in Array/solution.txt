@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, Counting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T06:59:41.544Z
+ * Synced: 2026-11-29T06:59:49.841Z
  */
 
 class Solution {
@@ -16,7 +16,8 @@ class Solution {
         int pairs=0,left=0;
         for(int num: nums) freq[num]++;
         for(int f:freq){
-            pairs
+            pairs+=f/2;
         }
     }
+            
 }
