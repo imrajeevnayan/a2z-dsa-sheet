@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, Counting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T06:59:56.509Z
+ * Synced: 2026-11-29T07:00:04.990Z
  */
 
 class Solution {
@@ -19,5 +19,6 @@ class Solution {
             pairs+=f/2;
         }
     }
-            left+=f%
+            left+=f%2;
+        return 
 }
