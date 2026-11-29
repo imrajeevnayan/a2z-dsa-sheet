@@ -461,3 +461,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 422 | [Make Number of Distinct Characters Equal](https://leetcode.com/problems/make-number-of-distinct-characters-equal/) | LeetCode | Medium | 29 Nov 2026 | 11:36 am |
 | 423 | [Maximum XOR of Two Numbers in an Array](https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/) | LeetCode | Medium | 29 Nov 2026 | 11:39 am |
 | 424 | [Geek's Training](https://www.geeksforgeeks.org/problems/geeks-training/1) | GeeksForGeeks | Medium | 29 Nov 2026 | 11:45 am |
+| 425 | [Maximum Number of Pairs in Array](https://leetcode.com/problems/maximum-number-of-pairs-in-array/) | LeetCode | Easy | 29 Nov 2026 | 12:30 pm |
