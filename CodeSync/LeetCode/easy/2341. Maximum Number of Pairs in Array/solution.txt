@@ -7,14 +7,16 @@
  * Topics: Array, Hash Table, Counting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T06:59:27.843Z
+ * Synced: 2026-11-29T06:59:37.567Z
  */
 
 class Solution {
     public int[] numberOfPairs(int[] nums) {
         int freq[]=new int[101];
-    }
         int pairs=0,left=0;
         for(int num: nums) freq[num]++;
-        for(int f:)
+        for(int f:freq){
+            p
+        }
+    }
 }
