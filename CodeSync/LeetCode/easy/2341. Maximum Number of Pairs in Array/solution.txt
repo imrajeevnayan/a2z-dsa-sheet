@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, Counting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T06:59:00.903Z
+ * Synced: 2026-11-29T06:59:03.959Z
  */
 
 class Solution {
@@ -15,5 +15,5 @@ class Solution {
         int freq[]=new int[101];
     }
         int pairs=0,left=0;
-        for(in)
+        for(int num)
 }
