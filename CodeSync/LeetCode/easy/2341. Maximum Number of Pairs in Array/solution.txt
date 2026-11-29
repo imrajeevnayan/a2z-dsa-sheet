@@ -1,17 +1,17 @@
 /*
  * Platform: LeetCode
  * Problem: 2341. Maximum Number of Pairs in Array
- * URL: https://leetcode.com/problems/maximum-number-of-pairs-in-array/description/
+ * URL: https://leetcode.com/problems/maximum-number-of-pairs-in-array/
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Array, Hash Table, Counting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T06:56:09.346Z
+ * Synced: 2026-11-29T06:57:29.360Z
  */
 
 class Solution {
     public int[] numberOfPairs(int[] nums) {
-        
+        i
     }
 }
