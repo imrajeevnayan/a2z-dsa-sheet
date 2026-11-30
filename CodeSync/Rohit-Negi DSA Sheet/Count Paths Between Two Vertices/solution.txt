@@ -1,0 +1,45 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Count Paths Between Two Vertices
+ * URL: https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1
+ * Language: class Solution { int MOD = 1e9 + 7; public: int countPaths(vector<vector<int>> &adj, int u, int v) { // code here int n = adj.size(); vector<int> indegree(n, 0); vector<int> paths(n, 0); paths[v] = 1; vector<int> topo; queue<int> q; for (auto &adjList : adj) { for (int &node : adjList) { indegree[node]++; } } for (int i = 0; i < n; ++i) { if (indegree[i] == 0) q.push(i); } while (!q.empty()) { int node = q.front(); q.pop(); topo.push_back(node); for (int adjNode : adj[node]) { indegree[adjNode]--; if (indegree[adjNode] == 0) q.push(adjNode); } } for (int i = topo.size() - 1; i >= 0; --i) { int node = topo[i]; if (node == v) continue; for (int next : adj[node]) { paths[node] = (paths[next] * 1LL + paths[node] * 1LL) % MOD; } } return paths[u]; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, DFS, Graph, Related Articles, Count Possible Paths Two Vertices
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-11-30T14:39:35.965Z
+ */
+
+class Solution {
+
+    static final int MOD = 1000000007;
+    long[] dp;
+
+    public int countPaths(ArrayList<ArrayList<Integer>> adj, int u, int v) {
+
+        int n = adj.size();
+        dp = new long[n];
+
+        Arrays.fill(dp, -1);
+
+        return (int) dfs(u, v, adj);
+    }
+
+    private long dfs(int node, int target,
+                     ArrayList<ArrayList<Integer>> adj) {
+
+        if (node == target)
+            return 1;
+
+        if (dp[node] != -1)
+            return dp[node];
+
+        long paths = 0;
+
+        for (int next : adj.get(node)) {
+            paths = (paths + dfs(next, target, adj)) % MOD;
+        }
+
+        return dp[node] = paths;
+    }
+}
