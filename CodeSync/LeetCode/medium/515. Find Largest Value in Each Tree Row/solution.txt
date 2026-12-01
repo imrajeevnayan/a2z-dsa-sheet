@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 515. Find Largest Value in Each Tree Row
+ * URL: https://leetcode.com/problems/find-largest-value-in-each-tree-row/description/?envType=problem-list-v2&envId=djtxhcwd
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-01T15:10:46.759Z
+ */
+
+Input: root = [1,3,2,5,3,null,9]
+Output: [1,3,9]
