@@ -466,3 +466,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 427 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode | Medium | 01 Dec 2026 | 11:21 am |
 | 428 | [Maximum XOR After Operations ](https://leetcode.com/problems/maximum-xor-after-operations/) | LeetCode | Medium | 01 Dec 2026 | 11:22 am |
 | 429 | [Number of Digit One](https://leetcode.com/problems/number-of-digit-one/) | LeetCode | Hard | 01 Dec 2026 | 08:38 pm |
+| 430 | [Find Largest Value in Each Tree Row](https://leetcode.com/problems/find-largest-value-in-each-tree-row/) | LeetCode | Medium | 01 Dec 2026 | 08:42 pm |

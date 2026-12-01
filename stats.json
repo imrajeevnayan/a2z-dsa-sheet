@@ -1,12 +1,12 @@
 {
-  "totalSolved": 427,
+  "totalSolved": 428,
   "currentStreak": 4,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-01",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 149,
-    "medium": 241,
+    "medium": 242,
     "hard": 23,
     "basic": 14
   },
@@ -437,7 +437,8 @@
     "LeetCode_Apply_Discount_Every_n_Orders": true,
     "LeetCode_Ugly_Number_III": true,
     "LeetCode_Maximum_XOR_After_Operations_": true,
-    "LeetCode_Number_of_Digit_One": true
+    "LeetCode_Number_of_Digit_One": true,
+    "LeetCode_Find_Largest_Value_in_Each_Tree_Row": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -504,7 +505,7 @@
     "2026-11-28": 2,
     "2026-11-29": 8,
     "2026-11-30": 1,
-    "2026-12-01": 3
+    "2026-12-01": 4
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -931,6 +932,7 @@
     "Apply Discount Every n Orders",
     "Ugly Number III",
     "Maximum XOR After Operations ",
-    "Number of Digit One"
+    "Number of Digit One",
+    "Find Largest Value in Each Tree Row"
   ]
 }
