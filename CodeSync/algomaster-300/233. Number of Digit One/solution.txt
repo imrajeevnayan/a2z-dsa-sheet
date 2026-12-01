@@ -1,14 +1,38 @@
 /*
  * Platform: LeetCode
  * Problem: 233. Number of Digit One
- * URL: https://leetcode.com/problems/number-of-digit-one/description/?envType=problem-list-v2&envId=recursion
- * Language: Text
+ * URL: https://leetcode.com/problems/number-of-digit-one/?envType=problem-list-v2&envId=recursion
+ * Language: Recursion
  * Difficulty: Hard
  * Topics: Math, Dynamic Programming, Recursion
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-01T15:07:30.945Z
+ * Synced: 2026-12-01T15:08:07.113Z
  */
 
-Input: n = 13
-Output: 6
+class Solution {
+    public int countDigitOne(int n) {
+        long factor = 1;
+        long count = 0;
+
+        while (factor <= n) {
+            long higher = n / (factor * 10);
+            long curr = (n / factor) % 10;
+            long lower = n % factor;
+
+            if (curr == 0) {
+                count += higher * factor;
+            } 
+            else if (curr == 1) {
+                count += higher * factor + lower + 1;
+            } 
+            else {
+                count += (higher + 1) * factor;
+            }
+
+            factor *= 10;
+        }
+
+        return (int) count;
+    }
+}
