@@ -1,0 +1,22 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2317. Maximum XOR After Operations
+ * URL: https://leetcode.com/problems/maximum-xor-after-operations/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Array, Math, Bit Manipulation
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-01T05:52:43.534Z
+ */
+
+class Solution {
+    public int maximumXOR(int[] nums) {
+        int ans = 0;
+
+        for (int num : nums) {
+            ans |= num;
+        }=
+        return ans;
+    }
+}
