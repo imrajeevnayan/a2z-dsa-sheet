@@ -1,12 +1,12 @@
 {
-  "totalSolved": 424,
-  "currentStreak": 3,
+  "totalSolved": 425,
+  "currentStreak": 4,
   "maxStreak": 36,
-  "lastSyncDate": "2026-11-30",
+  "lastSyncDate": "2026-12-01",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 149,
-    "medium": 239,
+    "medium": 240,
     "hard": 22,
     "basic": 14
   },
@@ -434,7 +434,8 @@
     "LeetCode_Maximum_XOR_of_Two_Numbers_in_an_Array": true,
     "GeeksForGeeks_Geek's_Training": true,
     "LeetCode_Maximum_Number_of_Pairs_in_Array": true,
-    "LeetCode_Apply_Discount_Every_n_Orders": true
+    "LeetCode_Apply_Discount_Every_n_Orders": true,
+    "LeetCode_Ugly_Number_III": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -500,7 +501,8 @@
     "2026-11-26": 4,
     "2026-11-28": 2,
     "2026-11-29": 8,
-    "2026-11-30": 1
+    "2026-11-30": 1,
+    "2026-12-01": 1
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -924,6 +926,7 @@
     "Maximum XOR of Two Numbers in an Array",
     "Geek's Training",
     "Maximum Number of Pairs in Array",
-    "Apply Discount Every n Orders"
+    "Apply Discount Every n Orders",
+    "Ugly Number III"
   ]
 }

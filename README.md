@@ -463,3 +463,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 424 | [Geek's Training](https://www.geeksforgeeks.org/problems/geeks-training/1) | GeeksForGeeks | Medium | 29 Nov 2026 | 11:45 am |
 | 425 | [Maximum Number of Pairs in Array](https://leetcode.com/problems/maximum-number-of-pairs-in-array/) | LeetCode | Easy | 29 Nov 2026 | 12:30 pm |
 | 426 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | LeetCode | Medium | 30 Nov 2026 | 08:08 pm |
+| 427 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode | Medium | 01 Dec 2026 | 11:21 am |
