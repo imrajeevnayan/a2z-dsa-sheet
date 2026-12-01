@@ -1,0 +1,28 @@
+/*
+ * Platform: LeetCode
+ * Problem: 703. Kth Largest Element in a Stream
+ * URL: https://leetcode.com/problems/kth-largest-element-in-a-stream/description/?envType=problem-list-v2&envId=djtxhcwd
+ * Language: Tree For Placement (Copy-5chyqxsi)
+ * Difficulty: Easy
+ * Topics: Tree, Design, Binary Search Tree, Heap (Priority Queue), Binary Tree, Data Stream
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-01T15:54:51.966Z
+ */
+
+class KthLargest {
+
+    public KthLargest(int k, int[] nums) {
+        
+    }
+    
+    public int add(int val) {
+        
+    }
+}
+
+/**
+ * Your KthLargest object will be instantiated and called as such:
+ * KthLargest obj = new KthLargest(k, nums);
+ * int param_1 = obj.add(val);
+ */
