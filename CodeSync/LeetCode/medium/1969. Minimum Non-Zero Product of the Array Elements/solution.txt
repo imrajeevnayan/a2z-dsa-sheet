@@ -2,15 +2,16 @@
  * Platform: LeetCode
  * Problem: 1969. Minimum Non-Zero Product of the Array Elements
  * URL: https://leetcode.com/problems/minimum-non-zero-product-of-the-array-elements/description/?envType=problem-list-v2&envId=recursion
- * Language: Text
+ * Language: Recursion
  * Difficulty: Medium
  * Topics: Math, Greedy, Recursion
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-01T15:08:54.757Z
+ * Synced: 2026-12-01T15:08:57.795Z
  */
 
-Input: p = 1
-Output: 1
-Explanation: nums = [1].
-There is only one element, so the product equals that element.
+class Solution {
+    public int minNonZeroProduct(int p) {
+        
+    }
+}
