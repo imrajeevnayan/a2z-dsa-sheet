@@ -7,7 +7,7 @@
  * Topics: Array, Math, Bit Manipulation
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-01T05:52:43.534Z
+ * Synced: 2026-12-01T05:52:44.306Z
  */
 
 class Solution {
@@ -16,7 +16,7 @@ class Solution {
 
         for (int num : nums) {
             ans |= num;
-        }=
+        }
         return ans;
     }
 }
