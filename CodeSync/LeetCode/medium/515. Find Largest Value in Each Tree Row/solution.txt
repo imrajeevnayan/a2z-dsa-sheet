@@ -7,7 +7,7 @@
  * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-01T15:12:05.962Z
+ * Synced: 2026-12-01T15:12:08.607Z
  */
 
 queue.offer(root);
@@ -31,8 +31,8 @@ queue.offer(root);
     public List<Integer> largestValues(TreeNode root) {
         List<Integer> result = new ArrayList<>();
 class Solution {
-            
             }
-
             result.add(max);
         }
+
+        return result;
