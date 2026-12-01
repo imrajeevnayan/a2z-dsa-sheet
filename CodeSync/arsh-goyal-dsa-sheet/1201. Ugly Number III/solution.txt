@@ -1,17 +1,38 @@
 /*
  * Platform: LeetCode
  * Problem: 1201. Ugly Number III
- * URL: https://leetcode.com/problems/ugly-number-iii/description/?envType=problem-list-v2&envId=binary-search
- * Language: Binary Search
+ * URL: https://leetcode.com/problems/ugly-number-iii/?envType=daily-question&envId=2026-12-01
+ * Language: Daily Question
  * Difficulty: Medium
  * Topics: Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-13T18:58:54.735Z
+ * Synced: 2026-12-01T05:51:28.115Z
  */
 
-class Solution {
-    public int nthUglyNumber(int n, int a, int b, int c) {
-        
+mid / ac +
+                    mid / abc;
+
+            if (count >= n) {
+                right = mid;
+            } else {
+                left = mid + 1;
+            }
+        }
+
+        return (int) left;
+    }
+
+    private long gcd(long x, long y) {
+        while (y != 0) {
+            long temp = x % y;
+            x = y;
+            y = temp;
+        }
+        return x;
+    }
+
+    private long lcm(long x, long y) {
+        return x / gcd(x, y) * y;
     }
 }
