@@ -7,7 +7,7 @@
  * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-01T15:11:49.911Z
+ * Synced: 2026-12-01T15:11:57.279Z
  */
 
 queue.offer(root);
@@ -21,9 +21,8 @@ queue.offer(root);
 
                 max = Math.max(max, node.val);
 
-                if (node.left != null) {
-                    queue.offer(node.left);
-                }
+                if (node.left != null) { queue.offer(node.left);
+                
 
                 if (node.right != null) {
                     queue.offer(node.right);
