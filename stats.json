@@ -1,13 +1,13 @@
 {
-  "totalSolved": 426,
+  "totalSolved": 427,
   "currentStreak": 4,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-01",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 149,
     "medium": 241,
-    "hard": 22,
+    "hard": 23,
     "basic": 14
   },
   "syncedProblems": {
@@ -436,7 +436,8 @@
     "LeetCode_Maximum_Number_of_Pairs_in_Array": true,
     "LeetCode_Apply_Discount_Every_n_Orders": true,
     "LeetCode_Ugly_Number_III": true,
-    "LeetCode_Maximum_XOR_After_Operations_": true
+    "LeetCode_Maximum_XOR_After_Operations_": true,
+    "LeetCode_Number_of_Digit_One": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -503,7 +504,7 @@
     "2026-11-28": 2,
     "2026-11-29": 8,
     "2026-11-30": 1,
-    "2026-12-01": 2
+    "2026-12-01": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -929,6 +930,7 @@
     "Maximum Number of Pairs in Array",
     "Apply Discount Every n Orders",
     "Ugly Number III",
-    "Maximum XOR After Operations "
+    "Maximum XOR After Operations ",
+    "Number of Digit One"
   ]
 }
