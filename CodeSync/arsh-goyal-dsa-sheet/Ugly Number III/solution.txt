@@ -1,0 +1,13 @@
+/*
+ * Platform: LeetCode
+ * Problem: Ugly Number III
+ * URL: https://leetcode.com/problems/ugly-number-iii/solutions/8630298/test-by-lj_castle-wvet/
+ * Language: Problem List
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-01T05:50:54.073Z
+ */
+
+class Solution {
