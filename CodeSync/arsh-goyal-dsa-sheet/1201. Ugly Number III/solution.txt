@@ -5,9 +5,9 @@
  * Language: Daily Question
  * Difficulty: Medium
  * Topics: Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-01T05:51:28.115Z
+ * Synced: 2026-12-01T05:51:41.426Z
  */
 
 mid / ac +
@@ -15,6 +15,13 @@ mid / ac +
 
             if (count >= n) {
                 right = mid;
+                    mid / bc -
+                    mid / ab -
+                    mid / b +
+                    mid / c -
+            long count =
+                    mid / a +
+
             } else {
                 left = mid + 1;
             }
@@ -27,12 +34,5 @@ mid / ac +
         while (y != 0) {
             long temp = x % y;
             x = y;
-            y = temp;
-        }
-        return x;
-    }
-
-    private long lcm(long x, long y) {
-        return x / gcd(x, y) * y;
-    }
-}
+            long mid = left + (right - left) / 2;
+        while (left < right) {
