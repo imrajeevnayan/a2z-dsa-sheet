@@ -7,19 +7,18 @@
  * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-01T15:46:39.220Z
+ * Synced: 2026-12-01T15:46:49.650Z
  */
 
 class Solution {
     public int sumOfLeftLeaves(TreeNode root) {
         if(root==null)return 0;
-        int sum=0
-        if(root.left!=null && root.left.left==null && root.left.right==null){
-            sum+=root.left.val;
-        }
+        int sum=0;
+        if(root.left!=null && root.left.left==null && root.left.right==null){sum+=root.left.val;
+        
         sum+=sumOfLeftLeaves(root.left);
         sum+=sumOfLeftLeaves(root.right);
         return sum;
     }
-        ;
+
 }
