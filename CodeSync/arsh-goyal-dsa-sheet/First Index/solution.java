@@ -7,8 +7,10 @@
  * Topics: Programming, Binary Search, Description, Discussion, Submissions, Hints, Request X Chocolates 38 Minutes Easy Asked in:, Excel Column Title Easy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T09:18:47.876Z
+ * Synced: 2026-12-02T09:18:48.177Z
  */
 
-A : [ 9, 1 ]
-  B : [ 7, 10, 3 ]
+public class Solution {
+    public ArrayList<Integer> solve(ArrayList<Integer> A, ArrayList<Integer> B) {
+    }
+}
