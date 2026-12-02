@@ -480,3 +480,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 441 | [Insertion at Position in Circular Linked List](https://www.geeksforgeeks.org/problems/insertion-at-specific-position-in-circular-linked-list/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 09:02 pm |
 | 442 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | LeetCode | Easy | 02 Dec 2026 | 11:15 pm |
 | 443 | [Check if a Parentheses String Can Be Valid](https://leetcode.com/problems/check-if-a-parentheses-string-can-be-valid/) | LeetCode | Medium | 02 Dec 2026 | 11:17 pm |
+| 444 | [Check for Subsequence](https://www.geeksforgeeks.org/problems/given-two-strings-find-if-first-string-is-a-subsequence-of-second/1?utm=codolio) | GeeksForGeeks | Easy | 02 Dec 2026 | 11:19 pm |
