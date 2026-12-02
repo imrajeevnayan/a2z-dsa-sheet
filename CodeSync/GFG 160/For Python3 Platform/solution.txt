@@ -1,29 +1,19 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: For Python3 Platform
- * URL: https://www.geeksforgeeks.org/problems/deletion-at-the-end-of-a-linked-list/1
- * Language: ''' class Node: def __init__(self, data): self.data = data self.next = None ''' class Solution: def removeLastNode(self, head): temp = head pre = head if(head.next is None): return None while(temp.next is not None): pre = temp temp = temp.next pre.next = None return head
+ * URL: https://www.geeksforgeeks.org/problems/linked-list-insertion-at-beginning/1
+ * Language: /* class Node { public: int data; Node *next; Node(int x) { data = x; next = NULL; } }; */ class Solution { public: Node *insertAtFront(Node *head, int x) { // Code here Node *newNode = new Node(x); if(!head){ head=newNode; newNode->next=nullptr; return head; } newNode->next=head; head=newNode; return head; } };
  * Difficulty: Unknown
- * Topics: Expected Complexities, Topic Tags, Linked List, Related Articles, Remove Last Node Of The Linked List
+ * Topics: Expected Complexities, Topic Tags, Linked List, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-05T17:38:27.036Z
+ * Synced: 2026-12-02T14:59:22.709Z
  */
 
 class Solution {
-    public Node removeLastNode(Node head) {
-        // Edge case: empty list ya single node
-        if (head == null || head.next == null) return null;
-
-        // Second last node tak jaao
-        Node curr = head;
-        while (curr.next.next != null) {
-            curr = curr.next;
-        }
-
-        // Last node ko unlink karo
-        curr.next = null;
-
-        return head;
+    public Node insertAtFront(Node head, int x) {
+        Node newNode = new Node(x);
+        newNode.next = head;
+        return newNode;
     }
 }
