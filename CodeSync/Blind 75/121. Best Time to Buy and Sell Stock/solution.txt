@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 121. Best Time to Buy and Sell Stock
- * URL: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/?envType=problem-list-v2&envId=dwgzxnyj
+ * URL: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/?envType=study-plan-v2&envId=top-interview-150
  * Language: Text
  * Difficulty: Easy
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-07T08:26:47.984Z
+ * Synced: 2026-12-02T15:27:49.804Z
  */
 
 Input: prices = [7,1,5,3,6,4]
