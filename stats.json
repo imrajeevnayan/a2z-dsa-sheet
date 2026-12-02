@@ -1,12 +1,12 @@
 {
-  "totalSolved": 437,
+  "totalSolved": 438,
   "currentStreak": 5,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-02",
-  "todayCount": 7,
+  "todayCount": 8,
   "difficultyCounts": {
     "easy": 156,
-    "medium": 244,
+    "medium": 245,
     "hard": 23,
     "basic": 14
   },
@@ -447,7 +447,8 @@
     "GeeksForGeeks_Second_Most_Frequent_Word": true,
     "GeeksForGeeks_Numbers_Containing_1,_2_and_3": true,
     "GeeksForGeeks_Linked_List_Insertion_At_Beginning": true,
-    "GeeksForGeeks_Merge_Lists_Alternatingly": true
+    "GeeksForGeeks_Merge_Lists_Alternatingly": true,
+    "LeetCode_Sum_of_Beauty_in_the_Array": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -515,7 +516,7 @@
     "2026-11-29": 8,
     "2026-11-30": 1,
     "2026-12-01": 6,
-    "2026-12-02": 7
+    "2026-12-02": 8
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -952,6 +953,7 @@
     "Second Most Frequent Word",
     "Numbers Containing 1, 2 and 3",
     "Linked List Insertion At Beginning",
-    "Merge Lists Alternatingly"
+    "Merge Lists Alternatingly",
+    "Sum of Beauty in the Array"
   ]
 }
