@@ -7,20 +7,23 @@
  * Topics: Expected Complexities, Company Tags AmazonAdobe, Company Tags, Amazon, Adobe, Topic Tags, Hash, Strings
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T09:41:22.137Z
+ * Synced: 2026-12-02T09:41:56.670Z
  */
+
+import java.util.*;
 
 class Solution {
     String firstRepChar(String s) {
 
-        boolean[] seen = new boolean[26];
+        HashMap<Character, Integer> map = new HashMap<>();
 
         for (char ch : s.toCharArray()) {
 
-            if (seen[ch - 'a']) return String.valueOf(ch);
-            
+            map.put(ch, map.getOrDefault(ch, 0) + 1);
 
-            seen[ch - 'a'] = true;
+            if (map.get(ch) == 2) {
+                return String.valueOf(ch);
+            }
         }
 
         return "-1";
