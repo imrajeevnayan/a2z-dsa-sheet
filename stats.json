@@ -1,12 +1,12 @@
 {
-  "totalSolved": 443,
+  "totalSolved": 444,
   "currentStreak": 6,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-03",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 159,
-    "medium": 247,
+    "medium": 248,
     "hard": 23,
     "basic": 14
   },
@@ -453,7 +453,8 @@
     "LeetCode_Search_Insert_Position": true,
     "LeetCode_Check_if_a_Parentheses_String_Can_Be_Valid": true,
     "GeeksForGeeks_Check_for_Subsequence": true,
-    "LeetCode_Find_Two_Non-overlapping_Sub-arrays_Each_With_Target_Sum": true
+    "LeetCode_Find_Two_Non-overlapping_Sub-arrays_Each_With_Target_Sum": true,
+    "GeeksForGeeks_K_Sized_Subarray_Maximum": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -522,7 +523,7 @@
     "2026-11-30": 1,
     "2026-12-01": 6,
     "2026-12-02": 12,
-    "2026-12-03": 1
+    "2026-12-03": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -965,6 +966,7 @@
     "Search Insert Position",
     "Check if a Parentheses String Can Be Valid",
     "Check for Subsequence",
-    "Find Two Non-overlapping Sub-arrays Each With Target Sum"
+    "Find Two Non-overlapping Sub-arrays Each With Target Sum",
+    "K Sized Subarray Maximum"
   ]
 }
