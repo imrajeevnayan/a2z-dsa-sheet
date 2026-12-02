@@ -2,15 +2,16 @@
  * Platform: LeetCode
  * Problem: 2012. Sum of Beauty in the Array
  * URL: https://leetcode.com/problems/sum-of-beauty-in-the-array/description/
- * Language: Text
+ * Language: Problem List
  * Difficulty: Medium
  * Topics: Array
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T15:28:45.706Z
+ * Synced: 2026-12-02T15:28:48.179Z
  */
 
-Input: nums = [1,2,3]
-Output: 2
-Explanation: For each index i in the range 1 <= i <= 1:
-- The beauty of nums[1] equals 2.
+class Solution {
+    public int sumOfBeauties(int[] nums) {
+        
+    }
+}
