@@ -7,16 +7,13 @@
  * Topics: Expected Complexities, Company Tags AmazonGoldman Sachs, Company Tags, Amazon, Goldman Sachs, Topic Tags, Hash, Strings
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T09:44:00.544Z
+ * Synced: 2026-12-02T09:44:10.165Z
  */
-
-import java.util.*;
 
 class Solution {
     public int secFrequent(String[] arr) {
 
-        if (arr == null || arr.length == 0)
-            return -1;
+        if (arr == null || arr.length == 0)return -1;
 
         HashMap<String, Integer> map = new HashMap<>();
 
