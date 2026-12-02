@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Company Tags AmazonAdobe, Company Tags, Amazon, Adobe, Topic Tags, Hash, Strings
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T09:42:07.072Z
+ * Synced: 2026-12-02T09:42:14.637Z
  */
 
 class Solution {
@@ -16,14 +16,10 @@ class Solution {
         HashMap<Character, Integer> map = new HashMap<>();
 
         for (char ch : s.toCharArray()) {
-
             map.put(ch, map.getOrDefault(ch, 0) + 1);
-
-            if (map.get(ch) == 2) {
-        return String.valueOf(ch);
+            if (map.get(ch) == 2) return String.valueOf(ch);
             
         }
-
         return "-1";
     }
 }
