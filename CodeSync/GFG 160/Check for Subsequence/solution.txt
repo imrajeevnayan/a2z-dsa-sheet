@@ -1,0 +1,22 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Check for Subsequence
+ * URL: https://www.geeksforgeeks.org/problems/given-two-strings-find-if-first-string-is-a-subsequence-of-second/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags AccoliteAmazonTescoZoho, Company Tags, Accolite, Amazon, Tesco, Zoho, Topic Tags
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-02T17:48:59.670Z
+ */
+
+class Solution {
+    public boolean isSubSeq(String s1, String s2) {
+        int i=0,j=0;
+        while(i < s1.length() && j<s2.length()){
+            if(s1.charAt(i)==s2.charAt(j))i++;
+            j++;
+        }
+        return i==s1.length();
+    }
+}
