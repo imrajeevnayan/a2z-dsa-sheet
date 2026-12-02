@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Company Tags AmazonAdobe, Company Tags, Amazon, Adobe, Topic Tags, Hash, Strings
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T09:41:12.650Z
+ * Synced: 2026-12-02T09:41:22.137Z
  */
 
 class Solution {
@@ -17,9 +17,8 @@ class Solution {
 
         for (char ch : s.toCharArray()) {
 
-            if (seen[ch - 'a']) {
-                return String.valueOf(ch);
-            }
+            if (seen[ch - 'a']) return String.valueOf(ch);
+            
 
             seen[ch - 'a'] = true;
         }
