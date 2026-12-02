@@ -7,23 +7,10 @@
  * Topics: Programming, Binary Search, Description, Discussion, Submissions, Hints, First Index 20 Minutes Very Easy Asked in:, Request X Chocolates 38 Minutes Easy Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T09:17:55.799Z
+ * Synced: 2026-12-02T09:18:42.086Z
  */
 
-currSum = len;
-
-                if (usedPainters > painters) {
-                    return false;
-                }
-            }
-        }
-
-        return true;
-    }
-
-    public int paint(int A, int B, ArrayList<Integer> C) {
-
-        long low = 0;
+long low = 0;
         long high = 0;
 
         for (int len : C) {
@@ -39,14 +26,14 @@ currSum = len;
 
             if (canPaint(C, A, mid)) {
                 ans = mid;
-                usedPainters++;
+                high = mid - 1;
             } else {
-            if (currSum + len <= maxLen) {
-                currSum += len;
+                low = mid + 1;
+            }
+        }
 
-        for (int len : boards) {
+        long MOD = 10000003L;
 
-        long currSum = 0;
-        int usedPainters = 1;
-
-    private boolean canPaint(ArrayList<Integer> boards, int painters, long maxLen) {
+        return (int)((ans % MOD) * (B % MOD) % MOD);
+    }
+}
