@@ -472,3 +472,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 433 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode | Medium | 02 Dec 2026 | 12:30 pm |
 | 434 | [Bipartite Graph](https://www.geeksforgeeks.org/problems/bipartite-graph/1) | GeeksForGeeks | Medium | 02 Dec 2026 | 12:31 pm |
 | 435 | [First Repeated Character](https://www.geeksforgeeks.org/problems/find-first-repeated-character4108/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 03:11 pm |
+| 436 | [Second Most Frequent Word](https://www.geeksforgeeks.org/problems/second-most-repeated-string-in-a-sequence0534/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 03:14 pm |
