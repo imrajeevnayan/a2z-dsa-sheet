@@ -1,0 +1,24 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Frequency in Linked List
+ * URL: https://www.geeksforgeeks.org/problems/occurence-of-an-integer-in-a-linked-list/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Linked List, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-02T14:58:09.412Z
+ */
+
+class Solution {
+    public int count(Node head, int key) {
+        int count = 0;
+        Node curr = head;
+    
+        while (curr != null) {
+          if (curr.data == key) count++;
+          curr = curr.next;
+         }
+        return count;
+    }
+}
