@@ -1,0 +1,18 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: First Repeated Character
+ * URL: https://www.geeksforgeeks.org/problems/find-first-repeated-character4108/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags AmazonAdobe, Company Tags, Amazon, Adobe, Topic Tags, Hash, Strings
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-02T09:40:39.769Z
+ */
+
+class Solution {
+    String firstRepChar(String s) {
+        // code here
+        
+    }
+}
