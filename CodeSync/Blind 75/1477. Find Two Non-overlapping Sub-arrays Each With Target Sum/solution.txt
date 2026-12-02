@@ -1,15 +1,38 @@
 /*
  * Platform: LeetCode
  * Problem: 1477. Find Two Non-overlapping Sub-arrays Each With Target Sum
- * URL: https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/description/
- * Language: Text
+ * URL: https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/
+ * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Hash Table, Binary Search, Dynamic Programming, Sliding Window
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T19:45:21.619Z
+ * Synced: 2026-12-02T19:46:32.586Z
  */
 
-Input: arr = [3,2,2,4,3], target = 3
-Output: 2
-Explanation: Only two sub-arrays have sum = 3 ([3] and [3]). The sum of their lengths is 2.
+int ans = INF;
+
+        for (int right = 0; right < n; right++) {
+            sum += arr[right];
+
+            while (sum > target) {
+                sum -= arr[left++];
+            }
+
+            if (sum == target) {
+                int len = right - left + 1;
+
+                // Combine with a previous non-overlapping subarray
+                if (left > 0 && best[left - 1] != INF) {
+                    ans = Math.min(ans, len + best[left - 1]);
+                }
+
+                minLen = Math.min(minLen, len);
+            }
+
+            best[right] = minLen;
+        }
+
+        return ans == INF ? -1 : ans;
+    }
+}
