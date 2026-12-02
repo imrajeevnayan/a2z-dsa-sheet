@@ -471,3 +471,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 432 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | LeetCode | Easy | 01 Dec 2026 | 09:25 pm |
 | 433 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode | Medium | 02 Dec 2026 | 12:30 pm |
 | 434 | [Bipartite Graph](https://www.geeksforgeeks.org/problems/bipartite-graph/1) | GeeksForGeeks | Medium | 02 Dec 2026 | 12:31 pm |
+| 435 | [First Repeated Character](https://www.geeksforgeeks.org/problems/find-first-repeated-character4108/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 03:11 pm |
