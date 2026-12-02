@@ -475,3 +475,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 436 | [Second Most Frequent Word](https://www.geeksforgeeks.org/problems/second-most-repeated-string-in-a-sequence0534/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 03:14 pm |
 | 437 | [Numbers Containing 1, 2 and 3](https://www.geeksforgeeks.org/problems/numbers-containing-1-2-and-32555/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 03:21 pm |
 | 438 | [Linked List Insertion At Beginning](https://www.geeksforgeeks.org/problems/linked-list-insertion-at-beginning/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 08:29 pm |
+| 439 | [Merge Lists Alternatingly](https://www.geeksforgeeks.org/problems/merge-list-alternatingly/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 08:30 pm |
