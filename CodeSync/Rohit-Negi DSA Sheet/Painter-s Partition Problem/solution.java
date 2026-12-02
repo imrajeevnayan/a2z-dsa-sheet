@@ -7,10 +7,9 @@
  * Topics: Programming, Binary Search, Description, Discussion, Submissions, Hints, First Index 20 Minutes Very Easy Asked in:, Request X Chocolates 38 Minutes Easy Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T09:17:08.745Z
+ * Synced: 2026-12-02T09:17:07.749Z
  */
 
-public class Solution {
-    public int paint(int A, int B, ArrayList<Integer> C) {
-    }
-}
+A = 2
+ B = 5
+ C = [1, 10]
