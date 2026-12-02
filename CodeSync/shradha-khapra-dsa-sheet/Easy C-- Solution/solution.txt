@@ -1,50 +1,37 @@
 /*
  * Platform: GeeksforGeeks
- * Problem: Easy C++ Solution
- * URL: https://www.geeksforgeeks.org/problems/find-pairs-with-given-sum-in-doubly-linked-list/1
- * Language: class Solution { public: vector<vector<int>> findPairsWithGivenSum(Node *head, int target) { vector<vector<int>> ans; if (head == NULL) return ans; Node *left = head; Node *right = head; // Find the last node while (right->next != NULL) right = right->next; // Two-pointer approach while (left != right && right->next != left) { int sum = left->data + right->data; if (sum == target) { ans.push_back({left->data, right->data}); left = left->next; right = right->prev; } else if (sum < target) { left = left->next; } else { right = right->prev; } } return ans; } };
+ * Problem: Easy C++ Solution:
+ * URL: https://www.geeksforgeeks.org/problems/merge-list-alternatingly/1
+ * Language: Java (21)
  * Difficulty: Unknown
- * Topics: Expected Complexities, Topic Tags, Doubly Linked List, two-pointer-algorithm, Related Articles, Find Pairs Given Sum Doubly Linked List
+ * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Linked List, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-04T18:17:46.659Z
+ * Synced: 2026-12-02T15:00:23.847Z
  */
 
 class Solution {
-    public ArrayList<ArrayList<Integer>> givenSumPairs(Node head, int target) {
-        ArrayList<ArrayList<Integer>> ans = new ArrayList<>();
+    public ArrayList<Node> mergeList(Node head1, Node head2) {
+        Node p1 = head1;
+        Node p2 = head2;
 
-        if (head == null) return ans;
+        while (p1 != null && p2 != null) {
+            Node next1 = p1.next;
+            Node next2 = p2.next;
 
-        // Find the last node
-        Node right = head;
-        while (right.next != null) {
-            right = right.next;
+            p1.next = p2;
+            p2.next = next1;
+
+            p1 = next1;
+            p2 = next2;
         }
 
-        Node left = head;
+        // Remaining nodes of second list
+        head2 = p2;
 
-        while (left != null && right != null &&
-               left != right && right.next != left) {
-
-            int sum = left.data + right.data;
-
-            if (sum == target) {
-                ArrayList<Integer> pair = new ArrayList<>();
-                pair.add(left.data);
-                pair.add(right.data);
-                ans.add(pair);
-
-                left = left.next;
-                right = right.prev;
-            }
-            else if (sum < target) {
-                left = left.next;
-            }
-            else {
-                right = right.prev;
-            }
-        }
+        ArrayList<Node> ans = new ArrayList<>();
+        ans.add(head1);
+        ans.add(head2);
 
         return ans;
     }
