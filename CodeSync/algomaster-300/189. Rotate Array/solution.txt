@@ -2,17 +2,28 @@
  * Platform: LeetCode
  * Problem: 189. Rotate Array
  * URL: https://leetcode.com/problems/rotate-array/description/?envType=study-plan-v2&envId=top-interview-150
- * Language: Text
+ * Language: Top Interview 150
  * Difficulty: Medium
  * Topics: Array, Math, Two Pointers
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T15:10:53.973Z
+ * Synced: 2026-12-02T15:10:58.300Z
  */
 
-Input: nums = [1,2,3,4,5,6,7], k = 3
-Output: [5,6,7,1,2,3,4]
-Explanation:
-rotate 1 steps to the right: [7,1,2,3,4,5,6]
-rotate 2 steps to the right: [6,7,1,2,3,4,5]
-rotate 3 steps to the right: [5,6,7,1,2,3,4]
+class Solution {
+    static void reverse(int nums[],int i,int j){
+        while(i < j){
+            int temp=nums[i];
+            nums[i++]=nums[j];
+            nums[j--]=temp;
+        }
+    }
+    public void rotate(int[] nums, int k) {
+        int n=nums.length;
+        k=k%n;
+        reverse(nums,0,n-1);
+        reverse(nums,0,k-1);
+        reverse(nums,k,n-1);
+        
+    }
+}
