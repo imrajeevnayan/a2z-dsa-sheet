@@ -7,12 +7,42 @@
  * Topics: Expected Complexities, Company Tags Goldman Sachs, Company Tags, Goldman Sachs, Topic Tags, Arrays, Hash, Mathematics
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T09:50:45.063Z
+ * Synced: 2026-12-02T09:51:26.341Z
  */
+
+import java.util.*;
 
 class Solution {
     public ArrayList<Integer> filterByDigits(int[] arr) {
-        // code here
-        
+
+        ArrayList<Integer> ans = new ArrayList<>();
+
+        for (int num : arr) {
+
+            int temp = num;
+            boolean valid = true;
+
+            while (temp > 0) {
+
+                int digit = temp % 10;
+
+                if (digit != 1 && digit != 2 && digit != 3) {
+                    valid = false;
+                    break;
+                }
+
+                temp /= 10;
+            }
+
+            if (valid) {
+                ans.add(num);
+            }
+        }
+
+        if (ans.size() == 0) {
+            ans.add(-1);
+        }
+
+        return ans;
     }
 }
