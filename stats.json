@@ -1,12 +1,12 @@
 {
-  "totalSolved": 440,
+  "totalSolved": 441,
   "currentStreak": 5,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-02",
-  "todayCount": 10,
+  "todayCount": 11,
   "difficultyCounts": {
     "easy": 158,
-    "medium": 245,
+    "medium": 246,
     "hard": 23,
     "basic": 14
   },
@@ -450,7 +450,8 @@
     "GeeksForGeeks_Merge_Lists_Alternatingly": true,
     "LeetCode_Sum_of_Beauty_in_the_Array": true,
     "GeeksForGeeks_Insertion_at_Position_in_Circular_Linked_List": true,
-    "LeetCode_Search_Insert_Position": true
+    "LeetCode_Search_Insert_Position": true,
+    "LeetCode_Check_if_a_Parentheses_String_Can_Be_Valid": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -518,7 +519,7 @@
     "2026-11-29": 8,
     "2026-11-30": 1,
     "2026-12-01": 6,
-    "2026-12-02": 10
+    "2026-12-02": 11
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -958,6 +959,7 @@
     "Merge Lists Alternatingly",
     "Sum of Beauty in the Array",
     "Insertion at Position in Circular Linked List",
-    "Search Insert Position"
+    "Search Insert Position",
+    "Check if a Parentheses String Can Be Valid"
   ]
 }
