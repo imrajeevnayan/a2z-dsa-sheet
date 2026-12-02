@@ -7,10 +7,8 @@
  * Topics: Expected Complexities, Company Tags AmazonAdobe, Company Tags, Amazon, Adobe, Topic Tags, Hash, Strings
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T09:41:56.670Z
+ * Synced: 2026-12-02T09:42:07.072Z
  */
-
-import java.util.*;
 
 class Solution {
     String firstRepChar(String s) {
@@ -22,8 +20,8 @@ class Solution {
             map.put(ch, map.getOrDefault(ch, 0) + 1);
 
             if (map.get(ch) == 2) {
-                return String.valueOf(ch);
-            }
+        return String.valueOf(ch);
+            
         }
 
         return "-1";
