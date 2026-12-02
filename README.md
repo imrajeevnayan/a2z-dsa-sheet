@@ -478,3 +478,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 439 | [Merge Lists Alternatingly](https://www.geeksforgeeks.org/problems/merge-list-alternatingly/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 08:30 pm |
 | 440 | [Sum of Beauty in the Array](https://leetcode.com/problems/sum-of-beauty-in-the-array/) | LeetCode | Medium | 02 Dec 2026 | 08:59 pm |
 | 441 | [Insertion at Position in Circular Linked List](https://www.geeksforgeeks.org/problems/insertion-at-specific-position-in-circular-linked-list/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 09:02 pm |
+| 442 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | LeetCode | Easy | 02 Dec 2026 | 11:15 pm |
