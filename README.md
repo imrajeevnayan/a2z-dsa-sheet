@@ -473,3 +473,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 434 | [Bipartite Graph](https://www.geeksforgeeks.org/problems/bipartite-graph/1) | GeeksForGeeks | Medium | 02 Dec 2026 | 12:31 pm |
 | 435 | [First Repeated Character](https://www.geeksforgeeks.org/problems/find-first-repeated-character4108/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 03:11 pm |
 | 436 | [Second Most Frequent Word](https://www.geeksforgeeks.org/problems/second-most-repeated-string-in-a-sequence0534/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 03:14 pm |
+| 437 | [Numbers Containing 1, 2 and 3](https://www.geeksforgeeks.org/problems/numbers-containing-1-2-and-32555/1) | GeeksForGeeks | Easy | 02 Dec 2026 | 03:21 pm |
