@@ -1,17 +1,17 @@
 /*
  * Platform: LeetCode
  * Problem: 1202. Smallest String With Swaps
- * URL: https://leetcode.com/problems/smallest-string-with-swaps/description/
- * Language: Problem List
+ * URL: https://leetcode.com/problems/smallest-string-with-swaps/description/?envType=daily-question&envId=2026-12-02
+ * Language: Text
  * Difficulty: Medium
  * Topics: Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-29T04:14:41.125Z
+ * Synced: 2026-12-02T06:58:15.836Z
  */
 
-class Solution {
-    public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
-        
-    }
-}
+Input: s = "dcab", pairs = [[0,3],[1,2]]
+Output: "bacd"
+Explaination: 
+Swap s[0] and s[3], s = "bcad"
+Swap s[1] and s[2], s = "bacd"
