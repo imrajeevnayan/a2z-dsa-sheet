@@ -469,3 +469,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 430 | [Find Largest Value in Each Tree Row](https://leetcode.com/problems/find-largest-value-in-each-tree-row/) | LeetCode | Medium | 01 Dec 2026 | 08:42 pm |
 | 431 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | LeetCode | Easy | 01 Dec 2026 | 09:17 pm |
 | 432 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | LeetCode | Easy | 01 Dec 2026 | 09:25 pm |
+| 433 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode | Medium | 02 Dec 2026 | 12:30 pm |

@@ -1,12 +1,12 @@
 {
-  "totalSolved": 430,
-  "currentStreak": 4,
+  "totalSolved": 431,
+  "currentStreak": 5,
   "maxStreak": 36,
-  "lastSyncDate": "2026-12-01",
-  "todayCount": 6,
+  "lastSyncDate": "2026-12-02",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 151,
-    "medium": 242,
+    "medium": 243,
     "hard": 23,
     "basic": 14
   },
@@ -440,7 +440,8 @@
     "LeetCode_Number_of_Digit_One": true,
     "LeetCode_Find_Largest_Value_in_Each_Tree_Row": true,
     "LeetCode_Sum_of_Left_Leaves": true,
-    "LeetCode_Kth_Largest_Element_in_a_Stream": true
+    "LeetCode_Kth_Largest_Element_in_a_Stream": true,
+    "LeetCode_Smallest_String_With_Swaps": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -507,7 +508,8 @@
     "2026-11-28": 2,
     "2026-11-29": 8,
     "2026-11-30": 1,
-    "2026-12-01": 6
+    "2026-12-01": 6,
+    "2026-12-02": 1
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -937,6 +939,7 @@
     "Number of Digit One",
     "Find Largest Value in Each Tree Row",
     "Sum of Left Leaves",
-    "Kth Largest Element in a Stream"
+    "Kth Largest Element in a Stream",
+    "Smallest String With Swaps"
   ]
 }
