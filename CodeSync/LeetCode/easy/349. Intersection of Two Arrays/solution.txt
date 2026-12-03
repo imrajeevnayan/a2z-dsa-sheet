@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, Two Pointers, Binary Search, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T08:48:31.782Z
+ * Synced: 2026-12-03T08:48:49.976Z
  */
 
 class Solution {
@@ -16,7 +16,7 @@ class Solution {
         Set<Integer> res= new HashSet<>();
         for(int num:nums1)set1.add(num);
         for(int num:nums2){
-            if(set1.contains(num))
+            if(set1.contains(num)) res
         }
     }
 }
