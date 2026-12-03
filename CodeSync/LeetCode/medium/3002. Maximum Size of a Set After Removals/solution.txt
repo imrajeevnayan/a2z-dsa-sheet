@@ -2,15 +2,16 @@
  * Platform: LeetCode
  * Problem: 3002. Maximum Size of a Set After Removals
  * URL: https://leetcode.com/problems/maximum-size-of-a-set-after-removals/description/
- * Language: Text
+ * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Hash Table, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T14:58:20.612Z
+ * Synced: 2026-12-03T14:58:23.031Z
  */
 
-Input: nums1 = [1,2,1,2], nums2 = [1,1,1,1]
-Output: 2
-Explanation: We remove two occurences of 1 from nums1 and nums2. After the removals, the arrays become equal to nums1 = [2,2] and nums2 = [1,1]. Therefore, s = {1,2}.
-It can be shown that 2 is the maximum possible size of the set s after the removals.
+class Solution {
+    public int maximumSetSize(int[] nums1, int[] nums2) {
+        
+    }
+}
