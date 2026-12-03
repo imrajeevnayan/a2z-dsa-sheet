@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, Two Pointers, Binary Search, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T08:50:44.475Z
+ * Synced: 2026-12-03T08:50:48.576Z
  */
 
 class Solution {
@@ -21,5 +21,5 @@ class Solution {
     }
         int[] result=new int[resultSet.size()];
         int idx=0;
-        for(int num )
+        for(int num :resul)
 }
