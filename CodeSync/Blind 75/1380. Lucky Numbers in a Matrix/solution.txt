@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1380. Lucky Numbers in a Matrix
+ * URL: https://leetcode.com/problems/lucky-numbers-in-a-matrix/description/
+ * Language: Text
+ * Difficulty: Easy
+ * Topics: Array, Matrix
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-03T15:00:12.022Z
+ */
+
+Input: matrix = [[3,7,8],[9,11,13],[15,16,17]]
+Output: [15]
+Explanation: 15 is the only lucky number since it is the minimum in its row and the maximum in its column.
