@@ -1,17 +1,36 @@
 /*
  * Platform: LeetCode
  * Problem: 3002. Maximum Size of a Set After Removals
- * URL: https://leetcode.com/problems/maximum-size-of-a-set-after-removals/description/
+ * URL: https://leetcode.com/problems/maximum-size-of-a-set-after-removals/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Hash Table, Greedy
- * Runtime: N/A
+ * Runtime: . S
  * Memory: N/A
- * Synced: 2026-12-03T14:58:23.031Z
+ * Synced: 2026-12-03T14:59:23.079Z
  */
 
-class Solution {
+for (int num : nums2) {
+            set2.add(num);
+        }
+
+        Set<Integer> only1 = new HashSet<>(set1);
+        only1.removeAll(set2);
+
+        Set<Integer> only2 = new HashSet<>(set2);
+        only2.removeAll(set1);
+
+        Set<Integer> common = new HashSet<>(set1);
+        common.retainAll(set2);
+
+        for (int num : nums1) {
+    set1.add(num);
+
+
+        Set<Integer> set1 = new HashSet<>();
+        Set<Integer> set2 = new HashSet<>();
+        int n = nums1.length;
+        int limit = n / 2;
+
     public int maximumSetSize(int[] nums1, int[] nums2) {
-        
-    }
-}
+class Solution {
