@@ -5,9 +5,9 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Array, Hash Table, String, Counting
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-03T09:46:01.071Z
+ * Runtime: 0 ms
+ * Memory: 45.46 MB
+ * Synced: 2026-12-03T14:55:19.071Z
  */
 
 class Solution {
@@ -25,7 +25,7 @@ class Solution {
 
                 if (k == 0) {
                     return str;
-                }
+                
             }
         }
 
