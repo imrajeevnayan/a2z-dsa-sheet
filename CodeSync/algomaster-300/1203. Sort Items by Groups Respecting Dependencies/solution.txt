@@ -7,33 +7,31 @@
  * Topics: Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T05:44:33.283Z
+ * Synced: 2026-12-03T05:44:40.420Z
  */
 
-ans[i] = result.get(i);
+}
+            groupGraph[i] = new ArrayList<>();
+        for (int i = 0; i < m; i++) {
+
+        int[] groupIndegree = new int[m];
+
+        // Group graph
+        List<Integer>[] groupGraph = new ArrayList[m];
+            itemGraph[i] = new ArrayList<>();
         }
+        int[] itemIndegree = new int[n];
+
+        for (int i = 0; i < n; i++) {
+        List<Integer>[] itemGraph = new ArrayList[n];
+        // Item graph
+        }
+
+            }
+                group[i] = m++;
+            if (group[i] == -1) {
         for (int i = 0; i < n; i++) {
 
-
-        int[] ans = new int[n];
-                    groupToItems.getOrDefault(grp, new ArrayList<>())
-            );
-        }
-        for (int grp : groupOrder) {
-            result.addAll(
-        List<Integer> result = new ArrayList<>();
-
-        }
-
-                    .add(item);
-                    .computeIfAbsent(group[item], k -> new ArrayList<>())
-            groupToItems
-        for (int item : itemOrder) {
-
-        Map<Integer, List<Integer>> groupToItems = new HashMap<>();
-        // Group items according to item topological order
-
-        }
-            return new int[0];
-        if (groupOrder.size() != m) {
-        List<Integer> groupOrder = topoSort(groupGraph, groupIndegree, m);
+        // Assign unique groups to ungrouped items
+class Solution {
+    public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
