@@ -1,19 +1,16 @@
 /*
  * Platform: LeetCode
  * Problem: 3002. Maximum Size of a Set After Removals
- * URL: https://leetcode.com/problems/maximum-size-of-a-set-after-removals/
+ * URL: https://leetcode.com/problems/maximum-size-of-a-set-after-removals/submissions/2208707847/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Hash Table, Greedy
- * Runtime: . S
- * Memory: N/A
- * Synced: 2026-12-03T14:59:38.374Z
+ * Runtime: 0 ms
+ * Memory: 69.15 MB
+ * Synced: 2026-12-03T14:59:55.677Z
  */
 
-for (int num : nums2)  set2.add(num);
-        
-
-        Set<Integer> only1 = new HashSet<>(set1);
+Set<Integer> only1 = new HashSet<>(set1);
         only1.removeAll(set2);
 
         Set<Integer> only2 = new HashSet<>(set2);
@@ -22,17 +19,19 @@ for (int num : nums2)  set2.add(num);
         Set<Integer> common = new HashSet<>(set1);
         common.retainAll(set2);
 
-        for (int num : nums1) set1.add(num);
-
-
-        Set<Integer> set1 = new HashSet<>();
-        Set<Integer> set2 = new HashSet<>();
-        int n = nums1.length;
-        int limit = n / 2;
-    public int maximumSetSize(int[] nums1, int[] nums2) {
-class Solution {
         int pick1 = Math.min(only1.size(), limit);
         int pick2 = Math.min(only2.size(), limit);
 
         int rem1 = limit - pick1;
+        for (int num : nums2)  set2.add(num);
+        
+        for (int num : nums1) set1.add(num);
+
+        Set<Integer> set2 = new HashSet<>();
+        Set<Integer> set1 = new HashSet<>();
+
+        int limit = n / 2;
+class Solution {
+    public int maximumSetSize(int[] nums1, int[] nums2) {
+        int n = nums1.length;
         int rem2 = limit - pick2;
