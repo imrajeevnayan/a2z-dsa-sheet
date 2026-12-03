@@ -1,0 +1,16 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2321. Maximum Score Of Spliced Array
+ * URL: https://leetcode.com/problems/maximum-score-of-spliced-array/description/
+ * Language: Text
+ * Difficulty: Hard
+ * Topics: Array, Dynamic Programming
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-03T15:49:54.871Z
+ */
+
+Input: nums1 = [60,60,60], nums2 = [10,90,10]
+Output: 210
+Explanation: Choosing left = 1 and right = 1, we have nums1 = [60,90,60] and nums2 = [10,60,10].
+The score is max(sum(nums1), sum(nums2)) = max(210, 80) = 210.
