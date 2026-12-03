@@ -1,12 +1,12 @@
 {
-  "totalSolved": 451,
+  "totalSolved": 452,
   "currentStreak": 6,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-03",
-  "todayCount": 9,
+  "todayCount": 10,
   "difficultyCounts": {
     "easy": 161,
-    "medium": 252,
+    "medium": 253,
     "hard": 24,
     "basic": 14
   },
@@ -461,7 +461,8 @@
     "LeetCode_Count_Common_Words_With_One_Occurrence": true,
     "LeetCode_Kth_Distinct_String_in_an_Array": true,
     "LeetCode_Find_the_Most_Competitive_Subsequence": true,
-    "LeetCode_Peak_Index_in_a_Mountain_Array": true
+    "LeetCode_Peak_Index_in_a_Mountain_Array": true,
+    "LeetCode_Maximum_Size_of_a_Set_After_Removals": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -530,7 +531,7 @@
     "2026-11-30": 1,
     "2026-12-01": 6,
     "2026-12-02": 12,
-    "2026-12-03": 9
+    "2026-12-03": 10
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -981,6 +982,7 @@
     "Count Common Words With One Occurrence",
     "Kth Distinct String in an Array",
     "Find the Most Competitive Subsequence",
-    "Peak Index in a Mountain Array"
+    "Peak Index in a Mountain Array",
+    "Maximum Size of a Set After Removals"
   ]
 }

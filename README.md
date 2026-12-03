@@ -490,3 +490,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 451 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | LeetCode | Easy | 03 Dec 2026 | 03:16 pm |
 | 452 | [Find the Most Competitive Subsequence](https://leetcode.com/problems/find-the-most-competitive-subsequence/) | LeetCode | Medium | 03 Dec 2026 | 08:23 pm |
 | 453 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | LeetCode | Medium | 03 Dec 2026 | 08:27 pm |
+| 454 | [Maximum Size of a Set After Removals](https://leetcode.com/problems/maximum-size-of-a-set-after-removals/) | LeetCode | Medium | 03 Dec 2026 | 08:29 pm |
