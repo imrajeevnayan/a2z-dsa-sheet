@@ -486,3 +486,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 447 | [M-Coloring Problem](https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1) | GeeksForGeeks | Medium | 03 Dec 2026 | 01:38 am |
 | 448 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | LeetCode | Hard | 03 Dec 2026 | 11:15 am |
 | 449 | [Trim a Binary Search Tree](https://leetcode.com/problems/trim-a-binary-search-tree/) | LeetCode | Medium | 03 Dec 2026 | 11:16 am |
+| 450 | [Count Common Words With One Occurrence](https://leetcode.com/problems/count-common-words-with-one-occurrence/) | LeetCode | Easy | 03 Dec 2026 | 02:43 pm |
