@@ -7,7 +7,7 @@
  * Topics: Array, Stack, Greedy, Monotonic Stack
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T14:52:50.175Z
+ * Synced: 2026-12-03T14:52:59.654Z
  */
 
 int n = nums.length;
@@ -18,11 +18,10 @@ int n = nums.length;
             if (st.size() < k) {
             }
         }
-
         int[] ans = new int[k];
 
         for (int i = k - 1; i >= 0; i--) {
-            ans[i] = stack.pop();
+            ans[i] = st.pop();
         }
         Stack<Integer> st = new Stack<>();
 class Solution {
@@ -31,5 +30,5 @@ class Solution {
 
         return ans;
     }
-                stack.push(nums[i]);
+                st.push(nums[i]);
 }
