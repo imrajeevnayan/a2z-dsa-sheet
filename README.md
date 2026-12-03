@@ -487,3 +487,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 448 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | LeetCode | Hard | 03 Dec 2026 | 11:15 am |
 | 449 | [Trim a Binary Search Tree](https://leetcode.com/problems/trim-a-binary-search-tree/) | LeetCode | Medium | 03 Dec 2026 | 11:16 am |
 | 450 | [Count Common Words With One Occurrence](https://leetcode.com/problems/count-common-words-with-one-occurrence/) | LeetCode | Easy | 03 Dec 2026 | 02:43 pm |
+| 451 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | LeetCode | Easy | 03 Dec 2026 | 03:16 pm |

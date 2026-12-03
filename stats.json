@@ -1,11 +1,11 @@
 {
-  "totalSolved": 448,
+  "totalSolved": 449,
   "currentStreak": 6,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-03",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
-    "easy": 160,
+    "easy": 161,
     "medium": 250,
     "hard": 24,
     "basic": 14
@@ -458,7 +458,8 @@
     "GeeksForGeeks_M-Coloring_Problem": true,
     "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true,
     "LeetCode_Trim_a_Binary_Search_Tree": true,
-    "LeetCode_Count_Common_Words_With_One_Occurrence": true
+    "LeetCode_Count_Common_Words_With_One_Occurrence": true,
+    "LeetCode_Kth_Distinct_String_in_an_Array": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -527,7 +528,7 @@
     "2026-11-30": 1,
     "2026-12-01": 6,
     "2026-12-02": 12,
-    "2026-12-03": 6
+    "2026-12-03": 7
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -975,6 +976,7 @@
     "M-Coloring Problem",
     "Sort Items by Groups Respecting Dependencies",
     "Trim a Binary Search Tree",
-    "Count Common Words With One Occurrence"
+    "Count Common Words With One Occurrence",
+    "Kth Distinct String in an Array"
   ]
 }
