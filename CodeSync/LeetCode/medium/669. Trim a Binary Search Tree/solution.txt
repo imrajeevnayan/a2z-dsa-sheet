@@ -2,13 +2,31 @@
  * Platform: LeetCode
  * Problem: 669. Trim a Binary Search Tree
  * URL: https://leetcode.com/problems/trim-a-binary-search-tree/description/
- * Language: Text
+ * Language: Problem List
  * Difficulty: Medium
  * Topics: Tree, Depth-First Search, Binary Search Tree, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T05:45:20.085Z
+ * Synced: 2026-12-03T05:45:22.448Z
  */
 
-Input: root = [1,0,2], low = 1, high = 2
-Output: [1,null,2]
+/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
+class Solution {
+    public TreeNode trimBST(TreeNode root, int low, int high) {
+        
+    }
+}
