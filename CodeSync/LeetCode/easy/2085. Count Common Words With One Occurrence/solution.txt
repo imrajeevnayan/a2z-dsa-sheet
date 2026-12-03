@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, String, Counting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T09:12:52.395Z
+ * Synced: 2026-12-03T09:12:57.426Z
  */
 
 class Solution {
@@ -19,9 +19,8 @@ class Solution {
         for (String word : words1) map1.put(word, map1.getOrDefault(word, 0) + 1);
         
 
-        for (String word : words2) {
-            map2.put(word, map2.getOrDefault(word, 0) + 1);
-        }
+        for (String word : words2)  map2.put(word, map2.getOrDefault(word, 0) + 1);
+        
 
         int count = 0;
 
