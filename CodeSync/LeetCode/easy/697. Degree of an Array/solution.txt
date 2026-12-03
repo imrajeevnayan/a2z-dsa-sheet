@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table
  * Runtime: 0 ms
  * Memory: 50.20 MB
- * Synced: 2026-12-03T15:21:03.362Z
+ * Synced: 2026-12-03T15:32:42.203Z
  */
 
 }
@@ -33,3 +33,4 @@
         return ans;
     }
 }
+            last.put(num, i);
