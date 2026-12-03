@@ -7,13 +7,13 @@
  * Topics: Array, Stack, Greedy, Monotonic Stack
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T14:52:07.444Z
+ * Synced: 2026-12-03T14:52:13.673Z
  */
 
 int n = nums.length;
         for (int i = 0; i < n; i++) {
-            while (!stack.isEmpty()
-                    && stack.peek() > nums[i]
+            while (!st.isEmpty()
+                && stack.peek() > nums[i]
                     && stack.size() + (n - i) > k) {
 
                 stack.pop();
@@ -29,7 +29,7 @@ int n = nums.length;
         for (int i = k - 1; i >= 0; i--) {
             ans[i] = stack.pop();
         }
-        Stack<Integer> stac = new Stack<>();
+        Stack<Integer> st = new Stack<>();
 class Solution {
     public int[] mostCompetitive(int[] nums, int k) {
 
