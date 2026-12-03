@@ -5,18 +5,18 @@
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Stack, Greedy, Monotonic Stack
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-03T14:52:59.654Z
+ * Runtime: 0 ms
+ * Memory: 110.06 MB
+ * Synced: 2026-12-03T14:54:12.340Z
  */
 
 int n = nums.length;
         for (int i = 0; i < n; i++) {
             while (!st.isEmpty() && st.peek() > nums[i]  && st.size() + (n - i) > k) {
-                stack.pop();
+                st.pop();
             }
-            if (st.size() < k) {
-            }
+            if (st.size() < k) {st.push(nums[i]);
+            
         }
         int[] ans = new int[k];
 
@@ -30,5 +30,4 @@ class Solution {
 
         return ans;
     }
-                st.push(nums[i]);
 }
