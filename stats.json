@@ -1,12 +1,12 @@
 {
-  "totalSolved": 452,
+  "totalSolved": 453,
   "currentStreak": 6,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-03",
-  "todayCount": 10,
+  "todayCount": 11,
   "difficultyCounts": {
     "easy": 161,
-    "medium": 253,
+    "medium": 254,
     "hard": 24,
     "basic": 14
   },
@@ -462,7 +462,8 @@
     "LeetCode_Kth_Distinct_String_in_an_Array": true,
     "LeetCode_Find_the_Most_Competitive_Subsequence": true,
     "LeetCode_Peak_Index_in_a_Mountain_Array": true,
-    "LeetCode_Maximum_Size_of_a_Set_After_Removals": true
+    "LeetCode_Maximum_Size_of_a_Set_After_Removals": true,
+    "LeetCode_Maximum_Subarray": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -531,7 +532,7 @@
     "2026-11-30": 1,
     "2026-12-01": 6,
     "2026-12-02": 12,
-    "2026-12-03": 10
+    "2026-12-03": 11
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -983,6 +984,7 @@
     "Kth Distinct String in an Array",
     "Find the Most Competitive Subsequence",
     "Peak Index in a Mountain Array",
-    "Maximum Size of a Set After Removals"
+    "Maximum Size of a Set After Removals",
+    "Maximum Subarray"
   ]
 }
