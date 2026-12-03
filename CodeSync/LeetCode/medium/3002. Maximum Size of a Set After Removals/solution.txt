@@ -7,11 +7,10 @@
  * Topics: Array, Hash Table, Greedy
  * Runtime: . S
  * Memory: N/A
- * Synced: 2026-12-03T14:59:27.734Z
+ * Synced: 2026-12-03T14:59:38.374Z
  */
 
-for (int num : nums2) {
-     set2.add(num);
+for (int num : nums2)  set2.add(num);
         
 
         Set<Integer> only1 = new HashSet<>(set1);
@@ -30,7 +29,10 @@ for (int num : nums2) {
         Set<Integer> set2 = new HashSet<>();
         int n = nums1.length;
         int limit = n / 2;
-
     public int maximumSetSize(int[] nums1, int[] nums2) {
 class Solution {
         int pick1 = Math.min(only1.size(), limit);
+        int pick2 = Math.min(only2.size(), limit);
+
+        int rem1 = limit - pick1;
+        int rem2 = limit - pick2;
