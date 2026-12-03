@@ -1,36 +1,38 @@
 /*
  * Platform: LeetCode
  * Problem: 697. Degree of an Array
- * URL: https://leetcode.com/problems/degree-of-an-array/description/
+ * URL: https://leetcode.com/problems/degree-of-an-array/
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Array, Hash Table
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-03T15:19:52.764Z
+ * Synced: 2026-12-03T15:20:36.323Z
  */
 
-class Solution {
-    public int findShortestSubArray(int[] nums) {
-        Map<Integer, Integer> count = new HashMap<>();
-        Map<Integer, Integer> first = new HashMap<>();
+int degree = 0;
 
-        int degree = 0, minLen = Integer.MAX_VALUE;
-
-        for (int i = 0; i < nums.length; i++) {
-            first.putIfAbsent(nums[i], i);
-            count.put(nums[i], count.getOrDefault(nums[i], 0) + 1);
-
-            int freq = count.get(nums[i]);
-
-            if (freq > degree) {
-                degree = freq;
-                minLen = i - first.get(nums[i]) + 1;
-            } else if (freq == degree) {
-                minLen = Math.min(minLen, i - first.get(nums[i]) + 1);
-            }
+        for (int count : freq.values()) {
+            degree = Math.max(degree, count);
         }
 
-        return minLen;
-    }
-}
+        int ans = nums.length;
+
+        for (int num : freq.keySet()) {
+
+            if (freq.get(num) == degree) {
+                ans = Math.min(
+                    ans,
+        }
+            last.put(num, i);
+
+            first.putIfAbsent(num, i);
+
+            freq.put(num, freq.getOrDefault(num, 0) + 1);
+
+            int num = nums[i];
+
+        for (int i = 0; i < nums.length; i++) {
+
+        Map<Integer, Integer> last = new HashMap<>();
+        Map<Integer, Integer> first = new HashMap<>();
