@@ -7,13 +7,13 @@
  * Topics: Array, Stack, Greedy, Monotonic Stack
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T14:52:16.062Z
+ * Synced: 2026-12-03T14:52:22.710Z
  */
 
 int n = nums.length;
         for (int i = 0; i < n; i++) {
-            while (!st.isEmpty() && stack.peek() > nums[i]
-                    && stack.size() + (n - i) > k) {
+            while (!st.isEmpty() && st.peek() > nums[i]
+                    && sta.size() + (n - i) > k) {
 
                 stack.pop();
             }
