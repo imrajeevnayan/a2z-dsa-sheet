@@ -1,17 +1,39 @@
 /*
  * Platform: LeetCode
  * Problem: 1203. Sort Items by Groups Respecting Dependencies
- * URL: https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/description/?envType=daily-question&envId=2026-12-03
+ * URL: https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/?envType=daily-question&envId=2026-12-03
  * Language: Daily Question
  * Difficulty: Hard
  * Topics: Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T05:43:54.026Z
+ * Synced: 2026-12-03T05:44:33.283Z
  */
 
-class Solution {
-    public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
-        
-    }
-}
+ans[i] = result.get(i);
+        }
+        for (int i = 0; i < n; i++) {
+
+
+        int[] ans = new int[n];
+                    groupToItems.getOrDefault(grp, new ArrayList<>())
+            );
+        }
+        for (int grp : groupOrder) {
+            result.addAll(
+        List<Integer> result = new ArrayList<>();
+
+        }
+
+                    .add(item);
+                    .computeIfAbsent(group[item], k -> new ArrayList<>())
+            groupToItems
+        for (int item : itemOrder) {
+
+        Map<Integer, List<Integer>> groupToItems = new HashMap<>();
+        // Group items according to item topological order
+
+        }
+            return new int[0];
+        if (groupOrder.size() != m) {
+        List<Integer> groupOrder = topoSort(groupGraph, groupIndegree, m);
