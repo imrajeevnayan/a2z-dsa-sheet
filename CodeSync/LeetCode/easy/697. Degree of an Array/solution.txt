@@ -1,16 +1,18 @@
 /*
  * Platform: LeetCode
  * Problem: 697. Degree of an Array
- * URL: https://leetcode.com/problems/degree-of-an-array/
+ * URL: https://leetcode.com/problems/degree-of-an-array/submissions/2208720815/
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Array, Hash Table
  * Runtime: 0 ms
- * Memory: N/A
- * Synced: 2026-12-03T15:20:36.323Z
+ * Memory: 50.20 MB
+ * Synced: 2026-12-03T15:21:03.362Z
  */
 
-int degree = 0;
+}
+
+        int degree = 0;
 
         for (int count : freq.values()) {
             degree = Math.max(degree, count);
@@ -23,16 +25,11 @@ int degree = 0;
             if (freq.get(num) == degree) {
                 ans = Math.min(
                     ans,
+                    last.get(num) - first.get(num) + 1
+                );
+            }
         }
-            last.put(num, i);
 
-            first.putIfAbsent(num, i);
-
-            freq.put(num, freq.getOrDefault(num, 0) + 1);
-
-            int num = nums[i];
-
-        for (int i = 0; i < nums.length; i++) {
-
-        Map<Integer, Integer> last = new HashMap<>();
-        Map<Integer, Integer> first = new HashMap<>();
+        return ans;
+    }
+}
