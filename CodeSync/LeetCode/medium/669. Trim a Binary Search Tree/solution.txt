@@ -7,7 +7,7 @@
  * Topics: Tree, Depth-First Search, Binary Search Tree, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T05:46:31.258Z
+ * Synced: 2026-12-03T05:46:38.398Z
  */
 
 class Solution {
@@ -18,8 +18,8 @@ class Solution {
     
 
         if (root.val > high) {
-            return trimBST(root.left, low, high);
-        }
+return trimBST(root.left, low, high);
+        
 
         root.left = trimBST(root.left, low, high);
         root.right = trimBST(root.right, low, high);
