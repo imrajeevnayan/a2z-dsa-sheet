@@ -7,7 +7,7 @@
  * Topics: Array, Binary Search, Ternary Search
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T14:57:14.894Z
+ * Synced: 2026-12-03T14:57:16.240Z
  */
 
 class Solution {
@@ -19,8 +19,7 @@ class Solution {
                 ans=mid;
                 high=mid-1;
             }
-            else{
-         low=mid+1;
+            else low=mid+1;
             
         }
      return ans;
