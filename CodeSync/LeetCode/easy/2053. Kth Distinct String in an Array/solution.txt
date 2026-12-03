@@ -7,17 +7,14 @@
  * Topics: Array, Hash Table, String, Counting
  * Runtime: 0 ms
  * Memory: 45.46 MB
- * Synced: 2026-12-03T14:55:41.971Z
+ * Synced: 2026-12-03T14:55:54.602Z
  */
 
 class Solution {
     public String kthDistinct(String[] arr, int k) {
-
         Map<String, Integer> map = new HashMap<>();
-
-        for (String str : arr) {map.put(str, map.getOrDefault(str, 0) + 1);
+     for (String str : arr) map.put(str, map.getOrDefault(str, 0) + 1);
         
-
         for (String str : arr) {
             if (map.get(str) == 1) {
                 k--;
