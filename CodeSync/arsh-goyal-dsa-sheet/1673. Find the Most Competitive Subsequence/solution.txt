@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1673. Find the Most Competitive Subsequence
+ * URL: https://leetcode.com/problems/find-the-most-competitive-subsequence/description/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Array, Stack, Greedy, Monotonic Stack
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-03T14:50:45.225Z
+ */
+
+class Solution {
+    public int[] mostCompetitive(int[] nums, int k) {
+        
+    }
+}
