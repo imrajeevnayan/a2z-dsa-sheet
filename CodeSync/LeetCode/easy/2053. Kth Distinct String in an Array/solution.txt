@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, String, Counting
  * Runtime: 0 ms
  * Memory: 45.46 MB
- * Synced: 2026-12-03T14:55:19.071Z
+ * Synced: 2026-12-03T14:55:21.691Z
  */
 
 class Solution {
@@ -23,8 +23,7 @@ class Solution {
             if (map.get(str) == 1) {
                 k--;
 
-                if (k == 0) {
-                    return str;
+                if (k == 0)  return str;
                 
             }
         }
