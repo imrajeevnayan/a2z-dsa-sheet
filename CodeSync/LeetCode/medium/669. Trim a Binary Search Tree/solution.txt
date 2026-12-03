@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 669. Trim a Binary Search Tree
+ * URL: https://leetcode.com/problems/trim-a-binary-search-tree/description/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Tree, Depth-First Search, Binary Search Tree, Binary Tree
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-03T05:45:20.085Z
+ */
+
+Input: root = [1,0,2], low = 1, high = 2
+Output: [1,null,2]
