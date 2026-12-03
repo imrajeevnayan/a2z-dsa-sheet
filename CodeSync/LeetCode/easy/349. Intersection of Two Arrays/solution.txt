@@ -1,36 +1,14 @@
 /*
  * Platform: LeetCode
  * Problem: 349. Intersection of Two Arrays
- * URL: https://leetcode.com/problems/intersection-of-two-arrays/?envType=problem-list-v2&envId=binary-search
- * Language: Binary Search
+ * URL: https://leetcode.com/problems/intersection-of-two-arrays/description/?envType=problem-list-v2&envId=binary-search
+ * Language: Text
  * Difficulty: Easy
  * Topics: Array, Hash Table, Two Pointers, Binary Search, Sorting
- * Runtime: 0 ms
- * Memory: 44.66 MB
- * Synced: 2026-10-20T12:42:10.785Z
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-03T08:45:00.494Z
  */
 
-set.add(num);
-        }
-        
-        List<Integer> resultList = new ArrayList<>();
-        // Check nums2 elements
-        for (int num : nums2) {
-            if (set.contains(num)) {
-                resultList.add(num);
-                set.remove(num); // Remove taaki duplicate na aaye
-            }
-        }
-        
-        // Convert List to Array
-        int[] result = new int[resultList.size()];
-        for (int i = 0; i < resultList.size(); i++) {
-            result[i] = resultList.get(i);
-        }
-        
-        return result;
-    }
-        for (int num : nums1) {
-        // Add all elements of nums1 to set
-        HashSet<Integer> set = new HashSet<>();
-}
+Input: nums1 = [1,2,2,1], nums2 = [2,2]
+Output: [2]
