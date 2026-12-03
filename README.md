@@ -488,3 +488,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 449 | [Trim a Binary Search Tree](https://leetcode.com/problems/trim-a-binary-search-tree/) | LeetCode | Medium | 03 Dec 2026 | 11:16 am |
 | 450 | [Count Common Words With One Occurrence](https://leetcode.com/problems/count-common-words-with-one-occurrence/) | LeetCode | Easy | 03 Dec 2026 | 02:43 pm |
 | 451 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | LeetCode | Easy | 03 Dec 2026 | 03:16 pm |
+| 452 | [Find the Most Competitive Subsequence](https://leetcode.com/problems/find-the-most-competitive-subsequence/) | LeetCode | Medium | 03 Dec 2026 | 08:23 pm |
