@@ -1,13 +1,13 @@
 {
-  "totalSolved": 445,
+  "totalSolved": 446,
   "currentStreak": 6,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-03",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 159,
     "medium": 249,
-    "hard": 23,
+    "hard": 24,
     "basic": 14
   },
   "syncedProblems": {
@@ -455,7 +455,8 @@
     "GeeksForGeeks_Check_for_Subsequence": true,
     "LeetCode_Find_Two_Non-overlapping_Sub-arrays_Each_With_Target_Sum": true,
     "GeeksForGeeks_K_Sized_Subarray_Maximum": true,
-    "GeeksForGeeks_M-Coloring_Problem": true
+    "GeeksForGeeks_M-Coloring_Problem": true,
+    "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -524,7 +525,7 @@
     "2026-11-30": 1,
     "2026-12-01": 6,
     "2026-12-02": 12,
-    "2026-12-03": 3
+    "2026-12-03": 4
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -969,6 +970,7 @@
     "Check for Subsequence",
     "Find Two Non-overlapping Sub-arrays Each With Target Sum",
     "K Sized Subarray Maximum",
-    "M-Coloring Problem"
+    "M-Coloring Problem",
+    "Sort Items by Groups Respecting Dependencies"
   ]
 }

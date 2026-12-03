@@ -484,3 +484,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 445 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) | LeetCode | Medium | 03 Dec 2026 | 01:16 am |
 | 446 | [K Sized Subarray Maximum](https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1) | GeeksForGeeks | Medium | 03 Dec 2026 | 01:18 am |
 | 447 | [M-Coloring Problem](https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1) | GeeksForGeeks | Medium | 03 Dec 2026 | 01:38 am |
+| 448 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | LeetCode | Hard | 03 Dec 2026 | 11:15 am |
