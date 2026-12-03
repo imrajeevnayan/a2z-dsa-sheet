@@ -7,19 +7,16 @@
  * Topics: Tree, Depth-First Search, Binary Search Tree, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T05:46:10.925Z
+ * Synced: 2026-12-03T05:46:25.973Z
  */
 
 class Solution {
     public TreeNode trimBST(TreeNode root, int low, int high) {
-
-        if (root == null) {
-    return null;
+        if (root == null) return null;
         
-
         if (root.val < low) {
             return trimBST(root.right, low, high);
-        }
+    }
 
         if (root.val > high) {
             return trimBST(root.left, low, high);
