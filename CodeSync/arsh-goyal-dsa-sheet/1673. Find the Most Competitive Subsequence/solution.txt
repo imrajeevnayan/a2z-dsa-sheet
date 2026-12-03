@@ -7,7 +7,7 @@
  * Topics: Array, Stack, Greedy, Monotonic Stack
  * Runtime: 0 ms
  * Memory: 110.06 MB
- * Synced: 2026-12-03T14:54:12.340Z
+ * Synced: 2026-12-03T14:54:15.580Z
  */
 
 int n = nums.length;
@@ -15,8 +15,7 @@ int n = nums.length;
             while (!st.isEmpty() && st.peek() > nums[i]  && st.size() + (n - i) > k) {
                 st.pop();
             }
-            if (st.size() < k) {st.push(nums[i]);
-            
+            if (st.size() < k) st.push(nums[i]);
         }
         int[] ans = new int[k];
 
