@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, Two Pointers, Binary Search, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-03T08:49:46.392Z
+ * Synced: 2026-12-03T08:49:49.483Z
  */
 
 class Solution {
@@ -19,5 +19,5 @@ class Solution {
             if(set1.contains(num)) res.add(num);
         }
     }
-        int[] result=n
+        int[] result=new i
 }
