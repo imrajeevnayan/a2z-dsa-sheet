@@ -1,37 +1,39 @@
 /*
  * Platform: LeetCode
  * Problem: 1203. Sort Items by Groups Respecting Dependencies
- * URL: https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/?envType=daily-question&envId=2026-12-03
+ * URL: https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/submissions/2208389278/?envType=daily-question&envId=2026-12-03
  * Language: Daily Question
  * Difficulty: Hard
  * Topics: Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-03T05:44:40.420Z
+ * Runtime: 1 ms
+ * Memory: 74.09 MB
+ * Synced: 2026-12-03T05:50:34.421Z
  */
 
 }
-            groupGraph[i] = new ArrayList<>();
-        for (int i = 0; i < m; i++) {
-
-        int[] groupIndegree = new int[m];
-
-        // Group graph
-        List<Integer>[] groupGraph = new ArrayList[m];
-            itemGraph[i] = new ArrayList<>();
         }
+        // Item graph
+        List<Integer>[] itemGraph = new ArrayList[n];
         int[] itemIndegree = new int[n];
 
         for (int i = 0; i < n; i++) {
-        List<Integer>[] itemGraph = new ArrayList[n];
-        // Item graph
+            itemGraph[i] = new ArrayList<>();
+        }
+        // Group graph
+        List<Integer>[] groupGraph = new ArrayList[m];
+        int[] groupIndegree = new int[m];
+
+        for (int i = 0; i < m; i++) {
+            groupGraph[i] = new ArrayList<>();
         }
 
-            }
-                group[i] = m++;
-            if (group[i] == -1) {
-        for (int i = 0; i < n; i++) {
+        // Build graphs
+        for (int curr = 0; curr < n; curr++) {
 
-        // Assign unique groups to ungrouped items
-class Solution {
-    public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
+            for (int prev : beforeItems.get(curr)) {
+
+                // Item dependency
+                itemGraph[prev].add(curr);
+                itemIndegree[curr]++;
+
+                // Group dependency
