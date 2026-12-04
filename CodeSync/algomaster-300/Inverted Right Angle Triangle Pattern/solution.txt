@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Topic Tags, pattern-printing, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T07:27:51.340Z
+ * Synced: 2026-12-04T07:27:53.217Z
  */
 
 class Solution {
@@ -16,7 +16,7 @@ class Solution {
              for(int j=1;j<=i;j++){
                  System.out.print("*");
              }
-             System.out.
+             System.out.printl
          }
     }
 }
