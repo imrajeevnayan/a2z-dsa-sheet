@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Topic Tags, pattern-printing, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T07:00:56.788Z
+ * Synced: 2026-12-04T07:01:03.910Z
  */
 
 class Solution {
@@ -17,6 +17,7 @@ class Solution {
                 if(i=1 || i==n || j==1 || j==m){
                     System.out.print("*");
                 }
+                else{
             }
         }
         
