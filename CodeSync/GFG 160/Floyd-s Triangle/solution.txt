@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Topic Tags, Mathematics, Related Articles, Program To Print Floyds Triangle
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T06:18:42.171Z
+ * Synced: 2026-12-04T06:18:43.958Z
  */
 
 class Solution {
@@ -17,7 +17,7 @@ class Solution {
             for(int j=1;j<=i;j++){
                 System.out.print(a++ +" ");
             }
-            System.o
+            System.out.pr
         }
     }
 }
