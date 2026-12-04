@@ -7,11 +7,11 @@
  * Topics: Expected Complexities, Topic Tags, pattern-printing, Related Articles, Print Solid Rectangle Star Pattern
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T06:11:49.101Z
+ * Synced: 2026-12-04T06:11:53.932Z
  */
 
 class Solution {
     public void printSolidRectangle(int n, int m) {
-        for(i)
+        for(int i=1;)
     }
 }
