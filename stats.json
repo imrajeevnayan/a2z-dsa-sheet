@@ -1,12 +1,12 @@
 {
-  "totalSolved": 455,
+  "totalSolved": 456,
   "currentStreak": 7,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-04",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 163,
-    "medium": 254,
+    "medium": 255,
     "hard": 24,
     "basic": 14
   },
@@ -465,7 +465,8 @@
     "LeetCode_Maximum_Size_of_a_Set_After_Removals": true,
     "LeetCode_Maximum_Subarray": true,
     "LeetCode_Degree_of_an_Array": true,
-    "LeetCode_First_Matching_Character_From_Both_Ends": true
+    "LeetCode_First_Matching_Character_From_Both_Ends": true,
+    "LeetCode_Map_Sum_Pairs": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -535,7 +536,7 @@
     "2026-12-01": 6,
     "2026-12-02": 12,
     "2026-12-03": 12,
-    "2026-12-04": 1
+    "2026-12-04": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -990,6 +991,7 @@
     "Maximum Size of a Set After Removals",
     "Maximum Subarray",
     "Degree of an Array",
-    "First Matching Character From Both Ends"
+    "First Matching Character From Both Ends",
+    "Map Sum Pairs"
   ]
 }
