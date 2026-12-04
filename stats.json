@@ -1,12 +1,12 @@
 {
-  "totalSolved": 465,
+  "totalSolved": 466,
   "currentStreak": 7,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-04",
-  "todayCount": 11,
+  "todayCount": 12,
   "difficultyCounts": {
     "easy": 166,
-    "medium": 256,
+    "medium": 257,
     "hard": 25,
     "basic": 18
   },
@@ -475,7 +475,8 @@
     "GeeksForGeeks_Print_Hollow_Rectangle": true,
     "GeeksForGeeks_Inverted_Right_Angle_Triangle_Pattern": true,
     "GeeksForGeeks_Inverted_Triangle_of_Stars": true,
-    "GeeksForGeeks_Inverted_Number_Bridge_Pattern": true
+    "GeeksForGeeks_Inverted_Number_Bridge_Pattern": true,
+    "GeeksForGeeks_Divide_Array_into_Pairs_with_Sum_Divisible_by_K": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -545,7 +546,7 @@
     "2026-12-01": 6,
     "2026-12-02": 12,
     "2026-12-03": 12,
-    "2026-12-04": 11
+    "2026-12-04": 12
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1010,6 +1011,7 @@
     "Print Hollow Rectangle",
     "Inverted Right Angle Triangle Pattern",
     "Inverted Triangle of Stars",
-    "Inverted Number Bridge Pattern"
+    "Inverted Number Bridge Pattern",
+    "Divide Array into Pairs with Sum Divisible by K"
   ]
 }

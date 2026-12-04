@@ -504,3 +504,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 465 | [Inverted Right Angle Triangle Pattern](https://www.geeksforgeeks.org/problems/inverted-right-angletriangle-1605691171--104349/1) | GeeksForGeeks | Easy | 04 Dec 2026 | 12:58 pm |
 | 466 | [Inverted Triangle of Stars](https://www.geeksforgeeks.org/problems/inverted-triangle-of-stars0110/1) | GeeksForGeeks | Easy | 04 Dec 2026 | 01:18 pm |
 | 467 | [Inverted Number Bridge Pattern](https://www.geeksforgeeks.org/problems/pattern-for-reverse-character-bridge5738/1) | GeeksForGeeks | Basic | 04 Dec 2026 | 03:07 pm |
+| 468 | [Divide Array into Pairs with Sum Divisible by K](https://www.geeksforgeeks.org/problems/array-pair-sum-divisibility-problem3257/1) | GeeksForGeeks | Medium | 04 Dec 2026 | 10:54 pm |
