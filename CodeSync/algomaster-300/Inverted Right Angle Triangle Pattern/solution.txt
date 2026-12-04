@@ -7,13 +7,13 @@
  * Topics: Expected Complexities, Topic Tags, pattern-printing, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T07:26:51.361Z
+ * Synced: 2026-12-04T07:27:11.263Z
  */
 
 class Solution {
     public void rightPattern(int n) {
          for(int i=n;i>=1;i--){
-             for(int j=)
+             for(int j=1;j>=i)
          }
     }
 }
