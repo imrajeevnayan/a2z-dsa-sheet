@@ -1,11 +1,11 @@
 {
-  "totalSolved": 462,
+  "totalSolved": 463,
   "currentStreak": 7,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-04",
-  "todayCount": 8,
+  "todayCount": 9,
   "difficultyCounts": {
-    "easy": 164,
+    "easy": 165,
     "medium": 256,
     "hard": 25,
     "basic": 17
@@ -472,7 +472,8 @@
     "LeetCode_First_Missing_Positive": true,
     "GeeksForGeeks_Solid_Rectangle": true,
     "GeeksForGeeks_Floyd's_Triangle": true,
-    "GeeksForGeeks_Print_Hollow_Rectangle": true
+    "GeeksForGeeks_Print_Hollow_Rectangle": true,
+    "GeeksForGeeks_Inverted_Right_Angle_Triangle_Pattern": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -542,7 +543,7 @@
     "2026-12-01": 6,
     "2026-12-02": 12,
     "2026-12-03": 12,
-    "2026-12-04": 8
+    "2026-12-04": 9
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1004,6 +1005,7 @@
     "First Missing Positive",
     "Solid Rectangle",
     "Floyd's Triangle",
-    "Print Hollow Rectangle"
+    "Print Hollow Rectangle",
+    "Inverted Right Angle Triangle Pattern"
   ]
 }
