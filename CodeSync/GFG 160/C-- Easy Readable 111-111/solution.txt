@@ -1,0 +1,37 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: C++ || Easy || Readable || 111/111
+ * URL: https://www.geeksforgeeks.org/problems/inverted-triangle-of-stars0110/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags AdobeCGI, Company Tags, Adobe, CGI, Topic Tags, pattern-printing, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-04T07:48:32.202Z
+ */
+
+import java.util.Scanner;
+
+class GFG {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+
+        // code here
+        for (int i = 0; i < n; i++) {
+
+            // spaces
+            for (int j = 0; j < i; j++) {
+                System.out.print(" ");
+            }
+
+            // stars
+            for (int j = 0; j < 2 * (n - i) - 1; j++) {
+                System.out.print("*");
+            }
+
+            System.out.println();
+        }
+    }
+}
