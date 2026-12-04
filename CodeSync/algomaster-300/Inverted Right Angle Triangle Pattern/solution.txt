@@ -7,12 +7,12 @@
  * Topics: Expected Complexities, Topic Tags, pattern-printing, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T07:25:50.752Z
+ * Synced: 2026-12-04T07:25:59.220Z
  */
 
 class Solution {
     public void rightPattern(int n) {
         // code here
-        
+    
     }
 }
