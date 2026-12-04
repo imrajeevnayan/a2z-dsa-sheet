@@ -502,3 +502,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 463 | [Floyd's Triangle](https://www.geeksforgeeks.org/problems/floyds-triangle1222/1) | GeeksForGeeks | Basic | 04 Dec 2026 | 11:49 am |
 | 464 | [Print Hollow Rectangle](https://www.geeksforgeeks.org/problems/hollow-rectangle-or-square/1) | GeeksForGeeks | Basic | 04 Dec 2026 | 12:32 pm |
 | 465 | [Inverted Right Angle Triangle Pattern](https://www.geeksforgeeks.org/problems/inverted-right-angletriangle-1605691171--104349/1) | GeeksForGeeks | Easy | 04 Dec 2026 | 12:58 pm |
+| 466 | [Inverted Triangle of Stars](https://www.geeksforgeeks.org/problems/inverted-triangle-of-stars0110/1) | GeeksForGeeks | Easy | 04 Dec 2026 | 01:18 pm |
