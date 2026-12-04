@@ -7,7 +7,7 @@
  * Topics: Hash Table, String, Design, Trie
  * Runtime: 3 ms
  * Memory: N/A
- * Synced: 2026-12-04T05:16:33.413Z
+ * Synced: 2026-12-04T05:16:36.169Z
  */
 
 if (curr.child[idx] == null) {
@@ -25,10 +25,8 @@ if (curr.child[idx] == null) {
         for (char ch : prefix.toCharArray()) {
             int idx = ch - 'a';
 
-            if (curr.child[idx] == null) {
-            return 0;
+            if (curr.child[idx] == null) return 0;
             
-
             curr = curr.child[idx];
         }
 
