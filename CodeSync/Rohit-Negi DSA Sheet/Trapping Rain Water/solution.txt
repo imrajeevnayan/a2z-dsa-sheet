@@ -1,0 +1,18 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Trapping Rain Water
+ * URL: https://www.geeksforgeeks.org/problems/trapping-rain-water-1587115621/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags, Flipkart, Amazon, Microsoft, Google, Goldman Sachs, Adobe
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-04T10:27:25.777Z
+ */
+
+class Solution {
+    public int maxWater(int arr[]) {
+        // code here
+        
+    }
+}
