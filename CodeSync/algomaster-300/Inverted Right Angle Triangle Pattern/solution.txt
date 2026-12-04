@@ -1,0 +1,18 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Inverted Right Angle Triangle Pattern
+ * URL: https://www.geeksforgeeks.org/problems/inverted-right-angletriangle-1605691171--104349/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, pattern-printing, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-04T07:25:50.752Z
+ */
+
+class Solution {
+    public void rightPattern(int n) {
+        // code here
+        
+    }
+}
