@@ -7,16 +7,15 @@
  * Topics: Expected Complexities, Company Tags VMWareMicrosoftGoogle, Company Tags, VMWare, Microsoft, Google, Topic Tags, Arrays
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T05:23:00.775Z
+ * Synced: 2026-12-04T05:23:07.303Z
  */
 
 class Solution {
     public String longestCommonPrefix(String arr[]) {
 
         if (arr == null || arr.length == 0) {
-            return "";
-        }
-
+    return "";
+    
         String first = arr[0];
 
         for (int i = 0; i < first.length(); i++) {
