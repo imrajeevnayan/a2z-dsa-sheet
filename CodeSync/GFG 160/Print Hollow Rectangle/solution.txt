@@ -2,17 +2,17 @@
  * Platform: GeeksforGeeks
  * Problem: Print Hollow Rectangle
  * URL: https://www.geeksforgeeks.org/problems/hollow-rectangle-or-square/1
- * Language: Java (21)
+ * Language: #include <stdio.h> int main(){ int n; printf("Enter Height: "); scanf("%d", &n); int m; printf("Enter Width: "); scanf("%d", &m); for(int i = 1; i <= n; i++){ for(int j = 1; j <= m; j++){ ((j == 1 || j == m) || (i == 1 || i == n)) ? printf("*") : printf(" "); } printf("\n"); } return 0; }
  * Difficulty: Unknown
  * Topics: Expected Complexities, Topic Tags, pattern-printing, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T06:20:24.299Z
+ * Synced: 2026-12-04T06:57:16.548Z
  */
 
 class Solution {
     public void printHollowRect(int n, int m) {
-        // code here
+        /
         
     }
 }
