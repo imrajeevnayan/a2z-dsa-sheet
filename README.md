@@ -500,3 +500,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 461 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | LeetCode | Hard | 04 Dec 2026 | 11:07 am |
 | 462 | [Solid Rectangle](https://www.geeksforgeeks.org/problems/solid-rectangle/1) | GeeksForGeeks | Basic | 04 Dec 2026 | 11:44 am |
 | 463 | [Floyd's Triangle](https://www.geeksforgeeks.org/problems/floyds-triangle1222/1) | GeeksForGeeks | Basic | 04 Dec 2026 | 11:49 am |
+| 464 | [Print Hollow Rectangle](https://www.geeksforgeeks.org/problems/hollow-rectangle-or-square/1) | GeeksForGeeks | Basic | 04 Dec 2026 | 12:32 pm |
