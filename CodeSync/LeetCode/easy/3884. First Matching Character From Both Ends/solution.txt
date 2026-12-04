@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3884. First Matching Character From Both Ends
+ * URL: https://leetcode.com/problems/first-matching-character-from-both-ends/description/?envType=daily-question&envId=2026-12-04
+ * Language: Daily Question
+ * Difficulty: Easy
+ * Topics: Two Pointers, String
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-04T05:14:51.380Z
+ */
+
+class Solution {
+    public int firstMatchingIndex(String s) {
+        
+    }
+}
