@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Company Tags, Zoho, Flipkart, Morgan Stanley, Accolite, Amazon, Microsoft
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T09:49:52.450Z
+ * Synced: 2026-12-04T09:49:56.265Z
  */
 
 class Solution {
@@ -22,8 +22,7 @@ class Solution {
             int sum = arr[start] + arr[end];
 
             if (sum == target) return true;
-            }else if (sum < target) {
-                start++; // Need a larger sum
+        else if (sum < target) {start++; // Need a larger sum
             } else {
                 end--; // Need a smaller sum
             }
