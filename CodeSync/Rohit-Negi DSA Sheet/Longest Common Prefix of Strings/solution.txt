@@ -2,17 +2,33 @@
  * Platform: GeeksforGeeks
  * Problem: Longest Common Prefix of Strings
  * URL: https://www.geeksforgeeks.org/problems/longest-common-prefix-in-an-array5129/1
- * Language: Java (21)
+ * Language: class Solution { public String longestCommonPrefix(String arr[]) { String res = ""; for(int i=0; i<arr[0].length(); i++){ char ch = arr[0].charAt(i); for(int j=1; j<arr.length; j++){ if(arr[j].length()<i || arr[j].charAt(i)!=ch){ return res; } } res += ch; } return res; } }
  * Difficulty: Unknown
  * Topics: Expected Complexities, Company Tags VMWareMicrosoftGoogle, Company Tags, VMWare, Microsoft, Google, Topic Tags, Arrays
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T05:22:29.584Z
+ * Synced: 2026-12-04T05:23:00.775Z
  */
 
 class Solution {
     public String longestCommonPrefix(String arr[]) {
-        // code here
-        
+
+        if (arr == null || arr.length == 0) {
+            return "";
+        }
+
+        String first = arr[0];
+
+        for (int i = 0; i < first.length(); i++) {
+            char ch = first.charAt(i);
+
+            for (int j = 1; j < arr.length; j++) {
+                if (i >= arr[j].length() || arr[j].charAt(i) != ch) {
+                    return first.substring(0, i);
+                }
+            }
+        }
+
+        return first;
     }
 }
