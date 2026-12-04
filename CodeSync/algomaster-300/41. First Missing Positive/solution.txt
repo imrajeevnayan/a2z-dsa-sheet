@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 41. First Missing Positive
+ * URL: https://leetcode.com/problems/first-missing-positive/description/?utm=codolio
+ * Language: Text
+ * Difficulty: Hard
+ * Topics: Array, Hash Table
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-04T05:36:32.940Z
+ */
+
+Input: nums = [1,2,0]
+Output: 3
+Explanation: The numbers in the range [1,2] are all in the array.
