@@ -1,49 +1,54 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: 🌟 C++ Solution || Easy Approach and Step by Step Explanation
- * URL: https://www.geeksforgeeks.org/problems/bipartite-graph/1
- * Language: class Solution { public boolean isBipartite(ArrayList<ArrayList<Integer>> adj) { // code here int V = adj.size(); int[] color = new int[V]; Arrays.fill(color,-1); Queue<Integer> q = new LinkedList<>(); q.offer(0); color[0]=1; while(!q.isEmpty()){ int curr = q.poll(); int prev = color[curr]; for(int neigh : adj.get(curr)){ if(color[neigh]==-1){ color[neigh]=(prev+1)%2; q.offer(neigh); }else if(color[neigh]==prev){ return false; } } } return true; } }
+ * URL: https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1
+ * Language: def isCyclic(self, adj: list[list[int]]) -> bool: from itertools import chain # Using topological sorting. If there is a cycle # it won't sort/remove all the vertices n = len(adj) indegree = [0] * n for u in chain.from_iterable(adj): indegree[u] += 1 s = [u for u in range(n) if indegree[u] == 0] removed_count = 0 while s: u = s.pop() removed_count += 1 for v in adj[u]: indegree[v] -= 1 if indegree[v] == 0: s.append(v) return removed_count < n
  * Difficulty: Unknown
- * Topics: Expected Complexities, Company Tags FlipkartMicrosoftSamsung, Company Tags, Flipkart, Microsoft, Samsung, Topic Tags, DFS
+ * Topics: Expected Complexities, Company Tags, Flipkart, Amazon, Microsoft, Samsung, MakeMyTrip, Oracle
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T07:01:29.274Z
+ * Synced: 2026-12-04T05:20:26.984Z
  */
 
 class Solution {
-    public boolean isBipartite(ArrayList<ArrayList<Integer>> adj) {
 
-        int n = adj.size();
-        int[] color = new int[n];
+    private boolean dfs(int node, ArrayList<ArrayList<Integer>> adj,
+                        boolean[] vis, boolean[] pathVis) {
 
-        Arrays.fill(color, -1);
+        vis[node] = true;
+        pathVis[node] = true;
 
-        for (int i = 0; i < n; i++) {
+        for (int neigh : adj.get(node)) {
 
-            if (color[i] != -1)
-                continue;
+            if (!vis[neigh]) {
+                if (dfs(neigh, adj, vis, pathVis)) {
+                    return true;
+                }
+            }
+            else if (pathVis[neigh]) {
+                return true;
+            }
+        }
 
-            Queue<Integer> q = new LinkedList<>();
-            q.offer(i);
-            color[i] = 0;
+        pathVis[node] = false;
+        return false;
+    }
 
-            while (!q.isEmpty()) {
+    public boolean isCyclic(ArrayList<ArrayList<Integer>> adj) {
 
-                int node = q.poll();
+        int V = adj.size();
 
-                for (int nei : adj.get(node)) {
+        boolean[] vis = new boolean[V];
+        boolean[] pathVis = new boolean[V];
 
-                    if (color[nei] == -1) {
-                        color[nei] = 1 - color[node];
-                        q.offer(nei);
-                    }
-                    else if (color[nei] == color[node]) {
-                        return false;
-                    }
+        for (int i = 0; i < V; i++) {
+            if (!vis[i]) {
+                if (dfs(i, adj, vis, pathVis)) {
+                    return true;
                 }
             }
         }
 
-        return true;
+        return false;
     }
 }
