@@ -2,17 +2,49 @@
  * Platform: GeeksforGeeks
  * Problem: Trapping Rain Water
  * URL: https://www.geeksforgeeks.org/problems/trapping-rain-water-1587115621/1
- * Language: Java (21)
+ * Language: int maxWater(vector<int> &arr) { // code here // let's goo int left=0,right=arr.size()-1; int left_max=arr[0],right_max=arr[right]; int store=0; while(left<right) { // chekc if(left_max<right_max)// how much water will be store it depend on left height { left++; left_max=max(left_max,arr[left]); store += left_max-arr[left]; } else { right--; right_max=max(right_max,arr[right]); store += right_max-arr[right]; } } return store; }
  * Difficulty: Unknown
  * Topics: Expected Complexities, Company Tags, Flipkart, Amazon, Microsoft, Google, Goldman Sachs, Adobe
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T10:27:25.777Z
+ * Synced: 2026-12-04T10:35:27.226Z
  */
 
 class Solution {
     public int maxWater(int arr[]) {
-        // code here
-        
+        int n = arr.length;
+
+        int left = 0;
+        int right = n - 1;
+
+        int leftMax = 0;
+        int rightMax = 0;
+
+        int water = 0;
+
+        while (left <= right) {
+
+            if (arr[left] <= arr[right]) {
+
+                if (arr[left] >= leftMax) {
+                    leftMax = arr[left];
+                } else {
+                    water += leftMax - arr[left];
+                }
+
+                left++;
+            } else {
+
+                if (arr[right] >= rightMax) {
+                    rightMax = arr[right];
+                } else {
+                    water += rightMax - arr[right];
+                }
+
+                right--;
+            }
+        }
+
+        return water;
     }
 }
