@@ -496,3 +496,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 457 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | LeetCode | Easy | 04 Dec 2026 | 10:45 am |
 | 458 | [Map Sum Pairs](https://leetcode.com/problems/map-sum-pairs/) | LeetCode | Medium | 04 Dec 2026 | 10:46 am |
 | 459 | [Directed Graph Cycle](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | GeeksForGeeks | Medium | 04 Dec 2026 | 10:50 am |
+| 460 | [Longest Common Prefix of Strings](https://www.geeksforgeeks.org/problems/longest-common-prefix-in-an-array5129/1?utm=codolio) | GeeksForGeeks | Easy | 04 Dec 2026 | 10:53 am |
