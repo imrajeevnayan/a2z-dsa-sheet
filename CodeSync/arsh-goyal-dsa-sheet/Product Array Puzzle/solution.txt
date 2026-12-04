@@ -7,13 +7,32 @@
  * Topics: Expected Complexities, Company Tags, Flipkart, Morgan Stanley, Accolite, Amazon, Microsoft, D-E-Shaw
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-27T16:52:23.393Z
+ * Synced: 2026-12-04T09:47:40.780Z
  */
 
-Input: arr[] = [10, 3, 5, 6, 2]
-Output: [180, 600, 360, 300, 900]
-Explanation: For i=0, res[i] = 3 * 5 * 6 * 2 is 180.
-For i = 1, res[i] = 10 * 5 * 6 * 2 is 600.
-For i = 2, res[i] = 10 * 3 * 6 * 2 is 360.
-For i = 3, res[i] = 10 * 3 * 5 * 2 is 300.
-For i = 4, res[i] = 10 * 3 * 5 * 6 is 900.
+class Solution {
+    public static int[] productExceptSelf(int arr[]) {
+
+        int n = arr.length;
+
+        int[] left = new int[n];
+        int[] right = new int[n];
+        int[] res = new int[n];
+
+        left[0] = 1;
+        for(int i = 1; i < n; i++) {
+            left[i] = left[i - 1] * arr[i - 1];
+        }
+
+        right[n - 1] = 1;
+        for(int i = n - 2; i >= 0; i--) {
+            right[i] = right[i + 1] * arr[i + 1];
+        }
+
+        for(int i = 0; i < n; i++) {
+            res[i] = left[i] * right[i];
+        }
+
+        return res;
+    }
+}
