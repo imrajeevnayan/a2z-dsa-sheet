@@ -495,3 +495,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 456 | [Degree of an Array](https://leetcode.com/problems/degree-of-an-array/) | LeetCode | Easy | 03 Dec 2026 | 08:50 pm |
 | 457 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | LeetCode | Easy | 04 Dec 2026 | 10:45 am |
 | 458 | [Map Sum Pairs](https://leetcode.com/problems/map-sum-pairs/) | LeetCode | Medium | 04 Dec 2026 | 10:46 am |
+| 459 | [Directed Graph Cycle](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | GeeksForGeeks | Medium | 04 Dec 2026 | 10:50 am |
