@@ -1,14 +1,14 @@
 {
-  "totalSolved": 459,
+  "totalSolved": 460,
   "currentStreak": 7,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-04",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 164,
     "medium": 256,
     "hard": 25,
-    "basic": 14
+    "basic": 15
   },
   "syncedProblems": {
     "GeeksForGeeks_Check_Level_Anagrams_in_Binary_Trees": true,
@@ -469,7 +469,8 @@
     "LeetCode_Map_Sum_Pairs": true,
     "GeeksForGeeks_Directed_Graph_Cycle": true,
     "GeeksForGeeks_Longest_Common_Prefix_of_Strings": true,
-    "LeetCode_First_Missing_Positive": true
+    "LeetCode_First_Missing_Positive": true,
+    "GeeksForGeeks_Solid_Rectangle": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -539,7 +540,7 @@
     "2026-12-01": 6,
     "2026-12-02": 12,
     "2026-12-03": 12,
-    "2026-12-04": 5
+    "2026-12-04": 6
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -998,6 +999,7 @@
     "Map Sum Pairs",
     "Directed Graph Cycle",
     "Longest Common Prefix of Strings",
-    "First Missing Positive"
+    "First Missing Positive",
+    "Solid Rectangle"
   ]
 }

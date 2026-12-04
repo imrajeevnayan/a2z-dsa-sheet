@@ -498,3 +498,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 459 | [Directed Graph Cycle](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | GeeksForGeeks | Medium | 04 Dec 2026 | 10:50 am |
 | 460 | [Longest Common Prefix of Strings](https://www.geeksforgeeks.org/problems/longest-common-prefix-in-an-array5129/1?utm=codolio) | GeeksForGeeks | Easy | 04 Dec 2026 | 10:53 am |
 | 461 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | LeetCode | Hard | 04 Dec 2026 | 11:07 am |
+| 462 | [Solid Rectangle](https://www.geeksforgeeks.org/problems/solid-rectangle/1) | GeeksForGeeks | Basic | 04 Dec 2026 | 11:44 am |
