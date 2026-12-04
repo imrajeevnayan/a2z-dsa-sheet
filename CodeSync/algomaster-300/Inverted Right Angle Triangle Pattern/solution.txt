@@ -2,17 +2,16 @@
  * Platform: GeeksforGeeks
  * Problem: Inverted Right Angle Triangle Pattern
  * URL: https://www.geeksforgeeks.org/problems/inverted-right-angletriangle-1605691171--104349/1
- * Language: Java (21)
+ * Language: for i in range(n): for j in range(n-i): print("*", end="") print()
  * Difficulty: Unknown
  * Topics: Expected Complexities, Topic Tags, pattern-printing, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T07:25:59.220Z
+ * Synced: 2026-12-04T07:26:02.903Z
  */
 
 class Solution {
     public void rightPattern(int n) {
-        // code here
-    
+ 
     }
 }
