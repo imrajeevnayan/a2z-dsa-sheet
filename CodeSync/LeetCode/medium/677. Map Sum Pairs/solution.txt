@@ -2,23 +2,32 @@
  * Platform: LeetCode
  * Problem: 677. Map Sum Pairs
  * URL: https://leetcode.com/problems/map-sum-pairs/description/
- * Language: Text
+ * Language: Problem List
  * Difficulty: Medium
  * Topics: Hash Table, String, Design, Trie
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T05:15:46.502Z
+ * Synced: 2026-12-04T05:15:48.907Z
  */
 
-Input
-["MapSum", "insert", "sum", "insert", "sum"]
-[[], ["apple", 3], ["ap"], ["app", 2], ["ap"]]
-Output
-[null, null, 3, null, 5]
+class MapSum {
 
-Explanation
-MapSum mapSum = new MapSum();
-mapSum.insert("apple", 3);  
-mapSum.sum("ap");           // return 3 (apple = 3)
-mapSum.insert("app", 2);    
-mapSum.sum("ap");           // return 5 (apple + app = 3 + 2 = 5)
+    public MapSum() {
+        
+    }
+    
+    public void insert(String key, int val) {
+        
+    }
+    
+    public int sum(String prefix) {
+        
+    }
+}
+
+/**
+ * Your MapSum object will be instantiated and called as such:
+ * MapSum obj = new MapSum();
+ * obj.insert(key,val);
+ * int param_2 = obj.sum(prefix);
+ */
