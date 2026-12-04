@@ -1,23 +1,23 @@
 /*
  * Platform: LeetCode
  * Problem: Maximum Subarray
- * URL: https://leetcode.com/problems/maximum-subarray/submissions/2142559153/
+ * URL: https://leetcode.com/problems/maximum-subarray/submissions/2208720154/?utm=codolio
  * Language: Problem List
- * Difficulty: Medium
- * Topics: Array, Divide and Conquer, Dynamic Programming
- * Runtime: 0 ms
- * Memory: 77.10 MB
- * Synced: 2026-09-15T12:08:41.669Z
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: 1 ms
+ * Memory: 76.86 MB
+ * Synced: 2026-12-04T04:59:54.146Z
  */
 
-class Solution {
-    public int maxSubArray(int[] nums) {
-        int curr = nums[0],maxSum = nums[0];
-
-        for (int i = 1; i < nums.length; i++) {
-            curr = Math.max(nums[i], curr + nums[i]);
-            maxSum = Math.max(maxSum, curr);
-        }
-        return maxSum;
-    }
-}
+1class Solution {
+2    public int maxSubArray(int[] nums) {
+3        int curr = nums[0],maxSum = nums[0];
+4
+5        for (int i = 1; i < nums.length; i++) {
+6            curr = Math.max(nums[i], curr + nums[i]);
+7            maxSum = Math.max(maxSum, curr);
+8        }
+9        return maxSum;
+10    }
+11}
