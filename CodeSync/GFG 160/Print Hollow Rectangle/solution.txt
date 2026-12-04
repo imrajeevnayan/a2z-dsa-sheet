@@ -7,14 +7,14 @@
  * Topics: Expected Complexities, Topic Tags, pattern-printing, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T06:58:56.492Z
+ * Synced: 2026-12-04T06:59:12.910Z
  */
 
 class Solution {
     public void printHollowRect(int n, int m) {
         for(int i=1;i<=n;i++){
             for(int j=1;j<=m;j++){
-                if(i)
+                if(i=1 |)
             }
         }
         
