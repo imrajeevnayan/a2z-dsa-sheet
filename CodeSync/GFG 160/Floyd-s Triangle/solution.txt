@@ -7,14 +7,16 @@
  * Topics: Expected Complexities, Topic Tags, Mathematics, Related Articles, Program To Print Floyds Triangle
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T06:17:56.736Z
+ * Synced: 2026-12-04T06:18:08.057Z
  */
 
 class Solution {
     public void printFloydTriangle(int n) {
         int a=1;
         for(int i=1;i<=n;i++){
-            for(int j=1;j<=n;j+)
+            for(int j=1;j<=i;j++){
+                
+            }
         }
     }
 }
