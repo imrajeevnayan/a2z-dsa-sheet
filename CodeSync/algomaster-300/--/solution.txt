@@ -1,0 +1,40 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: 🥱
+ * URL: https://www.geeksforgeeks.org/problems/pattern-for-reverse-character-bridge5738/1
+ * Language: class Solution: def revCharBridge(self, N): res = [] for i in range(N): word = "" for j in range(N-i): word += chr(65 + j) word += " "*(2*(N-j-1)-1) if i == 0: j -= 1 for k in range(j,-1,-1): word += chr(65 + k) res.append(word) return res
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, pattern-printing, Related Articles, Program Print Reverse Character Bridge Pattern
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-04T09:37:00.958Z
+ */
+
+import java.util.Scanner;
+
+class GFG {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for (int i = n; i >= 1; i--) {
+
+            // Left increasing numbers
+            for (int j = 1; j <= i; j++) {
+                System.out.print(j);
+            }
+
+            // Spaces
+            for (int j = 1; j <= 2 * (n - i); j++) {
+                System.out.print(" ");
+            }
+
+            // Right decreasing numbers
+            for (int j = i; j >= 1; j--) {
+                System.out.print(j);
+            }
+
+            System.out.println();
+        }
+    }
+}
