@@ -7,32 +7,31 @@
  * Topics: Array, Hash Table, String, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T10:57:59.634Z
+ * Synced: 2026-12-05T10:58:06.872Z
  */
 
-}
+class Solution {
+    public String findReplaceString(String s, int[] indices,
+            String[] sources,
+                                    String[] targets) {
+
+        int n = indices.length;
+
+        int[] match = new int[s.length()];
+
+        Arrays.fill(match, -1);
+
+        for (int i = 0; i < n; i++) {
+
+            int idx = indices[i];
+
+            if (s.startsWith(sources[i], idx)) {
+                match[idx] = i;
+            }
+        }
 
         StringBuilder ans = new StringBuilder();
 
         int i = 0;
 
         while (i < s.length()) {
-
-            }
-            if (s.startsWith(sources[i], idx)) {
-                match[idx] = i;
-
-            int idx = indices[i];
-
-
-        for (int i = 0; i < n; i++) {
-        Arrays.fill(match, -1);
-
-        int[] match = new int[s.length()];
-
-        int n = indices.length;
-
-                                    String[] targets) {
-                                    String[] sources,
-    public String findReplaceString(String s, int[] indices,
-class Solution {
