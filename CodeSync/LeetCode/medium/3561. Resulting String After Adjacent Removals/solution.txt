@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 3561. Resulting String After Adjacent Removals
- * URL: https://leetcode.com/problems/resulting-string-after-adjacent-removals/?envType=daily-question&envId=2026-12-05
+ * URL: https://leetcode.com/problems/resulting-string-after-adjacent-removals/submissions/2209908978/?envType=daily-question&envId=2026-12-05
  * Language: Daily Question
  * Difficulty: Medium
  * Topics: String, Stack, Simulation
  * Runtime: 0 ms
- * Memory: N/A
- * Synced: 2026-12-05T10:20:07.627Z
+ * Memory: 47.41 MB
+ * Synced: 2026-12-05T11:07:56.915Z
  */
 
 class Solution {
@@ -17,7 +17,8 @@ class Solution {
         for (char ch : s.toCharArray()) {
             int n = st.length();
 
-            if (n > 0 && isConsecutive(st.charAt(n - 1), ch))  st.deleteCharAt(n - 1); // remove pair
+            if (n > 0 && isConsecutive(st.charAt(n - 1), ch))  st.deleteCharAt(n - 1); // 
+            remove pair
             else st.append(ch);
         }
         return st.toString();
