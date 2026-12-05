@@ -7,14 +7,18 @@
  * Topics: Programming, Binary Search, Description, Discussion, Submissions, Hints, Request X Chocolates 38 Minutes Easy Asked in:, Maximize the Matrix 47 Minutes Medium Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:06:12.002Z
+ * Synced: 2026-12-05T09:06:14.344Z
  */
 
-for (ArrayList<Integer> row : A) {
-                count += upperBound(row, mid);
-            }
+int high = row.size() - 1;
 
-            if (count > desired) {
+        int ans = row.size();
+
+        while (low <= high) {
+
+            int mid = low + (high - low) / 2;
+
+            if (row.get(mid) > target) {
                 ans = mid;
                 high = mid - 1;
             } else {
@@ -24,29 +28,5 @@ for (ArrayList<Integer> row : A) {
 
         return ans;
     }
-
-
-            int count = 0;
-            int mid = low + (high - low) / 2;
-        while (low <= high) {
-
-
-        int ans = low;
-
-        int desired = (n * m) / 2;
-
-        }
-            high = Math.max(high, A.get(i).get(m - 1));
-            low = Math.min(low, A.get(i).get(0));
-        for (int i = 0; i < n; i++) {
-        // Find minimum and maximum element in matrix
-
-        int high = Integer.MIN_VALUE;
-        int low = Integer.MAX_VALUE;
-        int m = A.get(0).size();
-
-        int n = A.size();
-    private int upperBound(ArrayList<Integer> row, int target) {
-
+}
         int low = 0;
-        int high = row.size() - 1;
