@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 55. Jump Game
+ * URL: https://leetcode.com/problems/jump-game/description/?envType=problem-list-v2&envId=dynamic-programming
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Array, Dynamic Programming, Greedy
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-05T11:08:55.050Z
+ */
+
+Input: nums = [2,3,1,1,4]
+Output: true
+Explanation: Jump 1 step from index 0 to 1, then 3 steps to the last index.
