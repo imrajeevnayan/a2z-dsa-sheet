@@ -1,24 +1,14 @@
 /*
- * Platform: TakeUForward
+ * Platform: InterviewBit
  * Problem: 3 Sum
- * URL: https://takeuforward.org/practice/dsa/3-sum
+ * URL: https://www.interviewbit.com/problems/3-sum/
  * Language: Java
  * Difficulty: Medium
- * Topics: Prep, Explore, My Spaces, Dashboard, Prep Hub, DSA, SQL, Planly
- * Runtime: 2.129 ms
+ * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, Counting Subarrays! 52 Minutes Medium Asked in:, 26.3%
+ * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-09-24T19:24:17.843Z
+ * Synced: 2026-12-05T09:30:02.480Z
  */
 
-class Solution {
-    public List<List<Integer>> threeSum(int[] nums) {
-
-        Set<List<Integer>> set = new HashSet<>();
-
-        Arrays.sort(nums);
-
-        for (int i = 0; i < nums.length - 2; i++) {
-
-            Set<Integer> seen = new HashSet<>();
-
-            for (int j = i + 1; j < nums.length; j++) {
+A = [-1, 2, 1, -4]
+B = 1
