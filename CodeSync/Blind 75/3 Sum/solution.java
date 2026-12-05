@@ -7,7 +7,7 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, Counting Subarrays! 52 Minutes Medium Asked in:, 26.3%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:31:20.930Z
+ * Synced: 2026-12-05T09:31:27.567Z
  */
 
 public class Solution {
@@ -25,9 +25,8 @@ public class Solution {
 
                 int sum = A.get(i) + A.get(left) + A.get(right);
 
-                if (Math.abs(B - sum) < Math.abs(B - closestSum)) {
-                    closestSum = sum;
-                }
+                if (Math.abs(B - sum) < Math.abs(B - closestSum)) {closestSum = sum;
+                
 
                 if (sum == B) {
                     return sum;
