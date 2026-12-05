@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3561. Resulting String After Adjacent Removals
+ * URL: https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question&envId=2026-12-05
+ * Language: Daily Question
+ * Difficulty: Medium
+ * Topics: String, Stack, Simulation
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-05T10:18:15.509Z
+ */
+
+class Solution {
+    public String resultingString(String s) {
+        
+    }
+}
