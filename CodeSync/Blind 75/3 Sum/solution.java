@@ -7,12 +7,10 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, Counting Subarrays! 52 Minutes Medium Asked in:, Counting Subarrays! Medium
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:36:48.939Z
+ * Synced: 2026-12-05T09:49:04.449Z
  */
 
-int right = n - 1;
-
-            while (left < right) {
+while (left < right) {
 
                 int sum = A.get(i) + A.get(left) + A.get(right);
 
@@ -23,7 +21,6 @@ int right = n - 1;
                 if (sum == B) return sum;
                 else if (sum < B) left++;
                 else right--;
-        
             }
         }
 
@@ -31,11 +28,4 @@ int right = n - 1;
     }
 }
             int left = i + 1;
-        for (int i = 0; i < n - 2; i++) {
-
-        int closestSum = A.get(0) + A.get(1) + A.get(2);
-
-
-        int n = A.size();
-
-        Collections.sort(A);
+            int right = n - 1;
