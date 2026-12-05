@@ -7,7 +7,7 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, Counting Subarrays! 52 Minutes Medium Asked in:, 26.3%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:31:39.467Z
+ * Synced: 2026-12-05T09:31:46.047Z
  */
 
 public class Solution {
@@ -30,9 +30,9 @@ public class Solution {
 
                 if (sum == B)  return sum;
                 } else if (sum < B) left++;
-                } else {
-                    right--;
-                }
+                else {
+    right--;
+                
             }
         }
 
