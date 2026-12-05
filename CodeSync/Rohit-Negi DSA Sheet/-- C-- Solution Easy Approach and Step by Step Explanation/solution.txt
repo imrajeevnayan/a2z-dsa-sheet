@@ -1,54 +1,55 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: 🌟 C++ Solution || Easy Approach and Step by Step Explanation
- * URL: https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1
- * Language: def isCyclic(self, adj: list[list[int]]) -> bool: from itertools import chain # Using topological sorting. If there is a cycle # it won't sort/remove all the vertices n = len(adj) indegree = [0] * n for u in chain.from_iterable(adj): indegree[u] += 1 s = [u for u in range(n) if indegree[u] == 0] removed_count = 0 while s: u = s.pop() removed_count += 1 for v in adj[u]: indegree[v] -= 1 if indegree[v] == 0: s.append(v) return removed_count < n
+ * URL: https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1
+ * Language: class Solution { void dfs(int node, vector<bool> &visited, vector<vector<int>> &adj, stack<int> &st) { visited[node] = true; for (int &adjNode : adj[node]) { if (!visited[adjNode]) { dfs(adjNode, visited, adj, st); } } st.push(node); } void dfs1(int node, vector<bool> &visited, vector<vector<int>> &revAdj) { visited[node] = true; for (int &adjNode : revAdj[node]) { if (!visited[adjNode]) dfs1(adjNode, visited, revAdj); } } public: int countSCC(vector<vector<int>> &adj) { // code here int V = adj.size(); int result = 0; vector<vector<int>> revAdj(V); vector<bool> visited(V, false); stack<int> st; for (int i = 0; i < V; ++i) { for (int &node : adj[i]) { revAdj[node].push_back(i); } } for (int i = 0; i < V; ++i) { if (!visited[i]) dfs(i, visited, adj, st); } fill(visited.begin(), visited.end(), false); while (!st.empty()) { int node = st.top(); st.pop(); if (!visited[node]) { dfs1(node, visited, revAdj); result++; } } return result; } };
  * Difficulty: Unknown
- * Topics: Expected Complexities, Company Tags, Flipkart, Amazon, Microsoft, Samsung, MakeMyTrip, Oracle
+ * Topics: Expected Complexities, Topic Tags, Graph, Related Articles, Strongly Connected Components
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-04T05:20:26.984Z
+ * Synced: 2026-12-05T11:46:35.875Z
  */
 
 class Solution {
 
-    private boolean dfs(int node, ArrayList<ArrayList<Integer>> adj,
-                        boolean[] vis, boolean[] pathVis) {
-
-        vis[node] = true;
-        pathVis[node] = true;
-
-        for (int neigh : adj.get(node)) {
-
-            if (!vis[neigh]) {
-                if (dfs(neigh, adj, vis, pathVis)) {
-                    return true;
-                }
-            }
-            else if (pathVis[neigh]) {
-                return true;
-            }
-        }
-
-        pathVis[node] = false;
-        return false;
-    }
-
-    public boolean isCyclic(ArrayList<ArrayList<Integer>> adj) {
+    public int countSCC(ArrayList<ArrayList<Integer>> adj) {
 
         int V = adj.size();
 
+        Stack<Integer> stack = new Stack<>();
         boolean[] vis = new boolean[V];
-        boolean[] pathVis = new boolean[V];
 
+        // Step 1: Fill stack according to finish time
         for (int i = 0; i < V; i++) {
             if (!vis[i]) {
-                if (dfs(i, adj, vis, pathVis)) {
-                    return true;
-                }
+                dfs1(i, adj, vis, stack);
             }
         }
 
-        return false;
-    }
-}
+        // Step 2: Reverse graph
+        ArrayList<ArrayList<Integer>> transpose = new ArrayList<>();
+
+        for (int i = 0; i < V; i++) {
+            transpose.add(new ArrayList<>());
+        }
+
+        for (int u = 0; u < V; u++) {
+            for (int v : adj.get(u)) {
+                transpose.get(v).add(u);
+            }
+        }
+
+        Arrays.fill(vis, false);
+
+        int sccCount = 0;
+
+        // Step 3: DFS on transpose graph
+        while (!stack.isEmpty()) {
+
+            int node = stack.pop();
+
+            if (!vis[node]) {
+                dfs2(node, transpose, vis);
+                sccCount++;
+            }
+        }
