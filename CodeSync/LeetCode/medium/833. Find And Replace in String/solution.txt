@@ -2,16 +2,16 @@
  * Platform: LeetCode
  * Problem: 833. Find And Replace in String
  * URL: https://leetcode.com/problems/find-and-replace-in-string/description/
- * Language: Text
+ * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Hash Table, String, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T10:57:14.031Z
+ * Synced: 2026-12-05T10:57:16.274Z
  */
 
-Input: s = "abcd", indices = [0, 2], sources = ["a", "cd"], targets = ["eee", "ffff"]
-Output: "eeebffff"
-Explanation:
-"a" occurs at index 0 in s, so we replace it with "eee".
-"cd" occurs at index 2 in s, so we replace it with "ffff".
+class Solution {
+    public String findReplaceString(String s, int[] indices, String[] sources, String[] targets) {
+        
+    }
+}
