@@ -7,33 +7,27 @@
  * Topics: Array, Hash Table, String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T11:05:42.107Z
+ * Synced: 2026-12-05T11:05:47.766Z
  */
 
-if (exact.contains(query)) {
-                ans[i] = query;
-                continue;
-            }
+StringBuilder sb = new StringBuilder();
 
-            String lower = query.toLowerCase();
+        for (char ch : word.toCharArray()) {
 
-            // Rule 2: Capitalization Match
-            if (caseMap.containsKey(lower)) {
-                ans[i] = caseMap.get(lower);
-                continue;
-            }
-
-            // Rule 3: Vowel Error Match
-            String normalized = normalize(lower);
-
-            if (vowelMap.containsKey(normalized)) {
-                ans[i] = vowelMap.get(normalized);
+            if (isVowel(ch)) {
+                sb.append('*');
             } else {
-                ans[i] = "";
+                sb.append(ch);
             }
         }
 
-        return ans;
+        return sb.toString();
     }
 
-    private String normalize(String word) {
+    private boolean isVowel(char ch) {
+        return ch == 'a' ||ch == 'e' ||
+               ch == 'i' ||
+               ch == 'o' ||
+               ch == 'u';
+    }
+}
