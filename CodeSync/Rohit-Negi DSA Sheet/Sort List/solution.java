@@ -7,7 +7,7 @@
  * Topics: Programming, Linked Lists, Description, Discussion, Submissions, Hints, Even Reverse 46 Minutes Medium Asked in:, Kth Node From Middle 30 Minutes Easy Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:57:03.667Z
+ * Synced: 2026-12-05T09:57:21.014Z
  */
 
 }
@@ -36,17 +36,18 @@
                 l2 = l2.next;
             }
 
+        while (fast != null && fast.next != null) {
+            slow = slow.next;
+            fast = fast.next.next;
+        ListNode fast = A.next;
+
+        ListNode slow = A;
+
+        // Find middle
+        
+
+        if (A == null || A.next == null)  return A;
+    public ListNode sortList(ListNode A) {
+
+public class Solution {
             curr = curr.next;
-        }
-
-        if (l1 != null) {
-            curr.next = l1;
-        }
-
-        if (l2 != null) {
-            curr.next = l2;
-        }
-
-        return dummy.next;
-    }
-}
