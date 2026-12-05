@@ -505,3 +505,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 466 | [Inverted Triangle of Stars](https://www.geeksforgeeks.org/problems/inverted-triangle-of-stars0110/1) | GeeksForGeeks | Easy | 04 Dec 2026 | 01:18 pm |
 | 467 | [Inverted Number Bridge Pattern](https://www.geeksforgeeks.org/problems/pattern-for-reverse-character-bridge5738/1) | GeeksForGeeks | Basic | 04 Dec 2026 | 03:07 pm |
 | 468 | [Divide Array into Pairs with Sum Divisible by K](https://www.geeksforgeeks.org/problems/array-pair-sum-divisibility-problem3257/1) | GeeksForGeeks | Medium | 04 Dec 2026 | 10:54 pm |
+| 469 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | LeetCode | Medium | 05 Dec 2026 | 03:50 pm |
