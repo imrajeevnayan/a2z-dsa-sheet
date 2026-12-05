@@ -7,29 +7,46 @@
  * Topics: Programming, Binary Search, Description, Discussion, Submissions, Hints, Request X Chocolates 38 Minutes Easy Asked in:, Maximize the Matrix 47 Minutes Medium Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:13:00.154Z
+ * Synced: 2026-12-05T09:14:38.264Z
  */
 
-}
-    private int upperBound(ArrayList<Integer> row, int target) {
+return ans;
+    }
+        }
 
-        int low = 0;
-        int high = row.size() - 1;
+            }
+                low = mid + 1;
+            } else {
+                high = mid - 1;
+                ans = mid;
+            if (count > desired) {
 
-        int ans = row.size();
+            } 
+                count += upperBound(row, mid);
+            for (ArrayList<Integer> row : A) {
+            int count = 0;
 
-        while (low <= high) {
 
             int mid = low + (high - low) / 2;
 
-            if (row.get(mid) > target) {
-                ans = mid;
-                high = mid - 1;
-            } else {
-                low = mid + 1;
-            }
-        }
+        int ans = low;
 
-        return ans;
-    }
-}
+        while (low <= high) {
+
+        int desired = (n * m) / 2;
+
+            high = Math.max(high, A.get(i).get(m - 1));
+        }
+        for (int i = 0; i < n; i++) {
+            low = Math.min(low, A.get(i).get(0));
+        // Find minimum and maximum element in matrix
+
+        int high = Integer.MIN_VALUE;
+        int low = Integer.MAX_VALUE;
+
+        int m = A.get(0).size();
+        int n = A.size();
+
+    public int findMedian(ArrayList<ArrayList<Integer>> A) {
+
+    private int upperBound(ArrayList<Integer> row, int target) {
