@@ -7,30 +7,33 @@
  * Topics: Array, Hash Table, String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T11:05:30.168Z
+ * Synced: 2026-12-05T11:05:42.107Z
  */
 
-String query = queries[i];
-        for (int i = 0; i < queries.length; i++) {
+if (exact.contains(query)) {
+                ans[i] = query;
+                continue;
+            }
 
-        String[] ans = new String[queries.length];
+            String lower = query.toLowerCase();
 
+            // Rule 2: Capitalization Match
+            if (caseMap.containsKey(lower)) {
+                ans[i] = caseMap.get(lower);
+                continue;
+            }
+
+            // Rule 3: Vowel Error Match
+            String normalized = normalize(lower);
+
+            if (vowelMap.containsKey(normalized)) {
+                ans[i] = vowelMap.get(normalized);
+            } else {
+                ans[i] = "";
+            }
         }
-            vowelMap.putIfAbsent(normalize(lower), word);
 
-            caseMap.putIfAbsent(lower, word);
+        return ans;
+    }
 
-            String lower = word.toLowerCase();
-            exact.add(word);
-
-        for (String word : wordlist) {
-
-        Map<String, String> vowelMap = new HashMap<>();
-
-        Map<String, String> caseMap = new HashMap<>();
-
-        Set<String> exact = new HashSet<>();
-    public String[] spellchecker(String[] wordlist, String[] queries) {
-class Solution {
-            // Rule 1: Exact Match
-            if (exact.contains(query)) {
+    private String normalize(String word) {
