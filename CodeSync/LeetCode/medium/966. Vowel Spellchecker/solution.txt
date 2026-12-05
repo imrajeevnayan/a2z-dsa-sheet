@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T11:05:52.718Z
+ * Synced: 2026-12-05T11:05:59.953Z
  */
 
 StringBuilder sb = new StringBuilder();
@@ -25,9 +25,8 @@ StringBuilder sb = new StringBuilder();
     }
 
     private boolean isVowel(char ch) {
-        return ch == 'a' ||  ch == 'e' || ch == 'i' ||
-               ch == 'o' ||
-               ch == 'u';
+        return ch == 'a' ||  ch == 'e' || ch == 'i' ||  ch == 'o' ||
+    ch == 'u';
     }
 }
 
