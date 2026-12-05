@@ -7,22 +7,19 @@
  * Topics: Array, Dynamic Programming, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T11:00:58.805Z
+ * Synced: 2026-12-05T11:01:10.643Z
  */
 
 class Solution {
     public boolean canSplitArray(List<Integer> nums, int m) {
-
         int n = nums.size();
-
-        if (n <= 2) {
-            return true;
-        }
+        if (n <= 2) return true;
+        
 
         for (int i = 0; i < n - 1; i++) {
             if (nums.get(i) + nums.get(i + 1) >= m) {
                 return true;
-            }
+            
         }
 
         return false;
