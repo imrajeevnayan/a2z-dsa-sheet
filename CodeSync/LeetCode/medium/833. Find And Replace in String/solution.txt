@@ -7,13 +7,12 @@
  * Topics: Array, Hash Table, String, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T10:58:06.872Z
+ * Synced: 2026-12-05T10:58:11.808Z
  */
 
 class Solution {
-    public String findReplaceString(String s, int[] indices,
-            String[] sources,
-                                    String[] targets) {
+    public String findReplaceString(String s, int[] indices,String[] sources,
+                    String[] targets) {
 
         int n = indices.length;
 
@@ -35,3 +34,5 @@ class Solution {
         int i = 0;
 
         while (i < s.length()) {
+
+            if (match[i] >= 0) {
