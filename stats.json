@@ -1,12 +1,12 @@
 {
-  "totalSolved": 469,
+  "totalSolved": 470,
   "currentStreak": 8,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-05",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 166,
-    "medium": 260,
+    "medium": 261,
     "hard": 25,
     "basic": 18
   },
@@ -479,7 +479,8 @@
     "GeeksForGeeks_Divide_Array_into_Pairs_with_Sum_Divisible_by_K": true,
     "LeetCode_Resulting_String_After_Adjacent_Removals": true,
     "LeetCode_Find_And_Replace_in_String": true,
-    "LeetCode_Check_if_it_is_Possible_to_Split_Array": true
+    "LeetCode_Check_if_it_is_Possible_to_Split_Array": true,
+    "LeetCode_Vowel_Spellchecker": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -550,7 +551,7 @@
     "2026-12-02": 12,
     "2026-12-03": 12,
     "2026-12-04": 12,
-    "2026-12-05": 3
+    "2026-12-05": 4
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1019,6 +1020,7 @@
     "Divide Array into Pairs with Sum Divisible by K",
     "Resulting String After Adjacent Removals",
     "Find And Replace in String",
-    "Check if it is Possible to Split Array"
+    "Check if it is Possible to Split Array",
+    "Vowel Spellchecker"
   ]
 }
