@@ -1,17 +1,38 @@
 /*
  * Platform: LeetCode
  * Problem: 833. Find And Replace in String
- * URL: https://leetcode.com/problems/find-and-replace-in-string/description/
+ * URL: https://leetcode.com/problems/find-and-replace-in-string/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Hash Table, String, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T10:57:16.274Z
+ * Synced: 2026-12-05T10:57:59.634Z
  */
 
-class Solution {
-    public String findReplaceString(String s, int[] indices, String[] sources, String[] targets) {
-        
-    }
 }
+
+        StringBuilder ans = new StringBuilder();
+
+        int i = 0;
+
+        while (i < s.length()) {
+
+            }
+            if (s.startsWith(sources[i], idx)) {
+                match[idx] = i;
+
+            int idx = indices[i];
+
+
+        for (int i = 0; i < n; i++) {
+        Arrays.fill(match, -1);
+
+        int[] match = new int[s.length()];
+
+        int n = indices.length;
+
+                                    String[] targets) {
+                                    String[] sources,
+    public String findReplaceString(String s, int[] indices,
+class Solution {
