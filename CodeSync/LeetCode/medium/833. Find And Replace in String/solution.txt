@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, String, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T10:58:28.763Z
+ * Synced: 2026-12-05T10:58:31.547Z
  */
 
 class Solution {
@@ -16,8 +16,7 @@ class Solution {
         int[] match = new int[s.length()];
         Arrays.fill(match, -1);
         for (int i = 0; i < n; i++) {
-
-    int idx = indices[i];
+            int idx = indices[i];
 
             if (s.startsWith(sources[i], idx)) {
                 match[idx] = i;
@@ -35,3 +34,5 @@ class Solution {
                 int op = match[i];
 
                 ans.append(targets[op]);
+
+                i += sources[op].length();
