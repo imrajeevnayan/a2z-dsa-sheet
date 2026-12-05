@@ -510,3 +510,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 471 | [Check if it is Possible to Split Array](https://leetcode.com/problems/check-if-it-is-possible-to-split-array/) | LeetCode | Medium | 05 Dec 2026 | 04:31 pm |
 | 472 | [Vowel Spellchecker](https://leetcode.com/problems/vowel-spellchecker/) | LeetCode | Medium | 05 Dec 2026 | 04:37 pm |
 | 473 | [Jump Game](https://leetcode.com/problems/jump-game/) | LeetCode | Medium | 05 Dec 2026 | 04:41 pm |
+| 474 | [Count Strongly Connected Components](https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1) | GeeksForGeeks | Medium | 05 Dec 2026 | 05:16 pm |
