@@ -1,12 +1,12 @@
 {
-  "totalSolved": 467,
+  "totalSolved": 468,
   "currentStreak": 8,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-05",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 166,
-    "medium": 258,
+    "medium": 259,
     "hard": 25,
     "basic": 18
   },
@@ -477,7 +477,8 @@
     "GeeksForGeeks_Inverted_Triangle_of_Stars": true,
     "GeeksForGeeks_Inverted_Number_Bridge_Pattern": true,
     "GeeksForGeeks_Divide_Array_into_Pairs_with_Sum_Divisible_by_K": true,
-    "LeetCode_Resulting_String_After_Adjacent_Removals": true
+    "LeetCode_Resulting_String_After_Adjacent_Removals": true,
+    "LeetCode_Find_And_Replace_in_String": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -548,7 +549,7 @@
     "2026-12-02": 12,
     "2026-12-03": 12,
     "2026-12-04": 12,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1015,6 +1016,7 @@
     "Inverted Triangle of Stars",
     "Inverted Number Bridge Pattern",
     "Divide Array into Pairs with Sum Divisible by K",
-    "Resulting String After Adjacent Removals"
+    "Resulting String After Adjacent Removals",
+    "Find And Replace in String"
   ]
 }
