@@ -7,8 +7,10 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, Counting Subarrays! 52 Minutes Medium Asked in:, 60.7%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:38:10.310Z
+ * Synced: 2026-12-05T09:38:10.963Z
  */
 
-A = [1, 2, 1, 2, 3]
- B = 2
+public class Solution {
+    public int solve(ArrayList<Integer> A, int B) {
+    }
+}
