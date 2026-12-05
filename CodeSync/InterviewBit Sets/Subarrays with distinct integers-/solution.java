@@ -7,7 +7,7 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, Counting Subarrays! 52 Minutes Medium Asked in:, Merge Two Sorted Lists II Medium
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:40:50.892Z
+ * Synced: 2026-12-05T09:48:55.178Z
  */
 
 if (freq[num] == 0)  distinct++;
@@ -23,9 +23,8 @@ if (freq[num] == 0)  distinct++;
                 if (freq[leftNum] == 0) distinct--;
                 left++;
             }
-
             ans += (right - left + 1);
-        }
+        } 
             int num = A.get(right);
 
         for (int right = 0; right < n; right++) {
@@ -35,7 +34,16 @@ if (freq[num] == 0)  distinct++;
         int distinct = 0;
 
         int left = 0;
-
         return ans;
     }
 }
+
+
+        int[] freq = new int[n + 1];
+        int n = A.size();
+        if (k < 0) return 0;
+        
+    private int atMost(ArrayList<Integer> A, int k) {
+    }
+        return atMost(A, B) - atMost(A, B - 1);
+    public int solve(ArrayList<Integer> A, int B) {
