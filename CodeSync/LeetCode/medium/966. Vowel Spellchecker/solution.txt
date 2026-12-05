@@ -7,23 +7,10 @@
  * Topics: Array, Hash Table, String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T11:07:25.962Z
+ * Synced: 2026-12-05T11:07:32.367Z
  */
 
-if (vowelMap.containsKey(normalized)) {
-
-            String normalized = normalize(lower);
-            // Rule 3: Vowel Error Match
-            }
-
-                continue;
-                ans[i] = caseMap.get(lower);
-            // Rule 2: Capitalization Match
-            if (caseMap.containsKey(lower)) {
-
-            String lower = query.toLowerCase();
-
-            }
+}
                 continue;
                 ans[i] = query;
             if (exact.contains(query)) {
@@ -38,3 +25,15 @@ if (vowelMap.containsKey(normalized)) {
             vowelMap.putIfAbsent(normalize(lower), word);
 
             caseMap.putIfAbsent(lower, word);
+
+            String lower = word.toLowerCase();
+            exact.add(word);
+            String lower = query.toLowerCase();
+
+            // Rule 2: Capitalization Match
+            if (caseMap.containsKey(lower)) {
+                ans[i] = caseMap.get(lower);
+                continue;
+            }
+
+            // Rule 3: Vowel Error Match
