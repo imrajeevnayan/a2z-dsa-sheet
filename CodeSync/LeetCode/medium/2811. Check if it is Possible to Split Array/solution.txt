@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2811. Check if it is Possible to Split Array
+ * URL: https://leetcode.com/problems/check-if-it-is-possible-to-split-array/description/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Array, Dynamic Programming, Greedy
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-05T11:00:26.448Z
+ */
+
+class Solution {
+    public boolean canSplitArray(List<Integer> nums, int m) {
+        
+    }
+}
