@@ -1,27 +1,14 @@
 /*
  * Platform: LeetCode
  * Problem: 344. Reverse String
- * URL: https://leetcode.com/problems/reverse-string/?spm=a2ty_o01.29997173.0.0.17e5c921gFVbXt
- * Language: Problem List
+ * URL: https://leetcode.com/problems/reverse-string/description/
+ * Language: Text
  * Difficulty: Easy
  * Topics: Two Pointers, String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-02T17:57:50.742Z
+ * Synced: 2026-12-05T07:34:46.425Z
  */
 
-class Solution {
-    public void reverseString(char[] s) {
-        int left = 0;
-        int right = s.length - 1;
-
-        while (left < right) {
-            char temp = s[left];
-            s[left] = s[right];
-            s[right] = temp;
-
-            left++;
-            right--;
-        }
-    }
-}
+Input: s = ["h","e","l","l","o"]
+Output: ["o","l","l","e","h"]
