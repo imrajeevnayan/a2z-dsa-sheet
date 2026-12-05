@@ -7,7 +7,7 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, Counting Subarrays! 52 Minutes Medium Asked in:, Counting Subarrays! Medium
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:36:06.595Z
+ * Synced: 2026-12-05T09:36:48.939Z
  */
 
 int right = n - 1;
@@ -22,9 +22,8 @@ int right = n - 1;
 
                 if (sum == B) return sum;
                 else if (sum < B) left++;
-                 else {
-        right--;
-                
+                else right--;
+        
             }
         }
 
