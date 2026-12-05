@@ -1,17 +1,36 @@
 /*
  * Platform: LeetCode
  * Problem: 966. Vowel Spellchecker
- * URL: https://leetcode.com/problems/vowel-spellchecker/description/
+ * URL: https://leetcode.com/problems/vowel-spellchecker/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Hash Table, String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T11:04:37.862Z
+ * Synced: 2026-12-05T11:05:30.168Z
  */
 
-class Solution {
+String query = queries[i];
+        for (int i = 0; i < queries.length; i++) {
+
+        String[] ans = new String[queries.length];
+
+        }
+            vowelMap.putIfAbsent(normalize(lower), word);
+
+            caseMap.putIfAbsent(lower, word);
+
+            String lower = word.toLowerCase();
+            exact.add(word);
+
+        for (String word : wordlist) {
+
+        Map<String, String> vowelMap = new HashMap<>();
+
+        Map<String, String> caseMap = new HashMap<>();
+
+        Set<String> exact = new HashSet<>();
     public String[] spellchecker(String[] wordlist, String[] queries) {
-        
-    }
-}
+class Solution {
+            // Rule 1: Exact Match
+            if (exact.contains(query)) {
