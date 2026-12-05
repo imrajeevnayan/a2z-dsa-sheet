@@ -7,28 +7,10 @@
  * Topics: Programming, Binary Search, Description, Discussion, Submissions, Hints, Request X Chocolates 38 Minutes Easy Asked in:, Maximize the Matrix 47 Minutes Medium Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:09:42.217Z
+ * Synced: 2026-12-05T09:13:00.154Z
  */
 
-return ans;
-    }
-                low = mid + 1;
-            }
-        }
-                high = mid - 1;
-            } else {
-                ans = mid;
-            if (count > desired) {
-
-            } 
-                count += upperBound(row, mid);
-            for (ArrayList<Integer> row : A) {
-
-            int count = 0;
-
-
-            int mid = low + (high - low) / 2;
-        while (low <= high) {
+}
     private int upperBound(ArrayList<Integer> row, int target) {
 
         int low = 0;
@@ -49,3 +31,5 @@ return ans;
         }
 
         return ans;
+    }
+}
