@@ -2,13 +2,16 @@
  * Platform: LeetCode
  * Problem: 966. Vowel Spellchecker
  * URL: https://leetcode.com/problems/vowel-spellchecker/description/
- * Language: Text
+ * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Hash Table, String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T11:04:35.430Z
+ * Synced: 2026-12-05T11:04:37.862Z
  */
 
-Input: wordlist = ["KiTe","kite","hare","Hare"], queries = ["kite","Kite","KiTe","Hare","HARE","Hear","hear","keti","keet","keto"]
-Output: ["kite","KiTe","KiTe","Hare","hare","","","KiTe","","KiTe"]
+class Solution {
+    public String[] spellchecker(String[] wordlist, String[] queries) {
+        
+    }
+}
