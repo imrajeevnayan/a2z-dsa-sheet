@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 206. Reverse Linked List
- * URL: https://leetcode.com/problems/reverse-linked-list/description/?envType=study-plan-v2&envId=leetcode-75
+ * URL: https://leetcode.com/problems/reverse-linked-list/description/
  * Language: Text
  * Difficulty: Easy
  * Topics: Linked List, Recursion
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-18T18:04:50.087Z
+ * Synced: 2026-12-05T07:39:56.944Z
  */
 
 Input: head = [1,2,3,4,5]
