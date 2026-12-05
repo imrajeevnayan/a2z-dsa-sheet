@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, String, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T10:58:58.175Z
+ * Synced: 2026-12-05T10:59:14.265Z
  */
 
 class Solution {
@@ -24,14 +24,14 @@ class Solution {
         while (i < s.length()) {
             if (match[i] >= 0) {
                 int op = match[i];
-
                 ans.append(targets[op]);
-
                 i += sources[op].length();
-            } else {
-
+             } 
                 ans.append(s.charAt(i));
-
                 i++;
             }
         }
+        return ans.toString();
+            else {
+    }
+}
