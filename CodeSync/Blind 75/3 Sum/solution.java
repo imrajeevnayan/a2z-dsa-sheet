@@ -7,7 +7,7 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, Counting Subarrays! 52 Minutes Medium Asked in:, 26.3%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:31:11.305Z
+ * Synced: 2026-12-05T09:31:20.930Z
  */
 
 public class Solution {
@@ -17,11 +17,9 @@ public class Solution {
         int n = A.size();
 
         int closestSum = A.get(0) + A.get(1) + A.get(2);
-
         for (int i = 0; i < n - 2; i++) {
 
-            int left = i + 1;
-        right = n - 1;
+            int left = i + 1, right = n - 1;
 
             while (left < right) {
 
