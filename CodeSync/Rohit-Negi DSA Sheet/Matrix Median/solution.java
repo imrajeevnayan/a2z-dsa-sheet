@@ -7,7 +7,7 @@
  * Topics: Programming, Binary Search, Description, Discussion, Submissions, Hints, Request X Chocolates 38 Minutes Easy Asked in:, Maximize the Matrix 47 Minutes Medium Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T08:49:16.708Z
+ * Synced: 2026-12-05T09:06:07.865Z
  */
 
 for (ArrayList<Integer> row : A) {
@@ -24,8 +24,6 @@ for (ArrayList<Integer> row : A) {
 
         return ans;
     }
-
-    private int upperBound(ArrayList<Integer> row, int target) {
 
 
             int count = 0;
@@ -50,3 +48,5 @@ for (ArrayList<Integer> row : A) {
         int n = A.size();
 
     public int findMedian(ArrayList<ArrayList<Integer>> A) {
+
+public class Solution {
