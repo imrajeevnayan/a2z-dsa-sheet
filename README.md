@@ -507,3 +507,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 468 | [Divide Array into Pairs with Sum Divisible by K](https://www.geeksforgeeks.org/problems/array-pair-sum-divisibility-problem3257/1) | GeeksForGeeks | Medium | 04 Dec 2026 | 10:54 pm |
 | 469 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | LeetCode | Medium | 05 Dec 2026 | 03:50 pm |
 | 470 | [Find And Replace in String](https://leetcode.com/problems/find-and-replace-in-string/) | LeetCode | Medium | 05 Dec 2026 | 04:29 pm |
+| 471 | [Check if it is Possible to Split Array](https://leetcode.com/problems/check-if-it-is-possible-to-split-array/) | LeetCode | Medium | 05 Dec 2026 | 04:31 pm |
