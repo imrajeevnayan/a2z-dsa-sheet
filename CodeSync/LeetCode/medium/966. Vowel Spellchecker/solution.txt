@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T11:05:59.953Z
+ * Synced: 2026-12-05T11:06:08.187Z
  */
 
 StringBuilder sb = new StringBuilder();
@@ -15,19 +15,19 @@ StringBuilder sb = new StringBuilder();
         for (char ch : word.toCharArray()) {
 
             if (isVowel(ch)) {
-                sb.append('*');
+             sb.append('*');
             } else {
                 sb.append(ch);
             }
         }
-
         return sb.toString();
     }
-
     private boolean isVowel(char ch) {
-        return ch == 'a' ||  ch == 'e' || ch == 'i' ||  ch == 'o' ||
-    ch == 'u';
+        return ch == 'a' ||  ch == 'e' || ch == 'i' ||  ch == 'o' ||  ch == 'u';
     }
 }
 
     private String normalize(String word) {
+
+    }
+        return ans;
