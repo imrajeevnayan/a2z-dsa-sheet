@@ -1,15 +1,25 @@
 /*
  * Platform: LeetCode
  * Problem: 55. Jump Game
- * URL: https://leetcode.com/problems/jump-game/description/?envType=problem-list-v2&envId=dynamic-programming
- * Language: Text
+ * URL: https://leetcode.com/problems/jump-game/?envType=problem-list-v2&envId=dynamic-programming
+ * Language: Dynamic Programming
  * Difficulty: Medium
  * Topics: Array, Dynamic Programming, Greedy
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-05T11:08:55.050Z
+ * Synced: 2026-12-05T11:11:16.286Z
  */
 
-Input: nums = [2,3,1,1,4]
-Output: true
-Explanation: Jump 1 step from index 0 to 1, then 3 steps to the last index.
+class Solution {
+    public boolean canJump(int[] nums) {
+        int max = 0;
+
+        for (int i = 0; i < nums.length; i++) {
+            if (i > max) return false;
+            max = Math.max(max, i + nums[i]);
+            if (max >= nums.length - 1) return true;
+            
+        }
+        return true;
+    }
+}
