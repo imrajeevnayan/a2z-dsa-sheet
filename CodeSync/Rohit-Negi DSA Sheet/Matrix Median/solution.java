@@ -7,7 +7,7 @@
  * Topics: Programming, Binary Search, Description, Discussion, Submissions, Hints, Request X Chocolates 38 Minutes Easy Asked in:, Maximize the Matrix 47 Minutes Medium Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T09:14:39.843Z
+ * Synced: 2026-12-05T09:16:39.641Z
  */
 
 int high = row.size() - 1;
@@ -24,8 +24,28 @@ int high = row.size() - 1;
             } else {
                 low = mid + 1;
             }
-        }
+        int low = 0;
 
-        return ans;
+    private int upperBound(ArrayList<Integer> row, int target) {
+
     }
-}
+        return ans;
+        int ans = low; 
+
+        while (low <= high) {
+
+            int mid = low + (high - low) / 2;
+
+            int count = 0;
+
+            for (ArrayList<Integer> row : A) {
+                count += upperBound(row, mid);
+            } 
+
+            if (count > desired) {
+                ans = mid;
+                high = mid - 1;
+            } else {
+                low = mid + 1;
+            }
+        }
