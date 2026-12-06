@@ -514,3 +514,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 475 | [Repeated Integer Division by 2](https://www.geeksforgeeks.org/problems/geek-and-coffee-shop5721/1?source=explore) | GeeksForGeeks | Basic | 06 Dec 2026 | 02:25 pm |
 | 476 | [XOR of All Elements Except Self](https://www.geeksforgeeks.org/problems/xor-of-all-elements0736/1?source=explore) | GeeksForGeeks | Basic | 06 Dec 2026 | 02:27 pm |
 | 477 | [Equal Sum and XOR](https://www.geeksforgeeks.org/problems/equal-sum-and-xor/1?source=explore) | GeeksForGeeks | Basic | 06 Dec 2026 | 02:29 pm |
+| 478 | [Check for Alternate Bits](https://www.geeksforgeeks.org/problems/product-of-digits4348/1?source=explore) | GeeksForGeeks | Basic | 06 Dec 2026 | 02:31 pm |

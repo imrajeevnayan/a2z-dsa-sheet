@@ -1,14 +1,14 @@
 {
-  "totalSolved": 475,
+  "totalSolved": 476,
   "currentStreak": 9,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-06",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 166,
     "medium": 263,
     "hard": 25,
-    "basic": 21
+    "basic": 22
   },
   "syncedProblems": {
     "GeeksForGeeks_Check_Level_Anagrams_in_Binary_Trees": true,
@@ -485,7 +485,8 @@
     "GeeksForGeeks_Count_Strongly_Connected_Components": true,
     "GeeksForGeeks_Repeated_Integer_Division_by_2": true,
     "GeeksForGeeks_XOR_of_All_Elements_Except_Self": true,
-    "GeeksForGeeks_Equal_Sum_and_XOR": true
+    "GeeksForGeeks_Equal_Sum_and_XOR": true,
+    "GeeksForGeeks_Check_for_Alternate_Bits": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -557,7 +558,7 @@
     "2026-12-03": 12,
     "2026-12-04": 12,
     "2026-12-05": 6,
-    "2026-12-06": 3
+    "2026-12-06": 4
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1032,6 +1033,7 @@
     "Count Strongly Connected Components",
     "Repeated Integer Division by 2",
     "XOR of All Elements Except Self",
-    "Equal Sum and XOR"
+    "Equal Sum and XOR",
+    "Check for Alternate Bits"
   ]
 }
