@@ -1,0 +1,32 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Python solution:
+ * URL: https://www.geeksforgeeks.org/problems/count-pairs-in-a-sorted-array-whose-sum-is-less-than-target/1
+ * Language: def countPairs(self, arr, target): n = len(arr) arr.sort() end = n - 1 count = 0 for start in range(n): b = target - arr[start] while start < end and arr[end] >= b: end -= 1 if end == start: break count += end - start return count
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, two-pointer-algorithm, Arrays, Related Articles, Count Pairs Array Whose Sum Less X
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-06T09:11:42.041Z
+ */
+
+class Solution {
+    int countPairs(int arr[], int target) {
+
+        int left = 0;
+        int right = arr.length - 1;
+        int count = 0;
+
+        while (left < right) {
+
+            int sum = arr[left] + arr[right];
+
+            if (sum < target) {
+                count += (right - left);
+                left++;
+            } 
+            else  right--;
+        }
+        return count;
+    }
+}
