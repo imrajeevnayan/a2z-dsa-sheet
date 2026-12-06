@@ -1,17 +1,37 @@
 /*
  * Platform: LeetCode
  * Problem: 2097. Valid Arrangement of Pairs
- * URL: https://leetcode.com/problems/valid-arrangement-of-pairs/description/?envType=daily-question&envId=2026-12-06
+ * URL: https://leetcode.com/problems/valid-arrangement-of-pairs/?envType=daily-question&envId=2026-12-06
  * Language: Daily Question
  * Difficulty: Hard
  * Topics: Array, Depth-First Search, Graph Theory, Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-06T06:43:46.904Z
+ * Synced: 2026-12-06T06:44:15.607Z
  */
 
-class Solution {
+for (int[] p : pairs) {
+
+        Map<Integer, Integer> outdegree = new HashMap<>();
+        Map<Integer, Integer> indegree = new HashMap<>();
+
     public int[][] validArrangement(int[][] pairs) {
-        
+
     }
-}
+        path.add(node);
+
+        }
+            dfs(next);
+        while (neighbors != null && !neighbors.isEmpty()) {
+            int next = neighbors.pollFirst();
+
+        Deque<Integer> neighbors = graph.get(node);
+
+
+    private void dfs(int node) {
+    Map<Integer, Deque<Integer>> graph = new HashMap<>();
+    List<Integer> path = new ArrayList<>();
+
+
+class Solution {
+import java.util.*;
