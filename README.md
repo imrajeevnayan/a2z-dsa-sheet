@@ -518,3 +518,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 479 | [Swap Odd and Even Bits](https://www.geeksforgeeks.org/problems/swap-all-odd-and-even-bits-1587115621/1?source=explore) | GeeksForGeeks | Easy | 06 Dec 2026 | 02:36 pm |
 | 480 | [Replace 0 with 1 in Binary](https://www.geeksforgeeks.org/problems/change-bits1538/1?source=explore) | GeeksForGeeks | Easy | 06 Dec 2026 | 02:37 pm |
 | 481 | [Union of 2 Sorted Arrays](https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1?source=explore) | GeeksForGeeks | Medium | 06 Dec 2026 | 02:39 pm |
+| 482 | [Count Pairs in a sorted array whose sum is less than target](https://www.geeksforgeeks.org/problems/count-pairs-in-a-sorted-array-whose-sum-is-less-than-target/1?source=explore) | GeeksForGeeks | Easy | 06 Dec 2026 | 02:41 pm |
