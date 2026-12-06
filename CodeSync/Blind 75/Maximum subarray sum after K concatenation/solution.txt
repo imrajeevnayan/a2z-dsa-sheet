@@ -1,0 +1,54 @@
+/*
+ * Platform: Coding Ninjas (Code360)
+ * Problem: Maximum subarray sum after K concatenation
+ * URL: https://www.naukri.com/code360/problems/maximum-subarray-sum-after-k-concatenation_874513
+ * Language: Java (17)
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-06T06:39:45.029Z
+ */
+
+import java.util.*;
+import java.io.*;
+ 
+public class Solution {
+ 
+    private static long kadane(ArrayList<Integer> arr, int times) {
+ 
+        long maxSum = Long.MIN_VALUE;
+        long currSum = 0;
+ 
+        int n = arr.size();
+ 
+        for (int t = 0; t < times; t++) {
+            for (int i = 0; i < n; i++) {
+ 
+                currSum = Math.max( (long) arr.get(i),currSum + arr.get(i));
+                maxSum = Math.max(maxSum, currSum);
+            }
+        }
+        return maxSum;
+    }
+ 
+    public static long maxSubSumKConcat(ArrayList<Integer> arr,int n, int k) {
+ 
+        if (k == 1) return kadane(arr, 1);
+        
+ 
+        long totalSum = 0;
+ 
+        for (int x : arr) {
+            totalSum += x;
+        }
+ 
+        long bestInTwoCopies = kadane(arr, 2);
+ 
+        if (totalSum > 0) {
+            return bestInTwoCopies + (long)(k - 2) * totalSum;
+        }
+ 
+        return bestInTwoCopies;
+    }
+}
