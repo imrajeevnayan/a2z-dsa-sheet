@@ -1,0 +1,46 @@
+/*
+ * Platform: Coding Ninjas (Code360)
+ * Problem: Total Salary
+ * URL: https://www.naukri.com/code360/problems/total-salary_624667
+ * Language: Java (17)
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: 1521 ms
+ * Memory: N/A
+ * Synced: 2026-12-06T06:40:30.385Z
+ */
+
+import java.util.Scanner;
+ 
+public class Solution {
+ 
+    public static void main(String[] args) {
+ 
+        Scanner sc = new Scanner(System.in);
+ 
+        int basic = sc.nextInt();
+        char grade = sc.next().charAt(0);
+ 
+        double hra = 0.20 * basic;
+        double da = 0.50 * basic;
+        double pf = 0.11 * basic;
+ 
+        int allow;
+ 
+        if (grade == 'A') {
+            allow = 1700;
+        } else if (grade == 'B') {
+            allow = 1500;
+        } else {
+            allow = 1300;
+        }
+ 
+        double totalSalary = basic + hra + da + allow - pf;
+ 
+        long result = Math.round(totalSalary);
+ 
+        System.out.println(result);
+ 
+        sc.close();
+    }
+}
