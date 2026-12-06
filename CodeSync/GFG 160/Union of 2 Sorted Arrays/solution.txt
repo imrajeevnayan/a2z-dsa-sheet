@@ -2,17 +2,54 @@
  * Platform: GeeksforGeeks
  * Problem: Union of 2 Sorted Arrays
  * URL: https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1
- * Language: Java (21)
+ * Language: class Solution: def findUnion(self, a, b): u = [] i, j = 0, 0 while i < len(a) and j < len(b): if i>0 and a[i-1] == a[i]: i += 1 continue if j>0 and b[j-1] == b[j]: j += 1 continue if a[i] < b[j]: u.append(a[i]) i += 1 elif b[j] < a[i]: u.append(b[j]) j += 1 else: u.append(a[i]) i += 1 j += 1 while i<len(a): if i>0 and a[i-1] == a[i]: i += 1 continue u.append(a[i]) i += 1 while j<len(b): if j>0 and b[j-1] == b[j]: j += 1 continue u.append(b[j]) j += 1 return u
  * Difficulty: Unknown
  * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Arrays, two-pointer-algorithm, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-06T09:09:04.373Z
+ * Synced: 2026-12-06T09:09:41.192Z
  */
 
 class Solution {
     public static ArrayList<Integer> findUnion(int a[], int b[]) {
-        // code here
-        
-    }
-}
+
+        ArrayList<Integer> ans = new ArrayList<>();
+
+        int i = 0, j = 0;
+
+        while (i < a.length && j < b.length) {
+
+            if (a[i] < b[j]) {
+                if (ans.isEmpty() || ans.get(ans.size() - 1) != a[i]) {
+                    ans.add(a[i]);
+                }
+                i++;
+            }
+            else if (a[i] > b[j]) {
+                if (ans.isEmpty() || ans.get(ans.size() - 1) != b[j]) {
+                    ans.add(b[j]);
+                }
+                j++;
+            }
+            else {
+                if (ans.isEmpty() || ans.get(ans.size() - 1) != a[i]) {
+                    ans.add(a[i]);
+                }
+                i++;
+                j++;
+            }
+        }
+
+        while (i < a.length) {
+            if (ans.isEmpty() || ans.get(ans.size() - 1) != a[i]) {
+                ans.add(a[i]);
+            }
+            i++;
+        }
+
+        while (j < b.length) {
+            if (ans.isEmpty() || ans.get(ans.size() - 1) != b[j]) {
+                ans.add(b[j]);
+            }
+            j++;
+        }
