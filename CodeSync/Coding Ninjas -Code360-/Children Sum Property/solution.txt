@@ -1,0 +1,54 @@
+/*
+ * Platform: Coding Ninjas (Code360)
+ * Problem: Children Sum Property
+ * URL: https://www.naukri.com/code360/problems/childrensumproperty_790723
+ * Language: Java (17)
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: 3802 ms
+ * Memory: N/A
+ * Synced: 2026-12-06T06:37:53.478Z
+ */
+
+int child = 0;
+ 
+        if (root.left != null) {
+            child += root.left.data;
+        }
+ 
+        if (root.right != null) {
+            child += root.right.data;
+        }
+ 
+        // Top Down
+        if (child >= root.data) {
+            root.data = child;
+        } else {
+            if (root.left != null) {
+                root.left.data = root.data;
+            }
+ 
+            if (root.right != null) {
+                root.right.data = root.data;
+            }
+        }
+ 
+        changeTree(root.left);
+        changeTree(root.right);
+ 
+        // Bottom Up
+        int total = 0;
+ 
+        if (root.left != null) {
+            total += root.left.data;
+        }
+ 
+        if (root.right != null) {
+            total += root.right.data;
+        }
+ 
+        if (root.left != null || root.right != null) {
+            root.data = total;
+        }
+    }
+}
