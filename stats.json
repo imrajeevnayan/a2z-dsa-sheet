@@ -1,14 +1,14 @@
 {
-  "totalSolved": 474,
+  "totalSolved": 475,
   "currentStreak": 9,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-06",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 166,
     "medium": 263,
     "hard": 25,
-    "basic": 20
+    "basic": 21
   },
   "syncedProblems": {
     "GeeksForGeeks_Check_Level_Anagrams_in_Binary_Trees": true,
@@ -484,7 +484,8 @@
     "LeetCode_Jump_Game": true,
     "GeeksForGeeks_Count_Strongly_Connected_Components": true,
     "GeeksForGeeks_Repeated_Integer_Division_by_2": true,
-    "GeeksForGeeks_XOR_of_All_Elements_Except_Self": true
+    "GeeksForGeeks_XOR_of_All_Elements_Except_Self": true,
+    "GeeksForGeeks_Equal_Sum_and_XOR": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -556,7 +557,7 @@
     "2026-12-03": 12,
     "2026-12-04": 12,
     "2026-12-05": 6,
-    "2026-12-06": 2
+    "2026-12-06": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1030,6 +1031,7 @@
     "Jump Game",
     "Count Strongly Connected Components",
     "Repeated Integer Division by 2",
-    "XOR of All Elements Except Self"
+    "XOR of All Elements Except Self",
+    "Equal Sum and XOR"
   ]
 }
