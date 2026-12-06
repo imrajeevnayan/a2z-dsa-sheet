@@ -1,14 +1,14 @@
 {
-  "totalSolved": 473,
+  "totalSolved": 474,
   "currentStreak": 9,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-06",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 166,
     "medium": 263,
     "hard": 25,
-    "basic": 19
+    "basic": 20
   },
   "syncedProblems": {
     "GeeksForGeeks_Check_Level_Anagrams_in_Binary_Trees": true,
@@ -483,7 +483,8 @@
     "LeetCode_Vowel_Spellchecker": true,
     "LeetCode_Jump_Game": true,
     "GeeksForGeeks_Count_Strongly_Connected_Components": true,
-    "GeeksForGeeks_Repeated_Integer_Division_by_2": true
+    "GeeksForGeeks_Repeated_Integer_Division_by_2": true,
+    "GeeksForGeeks_XOR_of_All_Elements_Except_Self": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -555,7 +556,7 @@
     "2026-12-03": 12,
     "2026-12-04": 12,
     "2026-12-05": 6,
-    "2026-12-06": 1
+    "2026-12-06": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1028,6 +1029,7 @@
     "Vowel Spellchecker",
     "Jump Game",
     "Count Strongly Connected Components",
-    "Repeated Integer Division by 2"
+    "Repeated Integer Division by 2",
+    "XOR of All Elements Except Self"
   ]
 }
