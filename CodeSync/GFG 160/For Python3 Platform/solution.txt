@@ -1,19 +1,21 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: For Python3 Platform
- * URL: https://www.geeksforgeeks.org/problems/linked-list-insertion-at-beginning/1
- * Language: /* class Node { public: int data; Node *next; Node(int x) { data = x; next = NULL; } }; */ class Solution { public: Node *insertAtFront(Node *head, int x) { // Code here Node *newNode = new Node(x); if(!head){ head=newNode; newNode->next=nullptr; return head; } newNode->next=head; head=newNode; return head; } };
+ * URL: https://www.geeksforgeeks.org/problems/geek-and-coffee-shop5721/1
+ * Language: class Solution: def mthHalf(self, N, M): return N//(2 ** (M-1))
  * Difficulty: Unknown
- * Topics: Expected Complexities, Topic Tags, Linked List, Related Articles
+ * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Mathematics, Bit Magic, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T14:59:22.709Z
+ * Synced: 2026-12-06T08:55:50.767Z
  */
 
 class Solution {
-    public Node insertAtFront(Node head, int x) {
-        Node newNode = new Node(x);
-        newNode.next = head;
-        return newNode;
+    public int mthHalf(int n, int m) {
+
+        for (int i = 1; i < m; i++) {
+            n /= 2;
+        }
+        return n;
     }
 }
