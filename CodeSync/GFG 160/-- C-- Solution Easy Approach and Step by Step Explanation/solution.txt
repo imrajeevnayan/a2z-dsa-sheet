@@ -1,0 +1,53 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: 🌟 C++ Solution || Easy Approach and Step by Step Explanation
+ * URL: https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1
+ * Language: class Solution: def findAncestors(self, adj: list[list[int]]) -> list[list[int]]: n=len(adj) fin=[] trans=[[] for _ in range(n)] for u in range(n): for v in adj[u]: trans[v].append(u) def dfs(trans,u,visited,result): visited[u]=True result.add(u) for neigh in trans[u]: if visited[neigh]==False: dfs(trans,neigh,visited,result) for u in range(n): visited=[False]*n result=set() for v in trans[u]: dfs(trans,v,visited,result) fin.append(sorted(list(result))) return fin
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Graph, DFS, Topological Sort, BFS, Related Articles, Find Ancestors Of Each Node In The Given Graph
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-06T06:45:30.806Z
+ */
+
+class Solution {
+
+    private void dfs(int source, int node,
+                     ArrayList<ArrayList<Integer>> adj,
+                     boolean[] vis,
+                     ArrayList<ArrayList<Integer>> ans) {
+
+        vis[node] = true;
+
+        for (int nei : adj.get(node)) {
+
+            if (!vis[nei]) {
+
+                ans.get(nei).add(source);
+
+                dfs(source, nei, adj, vis, ans);
+            }
+        }
+    }
+
+    public ArrayList<ArrayList<Integer>> findAncestors(
+            ArrayList<ArrayList<Integer>> adj) {
+
+        int V = adj.size();
+
+        ArrayList<ArrayList<Integer>> ans = new ArrayList<>();
+
+        for (int i = 0; i < V; i++) {
+            ans.add(new ArrayList<>());
+        }
+
+        for (int src = 0; src < V; src++) {
+
+            boolean[] vis = new boolean[V];
+
+            dfs(src, src, adj, vis, ans);
+        }
+
+        return ans;
+    }
+}
