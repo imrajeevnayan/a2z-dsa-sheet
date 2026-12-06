@@ -1,49 +1,53 @@
 /*
  * Platform: Coding Ninjas (Code360)
  * Problem: Problem list
- * URL: https://www.naukri.com/code360/problems/tower-of-hanoi_981323
+ * URL: https://www.naukri.com/code360/problems/print-longest-common-subsequence_8416383
  * Language: All languages
  * Difficulty: Hard
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-13T19:13:00.845Z
+ * Synced: 2026-12-06T06:38:13.905Z
  */
 
-import java.util.ArrayList;
- 
 public class Solution {
+    public static String findLCS(int n, int m, String s1, String s2) {
  
-    public static ArrayList<ArrayList<Integer>> towerOfHanoi(int n) {
+        int[][] dp = new int[n + 1][m + 1];
  
-        ArrayList<ArrayList<Integer>> result = new ArrayList<>();
+        // Build DP table
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= m; j++) {
  
-        solve(n, 1, 2, 3, result);
- 
-        return result;
-    }
- 
-    private static void solve(int n,
-                              int source,
-                              int helper,
-                              int destination,
-                              ArrayList<ArrayList<Integer>> result) {
- 
-        if (n == 1) {
-            ArrayList<Integer> move = new ArrayList<>();
-            move.add(source);
-            move.add(destination);
-            result.add(move);
-            return;
+                if (s1.charAt(i - 1) == s2.charAt(j - 1)) {
+                    dp[i][j] = 1 + dp[i - 1][j - 1];
+                } else {
+                    dp[i][j] = Math.max(dp[i - 1][j], dp[i][j - 1]);
+                }
+            }
         }
  
-        solve(n - 1, source, destination, helper, result);
+        // Reconstruct LCS
+        StringBuilder lcs = new StringBuilder();
  
-        ArrayList<Integer> move = new ArrayList<>();
-        move.add(source);
-        move.add(destination);
-        result.add(move);
+        int i = n;
+        int j = m;
  
-        solve(n - 1, helper, source, destination, result);
+        while (i > 0 && j > 0) {
+ 
+            if (s1.charAt(i - 1) == s2.charAt(j - 1)) {
+                lcs.append(s1.charAt(i - 1));
+                i--;
+                j--;
+            }
+            else if (dp[i - 1][j] >= dp[i][j - 1]) {
+                i--;
+            }
+            else {
+                j--;
+            }
+        }
+ 
+        return lcs.reverse().toString();
     }
 }
