@@ -1,0 +1,20 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Check for Alternate Bits
+ * URL: https://www.geeksforgeeks.org/problems/product-of-digits4348/1
+ * Language: class Solution { static boolean isPowerOfTwo(long n) { return ((n&(n-1)) == 0); } static long bitsAreInAltOrder(long n){ // code here return isPowerOfTwo((n^(n>>1))+1) ? 1L : 0L; } }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Bit Magic, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-06T09:01:44.727Z
+ */
+
+class Solution {
+    public boolean alternateBits(int n) {
+
+        int x = n ^ (n >> 1);
+
+        return (x & (x + 1)) == 0;
+    }
+}
