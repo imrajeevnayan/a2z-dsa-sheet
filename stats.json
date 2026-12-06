@@ -1,11 +1,11 @@
 {
-  "totalSolved": 477,
+  "totalSolved": 478,
   "currentStreak": 9,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-06",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
-    "easy": 167,
+    "easy": 168,
     "medium": 263,
     "hard": 25,
     "basic": 22
@@ -487,7 +487,8 @@
     "GeeksForGeeks_XOR_of_All_Elements_Except_Self": true,
     "GeeksForGeeks_Equal_Sum_and_XOR": true,
     "GeeksForGeeks_Check_for_Alternate_Bits": true,
-    "GeeksForGeeks_Swap_Odd_and_Even_Bits": true
+    "GeeksForGeeks_Swap_Odd_and_Even_Bits": true,
+    "GeeksForGeeks_Replace_0_with_1_in_Binary": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -559,7 +560,7 @@
     "2026-12-03": 12,
     "2026-12-04": 12,
     "2026-12-05": 6,
-    "2026-12-06": 5
+    "2026-12-06": 6
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1036,6 +1037,7 @@
     "XOR of All Elements Except Self",
     "Equal Sum and XOR",
     "Check for Alternate Bits",
-    "Swap Odd and Even Bits"
+    "Swap Odd and Even Bits",
+    "Replace 0 with 1 in Binary"
   ]
 }

@@ -516,3 +516,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 477 | [Equal Sum and XOR](https://www.geeksforgeeks.org/problems/equal-sum-and-xor/1?source=explore) | GeeksForGeeks | Basic | 06 Dec 2026 | 02:29 pm |
 | 478 | [Check for Alternate Bits](https://www.geeksforgeeks.org/problems/product-of-digits4348/1?source=explore) | GeeksForGeeks | Basic | 06 Dec 2026 | 02:31 pm |
 | 479 | [Swap Odd and Even Bits](https://www.geeksforgeeks.org/problems/swap-all-odd-and-even-bits-1587115621/1?source=explore) | GeeksForGeeks | Easy | 06 Dec 2026 | 02:36 pm |
+| 480 | [Replace 0 with 1 in Binary](https://www.geeksforgeeks.org/problems/change-bits1538/1?source=explore) | GeeksForGeeks | Easy | 06 Dec 2026 | 02:37 pm |
