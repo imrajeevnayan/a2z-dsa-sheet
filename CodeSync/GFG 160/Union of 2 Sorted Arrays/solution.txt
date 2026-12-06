@@ -1,0 +1,18 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Union of 2 Sorted Arrays
+ * URL: https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Arrays, two-pointer-algorithm, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-06T09:09:04.373Z
+ */
+
+class Solution {
+    public static ArrayList<Integer> findUnion(int a[], int b[]) {
+        // code here
+        
+    }
+}
