@@ -1,0 +1,27 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Equal Sum and XOR
+ * URL: https://www.geeksforgeeks.org/problems/equal-sum-and-xor/1
+ * Language: def countValues(n): # Code here return sum(( n +i == n ^ i for i in range(0,n)))
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Bit Magic, Related Articles, Equal Sum Xor
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-06T08:59:12.038Z
+ */
+
+class Solution {
+    public int countValues(int n) {
+
+        int zeroBits = 0;
+
+        while (n > 0) {
+            if ((n & 1) == 0) {
+                zeroBits++;
+            }
+            n >>= 1;
+        }
+
+        return 1 << zeroBits;
+    }
+}
