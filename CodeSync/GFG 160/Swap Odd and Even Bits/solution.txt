@@ -1,0 +1,24 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Swap Odd and Even Bits
+ * URL: https://www.geeksforgeeks.org/problems/swap-all-odd-and-even-bits-1587115621/1
+ * Language: class Solution { public: unsigned int swapBits(unsigned int n) { unsigned fir = n & 0x55555555; unsigned sec = n & 0xAAAAAAAA; fir = fir << 1; sec = sec >> 1; return fir | sec; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Bit Magic, Related Articles, Swap All Odd And Even Bits
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-06T09:06:05.988Z
+ */
+
+class Solution {
+    public int swapBits(int n) {
+
+        int oddBits = n & 0x55555555;
+        int evenBits = n & 0xAAAAAAAA;
+
+        oddBits <<= 1;
+        evenBits >>= 1;
+
+        return oddBits | evenBits;
+    }
+}
