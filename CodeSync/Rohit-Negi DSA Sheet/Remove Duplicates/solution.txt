@@ -1,0 +1,32 @@
+/*
+ * Platform: Coding Ninjas (Code360)
+ * Problem: Remove Duplicates
+ * URL: https://www.naukri.com/code360/problems/remove-duplicates_920325
+ * Language: All languages
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: 934 ms
+ * Memory: N/A
+ * Synced: 2026-12-06T06:35:14.419Z
+ */
+
+import java.util.* ;
+import java.io.*; 
+import java.util.ArrayList;
+ 
+public class Solution {
+    public static ArrayList<Integer> removeDuplicates(ArrayList<Integer> arr) {
+ 
+        HashSet<Integer> set = new HashSet<>();
+        ArrayList<Integer> res = new ArrayList<>();
+ 
+        for (int num : arr) {
+            if (!set.contains(num)) {
+                set.add(num);
+                res.add(num);
+            }
+        }
+ 
+        return res;
+    }
+}
