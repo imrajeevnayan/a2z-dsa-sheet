@@ -4,13 +4,11 @@
  * URL: https://www.interviewbit.com/problems/allocate-books/
  * Language: Text
  * Difficulty: Medium
- * Topics: Programming, Binary Search, Upcoming Masterclass: Build a Career in DevOps, Cloud Computing & Cyber Security Register Now ->, Description, Discussion, Submissions, Hints
+ * Topics: Programming, Binary Search, Description, Discussion, Submissions, Hints, Request X Chocolates 38 Minutes Easy Asked in:, Maximize the Matrix 47 Minutes Medium Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-16T12:45:13.116Z
+ * Synced: 2026-12-07T11:35:07.091Z
  */
 
-public class Solution {
-    public int books(int[] A, int B) {
-    }
-}
+A = [12, 34, 67, 90]
+B = 2
