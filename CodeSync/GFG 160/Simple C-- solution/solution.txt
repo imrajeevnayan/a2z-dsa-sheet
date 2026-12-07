@@ -7,27 +7,18 @@
  * Topics: Expected Complexities, Topic Tags, Searching, Related Articles, Count 1s Sorted Binary Array
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-07T12:13:26.263Z
+ * Synced: 2026-12-07T12:13:56.374Z
  */
 
 class Solution {
     public int countOnes(int[] arr) {
+        int cnt = 0;
 
-        int n = arr.length;
-        int low = 0, high = n - 1;
-        int firstZero = n;
-
-        while (low <= high) {
-            int mid = low + (high - low) / 2;
-
-            if (arr[mid] == 0) {
-                firstZero = mid;
-                high = mid - 1;
-            } else {
-                low = mid + 1;
-            }
+        for (int num : arr) {
+            if (num == 1) cnt++;
+            else break;
         }
 
-        return firstZero;
+        return cnt;
     }
 }
