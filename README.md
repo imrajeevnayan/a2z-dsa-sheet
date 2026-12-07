@@ -524,3 +524,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 485 | [Search in Sorted Matrix](https://www.geeksforgeeks.org/problems/search-in-a-matrix-1587115621/1?source=explore) | GeeksForGeeks | Medium | 07 Dec 2026 | 05:39 pm |
 | 486 | [Search in a Row-Column Sorted](https://www.geeksforgeeks.org/problems/search-in-a-matrix17201720/1?source=explore) | GeeksForGeeks | Easy | 07 Dec 2026 | 05:42 pm |
 | 487 | [Count 1's in binary array](https://www.geeksforgeeks.org/problems/count-1s-in-binary-array-1587115620/1?source=explore) | GeeksForGeeks | Easy | 07 Dec 2026 | 05:43 pm |
+| 488 | [Search in K-Step Array](https://www.geeksforgeeks.org/problems/searching-in-an-array-where-adjacent-differ-by-at-most-k0456/1?source=explore) | GeeksForGeeks | Easy | 07 Dec 2026 | 05:45 pm |

@@ -1,11 +1,11 @@
 {
-  "totalSolved": 485,
+  "totalSolved": 486,
   "currentStreak": 10,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-07",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
-    "easy": 171,
+    "easy": 172,
     "medium": 267,
     "hard": 25,
     "basic": 22
@@ -495,7 +495,8 @@
     "GeeksForGeeks_Shortest_Path_with_at_most_k_Nodes": true,
     "GeeksForGeeks_Search_in_Sorted_Matrix": true,
     "GeeksForGeeks_Search_in_a_Row-Column_Sorted": true,
-    "GeeksForGeeks_Count_1's_in_binary_array": true
+    "GeeksForGeeks_Count_1's_in_binary_array": true,
+    "GeeksForGeeks_Search_in_K-Step_Array": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -568,7 +569,7 @@
     "2026-12-04": 12,
     "2026-12-05": 6,
     "2026-12-06": 8,
-    "2026-12-07": 5
+    "2026-12-07": 6
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1053,6 +1054,7 @@
     "Shortest Path with at most k Nodes",
     "Search in Sorted Matrix",
     "Search in a Row-Column Sorted",
-    "Count 1's in binary array"
+    "Count 1's in binary array",
+    "Search in K-Step Array"
   ]
 }
