@@ -1,12 +1,12 @@
 {
-  "totalSolved": 487,
+  "totalSolved": 488,
   "currentStreak": 10,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-07",
-  "todayCount": 7,
+  "todayCount": 8,
   "difficultyCounts": {
     "easy": 173,
-    "medium": 267,
+    "medium": 268,
     "hard": 25,
     "basic": 22
   },
@@ -497,7 +497,8 @@
     "GeeksForGeeks_Search_in_a_Row-Column_Sorted": true,
     "GeeksForGeeks_Count_1's_in_binary_array": true,
     "GeeksForGeeks_Search_in_K-Step_Array": true,
-    "GeeksForGeeks_Next_Greater_with_Same_Digits": true
+    "GeeksForGeeks_Next_Greater_with_Same_Digits": true,
+    "GeeksForGeeks_Rational_Number_Search": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -570,7 +571,7 @@
     "2026-12-04": 12,
     "2026-12-05": 6,
     "2026-12-06": 8,
-    "2026-12-07": 7
+    "2026-12-07": 8
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1057,6 +1058,7 @@
     "Search in a Row-Column Sorted",
     "Count 1's in binary array",
     "Search in K-Step Array",
-    "Next Greater with Same Digits"
+    "Next Greater with Same Digits",
+    "Rational Number Search"
   ]
 }
