@@ -7,13 +7,12 @@
  * Topics: String, Dynamic Programming, Greedy
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-07T11:02:54.473Z
+ * Synced: 2026-12-07T11:03:00.722Z
  */
 
 // Already fed by a bucket on the left
-            if (i > 0 && arr[i - 1] == 'B') {
-                continue;
-            }
+            if (i > 0 && arr[i - 1] == 'B') continue;
+            
 
             // Prefer placing bucket on the right
             if (i + 1 < arr.length && arr[i + 1] == '.') {
@@ -34,3 +33,5 @@
 class Solution {
     public int minimumBuckets(String hamsters) {
             else {
+                return -1;
+            }
