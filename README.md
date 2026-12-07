@@ -522,3 +522,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 483 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | LeetCode | Medium | 07 Dec 2026 | 04:33 pm |
 | 484 | [Shortest Path with at most k Nodes](https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1) | GeeksForGeeks | Medium | 07 Dec 2026 | 04:34 pm |
 | 485 | [Search in Sorted Matrix](https://www.geeksforgeeks.org/problems/search-in-a-matrix-1587115621/1?source=explore) | GeeksForGeeks | Medium | 07 Dec 2026 | 05:39 pm |
+| 486 | [Search in a Row-Column Sorted](https://www.geeksforgeeks.org/problems/search-in-a-matrix17201720/1?source=explore) | GeeksForGeeks | Easy | 07 Dec 2026 | 05:42 pm |
