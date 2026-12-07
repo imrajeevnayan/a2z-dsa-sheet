@@ -1,0 +1,33 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Simple C++ solution:
+ * URL: https://www.geeksforgeeks.org/problems/count-1s-in-binary-array-1587115620/1
+ * Language: class Solution { public int countOnes(int[] arr) { // code here int cnt=0; for(int i=0; i<arr.Length; i++){ if(arr[i] == 1) cnt++; } return cnt; } }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Searching, Related Articles, Count 1s Sorted Binary Array
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-07T12:13:26.263Z
+ */
+
+class Solution {
+    public int countOnes(int[] arr) {
+
+        int n = arr.length;
+        int low = 0, high = n - 1;
+        int firstZero = n;
+
+        while (low <= high) {
+            int mid = low + (high - low) / 2;
+
+            if (arr[mid] == 0) {
+                firstZero = mid;
+                high = mid - 1;
+            } else {
+                low = mid + 1;
+            }
+        }
+
+        return firstZero;
+    }
+}
