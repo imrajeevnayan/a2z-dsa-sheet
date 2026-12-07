@@ -520,3 +520,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 481 | [Union of 2 Sorted Arrays](https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1?source=explore) | GeeksForGeeks | Medium | 06 Dec 2026 | 02:39 pm |
 | 482 | [Count Pairs in a sorted array whose sum is less than target](https://www.geeksforgeeks.org/problems/count-pairs-in-a-sorted-array-whose-sum-is-less-than-target/1?source=explore) | GeeksForGeeks | Easy | 06 Dec 2026 | 02:41 pm |
 | 483 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | LeetCode | Medium | 07 Dec 2026 | 04:33 pm |
+| 484 | [Shortest Path with at most k Nodes](https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1) | GeeksForGeeks | Medium | 07 Dec 2026 | 04:34 pm |
