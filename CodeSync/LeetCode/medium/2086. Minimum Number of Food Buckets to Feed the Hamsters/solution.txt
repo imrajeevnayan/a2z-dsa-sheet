@@ -1,17 +1,36 @@
 /*
  * Platform: LeetCode
  * Problem: 2086. Minimum Number of Food Buckets to Feed the Hamsters
- * URL: https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/?envType=daily-question&envId=2026-12-07
+ * URL: https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/?envType=daily-question&envId=2026-12-07
  * Language: Daily Question
  * Difficulty: Medium
  * Topics: String, Dynamic Programming, Greedy
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-07T11:02:06.077Z
+ * Synced: 2026-12-07T11:02:52.489Z
  */
 
+// Already fed by a bucket on the left
+            if (i > 0 && arr[i - 1] == 'B') {
+                continue;
+            }
+
+            // Prefer placing bucket on the right
+            if (i + 1 < arr.length && arr[i + 1] == '.') {
+                arr[i + 1] = 'B';
+                buckets++;
+            }
+            // Otherwise place on the left
+            else if (i > 0 && arr[i - 1] == '.') {
+                arr[i - 1] = 'B';
+                buckets++;
+            }
+            // No place for a bucket
+            if (arr[i] != 'H') {
+                continue;
+
+        for (int i = 0; i < arr.length; i++) {
+        char[] arr = hamsters.toCharArray();
+        int buckets = 0;
 class Solution {
     public int minimumBuckets(String hamsters) {
-        
-    }
-}
