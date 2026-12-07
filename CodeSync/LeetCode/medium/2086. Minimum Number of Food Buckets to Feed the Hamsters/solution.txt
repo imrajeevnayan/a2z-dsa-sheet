@@ -2,15 +2,16 @@
  * Platform: LeetCode
  * Problem: 2086. Minimum Number of Food Buckets to Feed the Hamsters
  * URL: https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/?envType=daily-question&envId=2026-12-07
- * Language: Text
+ * Language: Daily Question
  * Difficulty: Medium
  * Topics: String, Dynamic Programming, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-07T11:02:03.341Z
+ * Synced: 2026-12-07T11:02:06.077Z
  */
 
-Input: hamsters = "H..H"
-Output: 2
-Explanation: We place two food buckets at indices 1 and 2.
-It can be shown that if we place only one food bucket, one of the hamsters will not be fed.
+class Solution {
+    public int minimumBuckets(String hamsters) {
+        
+    }
+}
