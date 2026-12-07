@@ -1,0 +1,32 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Search in a Row-Column Sorted
+ * URL: https://www.geeksforgeeks.org/problems/search-in-a-matrix17201720/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags, Paytm, Accolite, Amazon, Microsoft, Snapdeal, MakeMyTrip
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-07T12:12:12.354Z
+ */
+
+class Solution {
+    public static boolean matSearch(int[][] mat, int x) {
+
+        int n = mat.length;
+        int m = mat[0].length;
+
+        int row = 0;
+        int col = m - 1;
+
+        while (row < n && col >= 0) {
+
+            if (mat[row][col] == x)  return true;
+        
+            if (mat[row][col] > x)  col--;
+            else row++;
+        }
+
+        return false;
+    }
+}
