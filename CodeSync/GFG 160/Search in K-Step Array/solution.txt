@@ -1,0 +1,25 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Search in K-Step Array
+ * URL: https://www.geeksforgeeks.org/problems/searching-in-an-array-where-adjacent-differ-by-at-most-k0456/1
+ * Language: int findStepKeyIndex(vector<int>& arr, int k, int x) { // code here int i; for(i=0;i<arr.size();i++){ if(arr[i]==x){ return i; } } return -1; }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Arrays, Searching, Related Articles, Searching Array Adjacent Differ K
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-07T12:15:11.889Z
+ */
+
+class Solution {
+    public int findStepKeyIndex(int[] arr, int k, int x) {
+        int i = 0;
+        while (i < arr.length) {
+
+            if (arr[i] == x)  return i;
+    
+            int jump = Math.max(1, Math.abs(arr[i] - x) / k);
+            i += jump;
+        }
+        return -1;
+    }
+}
