@@ -1,12 +1,12 @@
 {
-  "totalSolved": 482,
+  "totalSolved": 483,
   "currentStreak": 10,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-07",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 169,
-    "medium": 266,
+    "medium": 267,
     "hard": 25,
     "basic": 22
   },
@@ -492,7 +492,8 @@
     "GeeksForGeeks_Union_of_2_Sorted_Arrays": true,
     "GeeksForGeeks_Count_Pairs_in_a_sorted_array_whose_sum_is_less_than_target": true,
     "LeetCode_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters": true,
-    "GeeksForGeeks_Shortest_Path_with_at_most_k_Nodes": true
+    "GeeksForGeeks_Shortest_Path_with_at_most_k_Nodes": true,
+    "GeeksForGeeks_Search_in_Sorted_Matrix": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -565,7 +566,7 @@
     "2026-12-04": 12,
     "2026-12-05": 6,
     "2026-12-06": 8,
-    "2026-12-07": 2
+    "2026-12-07": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1047,6 +1048,7 @@
     "Union of 2 Sorted Arrays",
     "Count Pairs in a sorted array whose sum is less than target",
     "Minimum Number of Food Buckets to Feed the Hamsters",
-    "Shortest Path with at most k Nodes"
+    "Shortest Path with at most k Nodes",
+    "Search in Sorted Matrix"
   ]
 }
