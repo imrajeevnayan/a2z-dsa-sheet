@@ -1,18 +1,17 @@
 /*
  * Platform: LeetCode
  * Problem: 2256. Minimum Average Difference
- * URL: https://leetcode.com/problems/minimum-average-difference/?envType=daily-question&envId=2026-12-08
+ * URL: https://leetcode.com/problems/minimum-average-difference/submissions/2212062199/?envType=daily-question&envId=2026-12-08
  * Language: Daily Question
  * Difficulty: Medium
  * Topics: Array, Prefix Sum
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-08T06:13:59.730Z
+ * Runtime: 0 ms
+ * Memory: 92.56 MB
+ * Synced: 2026-12-08T06:24:46.944Z
  */
 
-totalSum += num;
+for (int num : nums) totalSum += num;
         
-
         long leftSum = 0;
         long minDiff = Long.MAX_VALUE;
         int answer = 0;
@@ -30,9 +29,8 @@ totalSum += num;
             if (diff < minDiff) {
                 minDiff = diff;
                 answer = i;
-        long totalSum = 0;
-        for (int num : nums) {
-        int n = nums.length;
-        
-class Solution {
-    public int minimumAverageDifference(int[] nums) {
+            }
+        }
+        return answer;
+    }
+}
