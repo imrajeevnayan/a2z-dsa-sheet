@@ -7,7 +7,7 @@
  * Topics: Array, Two Pointers, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T16:45:22.024Z
+ * Synced: 2026-12-08T16:45:25.635Z
  */
 
 class Solution {
@@ -28,7 +28,8 @@ class Solution {
                 j--;
             k--;
         while(j>=0){
-            arr1[k]=arr2[]
+            arr1[k]=arr2[j];
         }
     }
+            
 }
