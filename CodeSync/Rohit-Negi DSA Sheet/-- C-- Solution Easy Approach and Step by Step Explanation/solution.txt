@@ -1,55 +1,48 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: 🌟 C++ Solution || Easy Approach and Step by Step Explanation
- * URL: https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1
- * Language: class Solution { void dfs(int node, vector<bool> &visited, vector<vector<int>> &adj, stack<int> &st) { visited[node] = true; for (int &adjNode : adj[node]) { if (!visited[adjNode]) { dfs(adjNode, visited, adj, st); } } st.push(node); } void dfs1(int node, vector<bool> &visited, vector<vector<int>> &revAdj) { visited[node] = true; for (int &adjNode : revAdj[node]) { if (!visited[adjNode]) dfs1(adjNode, visited, revAdj); } } public: int countSCC(vector<vector<int>> &adj) { // code here int V = adj.size(); int result = 0; vector<vector<int>> revAdj(V); vector<bool> visited(V, false); stack<int> st; for (int i = 0; i < V; ++i) { for (int &node : adj[i]) { revAdj[node].push_back(i); } } for (int i = 0; i < V; ++i) { if (!visited[i]) dfs(i, visited, adj, st); } fill(visited.begin(), visited.end(), false); while (!st.empty()) { int node = st.top(); st.pop(); if (!visited[node]) { dfs1(node, visited, revAdj); result++; } } return result; } };
+ * URL: https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1
+ * Language: public int primMST(ArrayList<ArrayList<ArrayList<Integer>>> adj) { boolean[] inTree = new boolean[adj.size()]; PriorityQueue<int[]> candidates = new PriorityQueue<>(Comparator.comparingInt(edge -> edge[1])); candidates.add(new int[]{0, 0}); int totalWeight = 0; int chosen = 0; while (chosen < adj.size() && !candidates.isEmpty()) { int[] candidate = candidates.remove(); int vertex = candidate[0]; if (inTree[vertex]) { continue; } inTree[vertex] = true; totalWeight += candidate[1]; chosen++; for (ArrayList<Integer> edge : adj.get(vertex)) { int neighbor = edge.get(0); if (!inTree[neighbor]) { candidates.add(new int[]{neighbor, edge.get(1)}); } } } return totalWeight; }
  * Difficulty: Unknown
- * Topics: Expected Complexities, Topic Tags, Graph, Related Articles, Strongly Connected Components
+ * Topics: Expected Complexities, Company Tags FlipkartAmazonMicrosoftSamsungCisco, Company Tags, Flipkart, Amazon, Microsoft, Samsung, Cisco
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-05T11:46:35.875Z
+ * Synced: 2026-12-08T17:56:26.226Z
  */
 
 class Solution {
-
-    public int countSCC(ArrayList<ArrayList<Integer>> adj) {
+    public int primMST(ArrayList<ArrayList<ArrayList<Integer>>> adj) {
 
         int V = adj.size();
+        PriorityQueue<int[]> pq = new PriorityQueue<>((a, b) -> a[1] - b[1]);
 
-        Stack<Integer> stack = new Stack<>();
         boolean[] vis = new boolean[V];
 
-        // Step 1: Fill stack according to finish time
-        for (int i = 0; i < V; i++) {
-            if (!vis[i]) {
-                dfs1(i, adj, vis, stack);
+        pq.offer(new int[]{0, 0}); // {node, weight}
+        int mstWeight = 0;
+
+        while (!pq.isEmpty()) {
+            int[] curr = pq.poll();
+
+            int node = curr[0];
+            int wt = curr[1];
+
+            if (vis[node]) continue;
+            
+
+            vis[node] = true;
+            mstWeight += wt;
+
+            for (ArrayList<Integer> edge : adj.get(node)) {
+                int nextNode = edge.get(0);
+                int nextWt = edge.get(1);
+
+                if (!vis[nextNode]) {
+                    pq.offer(new int[]{nextNode, nextWt});
+                }
             }
         }
 
-        // Step 2: Reverse graph
-        ArrayList<ArrayList<Integer>> transpose = new ArrayList<>();
-
-        for (int i = 0; i < V; i++) {
-            transpose.add(new ArrayList<>());
-        }
-
-        for (int u = 0; u < V; u++) {
-            for (int v : adj.get(u)) {
-                transpose.get(v).add(u);
-            }
-        }
-
-        Arrays.fill(vis, false);
-
-        int sccCount = 0;
-
-        // Step 3: DFS on transpose graph
-        while (!stack.isEmpty()) {
-
-            int node = stack.pop();
-
-            if (!vis[node]) {
-                dfs2(node, transpose, vis);
-                sccCount++;
-            }
-        }
+        return mstWeight;
+    }
+}
