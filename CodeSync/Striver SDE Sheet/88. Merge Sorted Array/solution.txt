@@ -7,7 +7,7 @@
  * Topics: Array, Two Pointers, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T16:43:09.201Z
+ * Synced: 2026-12-08T16:43:18.717Z
  */
 
 class Solution {
@@ -17,7 +17,9 @@ class Solution {
         int k=m+n-1;
 
         while(i >=0 && j>=0){
-            if(arr1[i]>arr2[j])
+            if(arr1[i]>arr2[j]){
         }
+                arr
+            }
     }
 }
