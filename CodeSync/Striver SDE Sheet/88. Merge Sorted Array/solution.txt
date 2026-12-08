@@ -7,7 +7,7 @@
  * Topics: Array, Two Pointers, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T16:45:07.987Z
+ * Synced: 2026-12-08T16:45:12.452Z
  */
 
 class Solution {
@@ -25,8 +25,10 @@ class Solution {
             else{
                 arr[k]=arr[j];
             }
-    }
                 j--;
             k--;
-        while(j>=0){}
+        while(j>=0){
+            arr1
+        }
+    }
 }
