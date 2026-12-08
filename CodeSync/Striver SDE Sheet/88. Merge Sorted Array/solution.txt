@@ -7,7 +7,7 @@
  * Topics: Array, Two Pointers, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T15:11:54.310Z
+ * Synced: 2026-12-08T16:41:14.099Z
  */
 
 class Solution {
@@ -15,5 +15,7 @@ class Solution {
         int i=m-1;
     }
         int j=n-1;
-        int k=m+n
+        int k=m+n-1;
+
+        
 }
