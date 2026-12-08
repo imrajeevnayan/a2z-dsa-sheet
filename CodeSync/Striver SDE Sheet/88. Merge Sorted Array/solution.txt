@@ -7,11 +7,11 @@
  * Topics: Array, Two Pointers, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T15:11:39.758Z
+ * Synced: 2026-12-08T15:11:43.737Z
  */
 
 class Solution {
     public void merge(int[] nums1, int m, int[] nums2, int n) {
-        i
+        int i=m-1
     }
 }
