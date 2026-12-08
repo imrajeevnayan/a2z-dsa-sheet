@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1712. Ways to Split Array Into Three Subarrays
+ * URL: https://leetcode.com/problems/ways-to-split-array-into-three-subarrays/description/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Array, Two Pointers, Binary Search, Prefix Sum
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-08T06:16:02.907Z
+ */
+
+Input: nums = [1,1,1]
+Output: 1
+Explanation: The only good way to split nums is [1] [1] [1].
