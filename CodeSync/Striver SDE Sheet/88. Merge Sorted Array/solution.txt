@@ -7,7 +7,7 @@
  * Topics: Array, Two Pointers, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T16:42:38.596Z
+ * Synced: 2026-12-08T16:42:49.570Z
  */
 
 class Solution {
@@ -17,7 +17,7 @@ class Solution {
         int k=m+n-1;
 
         while(i >=0 && j>=0){
-            if(ar)
+            if(arr1 > )
         }
     }
 }
