@@ -1,12 +1,12 @@
 {
-  "totalSolved": 490,
+  "totalSolved": 491,
   "currentStreak": 11,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-08",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 173,
-    "medium": 270,
+    "medium": 271,
     "hard": 25,
     "basic": 22
   },
@@ -500,7 +500,8 @@
     "GeeksForGeeks_Next_Greater_with_Same_Digits": true,
     "GeeksForGeeks_Rational_Number_Search": true,
     "LeetCode_Minimum_Average_Difference": true,
-    "LeetCode_Number_of_Ways_to_Split_Array": true
+    "LeetCode_Number_of_Ways_to_Split_Array": true,
+    "LeetCode_Take_K_of_Each_Character_From_Left_and_Right": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -574,7 +575,7 @@
     "2026-12-05": 6,
     "2026-12-06": 8,
     "2026-12-07": 8,
-    "2026-12-08": 2
+    "2026-12-08": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1064,6 +1065,7 @@
     "Next Greater with Same Digits",
     "Rational Number Search",
     "Minimum Average Difference",
-    "Number of Ways to Split Array"
+    "Number of Ways to Split Array",
+    "Take K of Each Character From Left and Right"
   ]
 }

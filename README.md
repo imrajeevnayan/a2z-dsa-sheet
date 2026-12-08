@@ -529,3 +529,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 490 | [Rational Number Search](https://www.geeksforgeeks.org/problems/find-rational-number/1?source=explore) | GeeksForGeeks | Medium | 07 Dec 2026 | 05:48 pm |
 | 491 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | LeetCode | Medium | 08 Dec 2026 | 11:44 am |
 | 492 | [Number of Ways to Split Array](https://leetcode.com/problems/number-of-ways-to-split-array/) | LeetCode | Medium | 08 Dec 2026 | 11:45 am |
+| 493 | [Take K of Each Character From Left and Right](https://leetcode.com/problems/take-k-of-each-character-from-left-and-right/) | LeetCode | Medium | 08 Dec 2026 | 11:24 pm |
