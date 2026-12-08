@@ -7,7 +7,7 @@
  * Topics: Array, Two Pointers, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T16:43:52.052Z
+ * Synced: 2026-12-08T16:43:59.233Z
  */
 
 class Solution {
@@ -23,7 +23,7 @@ class Solution {
             }
                 i--;
             else{
-                arr1[i]
+                aee
             }
     }
 }
