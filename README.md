@@ -528,3 +528,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 489 | [Next Greater with Same Digits](https://www.geeksforgeeks.org/problems/next-greater-number-set-digits3503/1?source=explore) | GeeksForGeeks | Easy | 07 Dec 2026 | 05:47 pm |
 | 490 | [Rational Number Search](https://www.geeksforgeeks.org/problems/find-rational-number/1?source=explore) | GeeksForGeeks | Medium | 07 Dec 2026 | 05:48 pm |
 | 491 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | LeetCode | Medium | 08 Dec 2026 | 11:44 am |
+| 492 | [Number of Ways to Split Array](https://leetcode.com/problems/number-of-ways-to-split-array/) | LeetCode | Medium | 08 Dec 2026 | 11:45 am |
