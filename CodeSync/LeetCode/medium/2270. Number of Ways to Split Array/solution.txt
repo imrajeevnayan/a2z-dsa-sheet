@@ -2,19 +2,16 @@
  * Platform: LeetCode
  * Problem: 2270. Number of Ways to Split Array
  * URL: https://leetcode.com/problems/number-of-ways-to-split-array/description/
- * Language: Text
+ * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Prefix Sum
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T06:14:35.947Z
+ * Synced: 2026-12-08T06:14:38.765Z
  */
 
-Input: nums = [10,4,-8,7]
-Output: 2
-Explanation: 
-There are three ways of splitting nums into two non-empty parts:
-- Split nums at index 0. Then, the first part is [10], and its sum is 10. The second part is [4,-8,7], and its sum is 3. Since 10 >= 3, i = 0 is a valid split.
-- Split nums at index 1. Then, the first part is [10,4], and its sum is 14. The second part is [-8,7], and its sum is -1. Since 14 >= -1, i = 1 is a valid split.
-- Split nums at index 2. Then, the first part is [10,4,-8], and its sum is 6. The second part is [7], and its sum is 7. Since 6 < 7, i = 2 is not a valid split.
-Thus, the number of valid splits in nums is 2.
+class Solution {
+    public int waysToSplitArray(int[] nums) {
+        
+    }
+}
