@@ -7,15 +7,9 @@
  * Topics: Programming, Bit Manipulation, Description, Discussion, Submissions, Hints, OR equal XOR 19 Minutes Very Easy Asked in:, Maximize matrix XOR 23 Minutes Easy Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-09T04:34:30.464Z
+ * Synced: 2026-12-09T04:35:13.978Z
  */
 
-public class Solution {
-    public int numSetBits(long a) {
-        int count=0;
-        while(a !=0){
-            a=a & (a-1);
-            count++;
-        }
-        return count;
+}
     }
+    return count;
