@@ -1,0 +1,16 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2301. Match Substring After Replacement
+ * URL: https://leetcode.com/problems/match-substring-after-replacement/
+ * Language: Text
+ * Difficulty: Hard
+ * Topics: Array, Hash Table, String, String Matching
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-09T04:52:26.444Z
+ */
+
+Input: s = "fool3e7bar", sub = "leet", mappings = [["e","3"],["t","7"],["t","8"]]
+Output: true
+Explanation: Replace the first 'e' in sub with '3' and 't' in sub with '7'.
+Now sub = "l3e7" is a substring of s, so we return true.
