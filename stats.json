@@ -1,13 +1,13 @@
 {
-  "totalSolved": 493,
+  "totalSolved": 494,
   "currentStreak": 12,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-09",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 173,
     "medium": 272,
-    "hard": 26,
+    "hard": 27,
     "basic": 22
   },
   "syncedProblems": {
@@ -503,7 +503,8 @@
     "LeetCode_Number_of_Ways_to_Split_Array": true,
     "LeetCode_Take_K_of_Each_Character_From_Left_and_Right": true,
     "GeeksForGeeks_Minimum_Spanning_Tree": true,
-    "LeetCode_Match_Substring_After_Replacement": true
+    "LeetCode_Match_Substring_After_Replacement": true,
+    "GeeksForGeeks_Minimum_Weight_Cycle": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -578,7 +579,7 @@
     "2026-12-06": 8,
     "2026-12-07": 8,
     "2026-12-08": 4,
-    "2026-12-09": 1
+    "2026-12-09": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1071,6 +1072,7 @@
     "Number of Ways to Split Array",
     "Take K of Each Character From Left and Right",
     "Minimum Spanning Tree",
-    "Match Substring After Replacement"
+    "Match Substring After Replacement",
+    "Minimum Weight Cycle"
   ]
 }

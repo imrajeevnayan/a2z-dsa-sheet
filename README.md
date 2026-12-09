@@ -532,3 +532,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 493 | [Take K of Each Character From Left and Right](https://leetcode.com/problems/take-k-of-each-character-from-left-and-right/) | LeetCode | Medium | 08 Dec 2026 | 11:24 pm |
 | 494 | [Minimum Spanning Tree](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) | GeeksForGeeks | Medium | 08 Dec 2026 | 11:26 pm |
 | 495 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | LeetCode | Hard | 09 Dec 2026 | 10:23 am |
+| 496 | [Minimum Weight Cycle](https://www.geeksforgeeks.org/problems/minimum-weight-cycle/1) | GeeksForGeeks | Hard | 09 Dec 2026 | 10:24 am |
