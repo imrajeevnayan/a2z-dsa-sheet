@@ -531,3 +531,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 492 | [Number of Ways to Split Array](https://leetcode.com/problems/number-of-ways-to-split-array/) | LeetCode | Medium | 08 Dec 2026 | 11:45 am |
 | 493 | [Take K of Each Character From Left and Right](https://leetcode.com/problems/take-k-of-each-character-from-left-and-right/) | LeetCode | Medium | 08 Dec 2026 | 11:24 pm |
 | 494 | [Minimum Spanning Tree](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) | GeeksForGeeks | Medium | 08 Dec 2026 | 11:26 pm |
+| 495 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | LeetCode | Hard | 09 Dec 2026 | 10:23 am |
