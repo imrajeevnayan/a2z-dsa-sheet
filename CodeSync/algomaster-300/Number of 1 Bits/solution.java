@@ -7,7 +7,7 @@
  * Topics: Programming, Bit Manipulation, Description, Discussion, Submissions, Hints, OR equal XOR 19 Minutes Very Easy Asked in:, Maximize matrix XOR 23 Minutes Easy Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-09T04:38:40.975Z
+ * Synced: 2026-12-09T04:38:43.492Z
  */
 
 }
@@ -15,6 +15,6 @@
     return count;
 
     }
-        co
+        count++;
        a=a & (a-1)
     while (a > 0) {
