@@ -7,7 +7,22 @@
  * Topics: Programming, Bit Manipulation, Description, Discussion, Submissions, Hints, OR equal XOR 19 Minutes Very Easy Asked in:, Maximize matrix XOR 23 Minutes Easy Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-09T04:50:24.517Z
+ * Synced: 2026-12-09T04:50:24.963Z
  */
 
-A = 18
+public class Solution {
+    public int solve(int A) {
+        // Edge case: A = 0 ke saare bits zero hain
+        if (A == 0) return 32; // ya return 0, depending on problem
+        
+        int count = 0;
+        
+        // Jab tak A > 0 hai aur uska last bit 0 hai
+        while (A > 0 && (A & 1) == 0) {
+            count++;       // Ek trailing zero mil gaya
+            A = A >> 1;    // Number ko right shift karo (next bit check ke liye)
+        }
+        
+        return count;
+    }
+}
