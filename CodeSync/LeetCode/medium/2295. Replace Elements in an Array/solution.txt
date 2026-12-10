@@ -7,11 +7,29 @@
  * Topics: Array, Hash Table, Simulation
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-10T18:22:50.448Z
+ * Synced: 2026-12-10T18:23:21.080Z
  */
 
 class Solution {
     public int[] arrayChange(int[] nums, int[][] operations) {
+
+        HashMap<Integer, Integer> map = new HashMap<>();
+
+        for (int i = 0; i < nums.length; i++) { map.put(nums[i], i);
         
+
+        for (int[] op : operations) {
+            int oldVal = op[0];
+            int newVal = op[1];
+
+            int idx = map.get(oldVal);
+
+            nums[idx] = newVal;
+
+            map.remove(oldVal);
+            map.put(newVal, idx);
+        }
+
+        return nums;
     }
 }
