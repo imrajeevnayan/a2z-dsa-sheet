@@ -2,18 +2,16 @@
  * Platform: LeetCode
  * Problem: 2295. Replace Elements in an Array
  * URL: https://leetcode.com/problems/replace-elements-in-an-array/
- * Language: Text
+ * Language: Daily Question
  * Difficulty: Medium
  * Topics: Array, Hash Table, Simulation
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-10T18:22:47.239Z
+ * Synced: 2026-12-10T18:22:50.448Z
  */
 
-Input: nums = [1,2,4,6], operations = [[1,3],[4,7],[6,1]]
-Output: [3,2,7,1]
-Explanation: We perform the following operations on nums:
-- Replace the number 1 with 3. nums becomes [3,2,4,6].
-- Replace the number 4 with 7. nums becomes [3,2,7,6].
-- Replace the number 6 with 1. nums becomes [3,2,7,1].
-We return the final array [3,2,7,1].
+class Solution {
+    public int[] arrayChange(int[] nums, int[][] operations) {
+        
+    }
+}
