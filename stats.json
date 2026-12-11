@@ -1,11 +1,11 @@
 {
-  "totalSolved": 498,
-  "currentStreak": 14,
+  "totalSolved": 499,
+  "currentStreak": 15,
   "maxStreak": 36,
-  "lastSyncDate": "2026-12-11",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-12",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 174,
+    "easy": 175,
     "medium": 275,
     "hard": 27,
     "basic": 22
@@ -508,7 +508,8 @@
     "LeetCode_Replace_Elements_in_an_Array": true,
     "GeeksForGeeks_Unique_Number_I": true,
     "LeetCode_Subsequence_After_One_Replacement": true,
-    "GeeksForGeeks_Graph_Diameter": true
+    "GeeksForGeeks_Graph_Diameter": true,
+    "GeeksForGeeks_Reverse_First_K_of_Queue": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -585,7 +586,8 @@
     "2026-12-08": 4,
     "2026-12-09": 2,
     "2026-12-10": 1,
-    "2026-12-11": 3
+    "2026-12-11": 3,
+    "2026-12-12": 1
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1083,6 +1085,7 @@
     "Replace Elements in an Array",
     "Unique Number I",
     "Subsequence After One Replacement",
-    "Graph Diameter"
+    "Graph Diameter",
+    "Reverse First K of Queue"
   ]
 }
