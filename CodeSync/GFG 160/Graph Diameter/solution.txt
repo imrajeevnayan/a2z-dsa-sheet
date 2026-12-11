@@ -1,0 +1,53 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Graph Diameter
+ * URL: https://www.geeksforgeeks.org/problems/diameter-of-a-graph/1
+ * Language: class Solution { int ans=0; public int diameter(ArrayList<ArrayList<Integer>> adj) { // Code here int [] visited = new int[adj.size()]; dfs(adj, visited, 0); return ans; } int dfs(ArrayList<ArrayList<Integer>> adj, int [] visited, int src){ visited[src] = 1; int temp1 = 0; for(int nbr: adj.get(src)){ if(visited[nbr] != 1){ int temp2 = 1 + dfs(adj, visited, nbr); ans = Math.max(ans, temp1+temp2); if(temp2 >= temp1){ temp1 = temp2; } } } return temp1; } }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags NPCI, Company Tags, NPCI, Topic Tags, Graph, DFS, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-11T04:16:48.229Z
+ */
+
+class Solution {
+
+    public int diameter(ArrayList<ArrayList<Integer>> adj) {
+        int farthest = bfs(0, adj)[0];
+
+        int[] result = bfs(farthest, adj);
+
+        return result[1];
+    }
+
+    private int[] bfs(int start, ArrayList<ArrayList<Integer>> adj) {
+        int n = adj.size();
+
+        Queue<Integer> q = new LinkedList<>();
+        boolean[] visited = new boolean[n];
+        int[] dist = new int[n];
+
+        q.offer(start);
+        visited[start] = true;
+
+        int farthestNode = start;
+
+        while (!q.isEmpty()) {
+            int node = q.poll();
+
+            for (int nei : adj.get(node)) {
+                if (!visited[nei]) {
+                    visited[nei] = true;
+                    dist[nei] = dist[node] + 1;
+                    q.offer(nei);
+
+                    if (dist[nei] > dist[farthestNode]) {
+                        farthestNode = nei;
+                    }
+                }
+            }
+        }
+
+        return new int[]{farthestNode, dist[farthestNode]};
+    }
+}
