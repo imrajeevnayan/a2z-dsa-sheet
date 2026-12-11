@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Stack, Queue, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-11T18:30:59.830Z
+ * Synced: 2026-12-11T18:31:07.653Z
  */
 
 class Solution {
@@ -20,6 +20,7 @@ class Solution {
         while(!st.isEmpty()){
             q.add(st.pop());
         }
-        int n=q.si
+        int n=q.size()-;
+        
     }
 }
