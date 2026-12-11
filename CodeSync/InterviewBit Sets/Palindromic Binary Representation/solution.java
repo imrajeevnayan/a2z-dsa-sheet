@@ -7,10 +7,7 @@
  * Topics: Programming, Bit Manipulation, Description, Discussion, Submissions, Hints, OR equal XOR 19 Minutes Very Easy Asked in:, Maximize matrix XOR 23 Minutes Easy Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-11T04:43:29.049Z
+ * Synced: 2026-12-11T04:43:27.756Z
  */
 
-public class Solution {
-    public int solve(int A) {
-    }
-}
+Output goes here... Test/Submit
