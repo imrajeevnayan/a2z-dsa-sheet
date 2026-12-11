@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Stack, Queue, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-11T18:28:07.104Z
+ * Synced: 2026-12-11T18:28:12.041Z
  */
 
 class Solution {
@@ -16,6 +16,7 @@ class Solution {
         //stack me daloo k element
         for(int i=0;i<k;i++)st.push(q.poll());
     
-        // phir se queue me daloo stack s
+        // phir se queue me daloo stack se
+        whil
     }
 }
