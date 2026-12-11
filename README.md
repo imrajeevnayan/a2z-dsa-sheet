@@ -535,3 +535,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 496 | [Minimum Weight Cycle](https://www.geeksforgeeks.org/problems/minimum-weight-cycle/1) | GeeksForGeeks | Hard | 09 Dec 2026 | 10:24 am |
 | 497 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode | Medium | 10 Dec 2026 | 11:53 pm |
 | 498 | [Unique Number I](https://www.geeksforgeeks.org/problems/find-unique-number/1) | GeeksForGeeks | Easy | 11 Dec 2026 | 09:14 am |
+| 499 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | LeetCode | Medium | 11 Dec 2026 | 09:45 am |
