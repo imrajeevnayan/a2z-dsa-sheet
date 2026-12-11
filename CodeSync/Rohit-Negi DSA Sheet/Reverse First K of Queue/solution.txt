@@ -7,12 +7,12 @@
  * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Stack, Queue, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-11T18:25:08.583Z
+ * Synced: 2026-12-11T18:25:14.177Z
  */
 
 class Solution {
     public Queue<Integer> reverseFirstK(Queue<Integer> q, int k) {
         // code here
-        
+    
     }
 }
