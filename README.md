@@ -536,3 +536,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 497 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode | Medium | 10 Dec 2026 | 11:53 pm |
 | 498 | [Unique Number I](https://www.geeksforgeeks.org/problems/find-unique-number/1) | GeeksForGeeks | Easy | 11 Dec 2026 | 09:14 am |
 | 499 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | LeetCode | Medium | 11 Dec 2026 | 09:45 am |
+| 500 | [Graph Diameter](https://www.geeksforgeeks.org/problems/diameter-of-a-graph/1) | GeeksForGeeks | Medium | 11 Dec 2026 | 09:46 am |
