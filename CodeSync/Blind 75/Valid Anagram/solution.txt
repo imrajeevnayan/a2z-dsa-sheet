@@ -1,24 +1,18 @@
 /*
- * Platform: LeetCode
+ * Platform: NeetCode
  * Problem: Valid Anagram
- * URL: https://leetcode.com/problems/valid-anagram/submissions/2141038812/
- * Language: Problem List
- * Difficulty: Unknown
- * Topics: Uncategorized
- * Runtime: 3 ms
- * Memory: 44.52 MB
- * Synced: 2026-09-14T04:26:19.885Z
+ * URL: https://neetcode.io/problems/is-anagram/question
+ * Language: s
+ * Difficulty: Easy
+ * Topics: Easy Topics Company Tags Hints, Topics, Company Tags, Hints, Hash Table String Sorting, Hash Table, String, Sorting
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-11T04:13:47.964Z
  */
 
-1class Solution {
-2    public boolean isAnagram(String s, String t) {
-3        if(s.length()!=t.length())return false;
-4        int freq[]=new int[26];
-5        for(char c:s.toCharArray())freq[c-'a']++;
-6        for(char c:t.toCharArray())freq[c-'a']--;
-7        for(int f:freq){
-8            if(f!=0)return false;
-9        }
-10        return true;
-11    }
-12}
+class Solution {
+    public boolean isAnagram(String s, String t) {
+        if(s.length()!=t.length())return false;
+         int freq[]=new int[26];
+         for(int i=0;i<s.length();i++){
+            freq[s.charAt(i)-'a']++;
