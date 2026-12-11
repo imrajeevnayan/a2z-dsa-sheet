@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3983. Subsequence After One Replacement
+ * URL: https://leetcode.com/problems/subsequence-after-one-replacement/
+ * Language: Daily Question
+ * Difficulty: Medium
+ * Topics: Two Pointers, String
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-11T04:14:41.729Z
+ */
+
+class Solution {
+    public boolean canMakeSubsequence(String s, String t) {
+        
+    }
+}
