@@ -1,19 +1,19 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: Unique Number I
- * URL: https://www.geeksforgeeks.org/batch/gfg-160-problems/track/bit-manipulation-gfg-160
- * Language: Java (21)
+ * URL: https://www.geeksforgeeks.org/problems/find-unique-number/1
+ * Language: C++ (17)
  * Difficulty: Unknown
  * Topics: Expected Complexities, Company Tags, NPCI, Ola Cabs, Amazon, Microsoft, Codenation, Qualcomm
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-08-23T08:19:58.814Z
+ * Synced: 2026-12-11T03:43:27.493Z
  */
 
 class Solution {
-    public int findUnique(int[] arr) {
-      int res=0;
-      for(int n :arr)res^=n;
-      return res;
+  public:
+    int findUnique(vector<int> &arr) {
+        // code here
+        
     }
-}
+};
