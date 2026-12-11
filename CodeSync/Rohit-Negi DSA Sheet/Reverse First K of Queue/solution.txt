@@ -2,16 +2,16 @@
  * Platform: GeeksforGeeks
  * Problem: Reverse First K of Queue
  * URL: https://www.geeksforgeeks.org/problems/reverse-first-k-elements-of-queue/1
- * Language: Java (21)
+ * Language: class Solution { public: queue<int> reverseFirstK(queue<int> q, int k) { if (k > q.size()) return q; stack<int> temp; for (int i = 0; i < k; i++) { temp.push(q.front()); q.pop(); } while (!temp.empty()) { q.push(temp.top()); temp.pop(); } int remaining = q.size() - k; for (int i = 0; i < remaining; i++) { q.push(q.front()); q.pop(); } return q; } };
  * Difficulty: Unknown
  * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Stack, Queue, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-11T18:25:16.839Z
+ * Synced: 2026-12-11T18:25:20.898Z
  */
 
 class Solution {
     public Queue<Integer> reverseFirstK(Queue<Integer> q, int k) {
-        S
+        Stack<I
     }
 }
