@@ -7,7 +7,7 @@
  * Topics: Array, Two Pointers, Sorting
  * Runtime: 1 ms
  * Memory: N/A
- * Synced: 2026-12-12T04:56:29.500Z
+ * Synced: 2026-12-12T04:56:42.886Z
  */
 
 while (left < right) {
@@ -23,11 +23,16 @@ while (left < right) {
                     left++;
                     right--;
                 } else if (sum < 0) left++;
-                else  right--;
-    
-            }
-        }
+            
+            int right = n - 1;
+            int left = i + 1;
+            
+            // Duplicate skip for first element
+            if (i > 0 && nums[i] == nums[i - 1]) continue;
+        for (int i = 0; i < n - 2; i++) {
         
-        return result;
-    }
-}
+        int n = nums.length;
+        List<List<Integer>> result = new ArrayList<>();
+        Arrays.sort(nums);
+    public List<List<Integer>> threeSum(int[] nums) {
+class Solution {
