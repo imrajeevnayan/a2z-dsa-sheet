@@ -1,12 +1,12 @@
 {
-  "totalSolved": 504,
+  "totalSolved": 505,
   "currentStreak": 15,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-12",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
     "easy": 176,
-    "medium": 279,
+    "medium": 280,
     "hard": 27,
     "basic": 22
   },
@@ -514,7 +514,8 @@
     "GeeksForGeeks_Minimum_Height_Roots": true,
     "LeetCode_Minimum_Sum_of_Mountain_Triplets_I": true,
     "GeeksForGeeks_Maximum_Length": true,
-    "LeetCode_Interval_List_Intersections": true
+    "LeetCode_Interval_List_Intersections": true,
+    "LeetCode_Maximum_Matching_of_Players_With_Trainers": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -592,7 +593,7 @@
     "2026-12-09": 2,
     "2026-12-10": 1,
     "2026-12-11": 3,
-    "2026-12-12": 6
+    "2026-12-12": 7
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1096,6 +1097,7 @@
     "Minimum Height Roots",
     "Minimum Sum of Mountain Triplets I",
     "Maximum Length",
-    "Interval List Intersections"
+    "Interval List Intersections",
+    "Maximum Matching of Players With Trainers"
   ]
 }
