@@ -7,14 +7,10 @@
  * Topics: Array
  * Runtime: 0 ms
  * Memory: 43.35 MB
- * Synced: 2026-12-12T10:10:04.904Z
+ * Synced: 2026-12-12T10:10:07.986Z
  */
 
-int ans = Integer.MAX_VALUE;
-
-        for (int j = 1; j < n - 1; j++) {
-            int leftMin = Integer.MAX_VALUE;
-            int rightMin = Integer.MAX_VALUE;
+int rightMin = Integer.MAX_VALUE;
 
             for (int i = 0; i < j; i++) {
                 if (nums[i] < nums[j]) {
@@ -33,7 +29,10 @@ int ans = Integer.MAX_VALUE;
             }
         }
 
+
+        for (int j = 1; j < n - 1; j++) {
+            int leftMin = Integer.MAX_VALUE;
         int n = nums.length;
+        int ans = Integer.MAX_VALUE;
 class Solution {
     public int minimumSum(int[] nums) {
-        return ans == Integer.MAX_VALUE ? -1 : ans;
