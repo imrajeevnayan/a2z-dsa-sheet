@@ -7,11 +7,11 @@
  * Topics: Hash Table, String
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-12T19:00:50.325Z
+ * Synced: 2026-12-12T19:00:50.507Z
  */
 
 class Solution {
     public boolean isIsomorphic(String s, String t) {
-        int[] a = new int[256], b = new int[256];
-
-        for (int i = 0; i < s.length(); i++) {
+        
+    }
+}
