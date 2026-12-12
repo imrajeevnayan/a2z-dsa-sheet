@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table, Matrix
  * Runtime: 0 ms
  * Memory: 46.97 MB
- * Synced: 2026-12-12T18:59:41.055Z
+ * Synced: 2026-12-12T18:59:50.932Z
  */
 
 boolean[] col = new boolean[n];
@@ -30,9 +30,6 @@ boolean[] col = new boolean[n];
                 }
             }
         }
-
         boolean[] row = new boolean[m];
-        int m = matrix.length;
-        int n = matrix[0].length;
-class Solution {
-    public void setZeroes(int[][] matrix) {
+    }
+}
