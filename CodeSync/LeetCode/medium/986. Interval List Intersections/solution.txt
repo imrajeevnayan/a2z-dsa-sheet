@@ -7,7 +7,7 @@
  * Topics: Array, Two Pointers, Sweep Line
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-12T10:21:40.071Z
+ * Synced: 2026-12-12T10:21:42.898Z
  */
 
 class Solution {
@@ -26,9 +26,8 @@ class Solution {
             }
 
             if (firstList[i][1] < secondList[j][1]) i++;
-            else {
-        j++;
-            
+            else j++;
+        
         }
 
         return ans.toArray(new int[ans.size()][]);
