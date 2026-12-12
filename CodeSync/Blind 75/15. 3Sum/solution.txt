@@ -1,17 +1,16 @@
 /*
  * Platform: LeetCode
  * Problem: 15. 3Sum
- * URL: https://leetcode.com/problems/3sum/description/
- * Language: Problem List
+ * URL: https://leetcode.com/problems/3sum/
+ * Language: Two Pointers (Copy-two-pointers)
  * Difficulty: Medium
  * Topics: Array, Two Pointers, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-25T10:58:13.900Z
+ * Synced: 2026-12-12T04:55:42.408Z
  */
 
-class Solution {
-    public List<List<Integer>> threeSum(int[] nums) {
+public List<List<Integer>> threeSum(int[] nums) {
         Arrays.sort(nums);
         List<List<Integer>> result = new ArrayList<>();
         int n = nums.length;
@@ -36,3 +35,5 @@ class Solution {
                     left++;
                     right--;
                 } else if (sum < 0) {
+                    left++;
+                } else {
