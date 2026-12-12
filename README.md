@@ -541,3 +541,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 502 | [Cat and Hat](https://www.geeksforgeeks.org/problems/cat-and-hat-python/1?source=explore) | GeeksForGeeks | Medium | 12 Dec 2026 | 11:53 am |
 | 503 | [Minimum Height Roots](https://www.geeksforgeeks.org/problems/minimum-height-roots/1) | GeeksForGeeks | Medium | 12 Dec 2026 | 01:18 pm |
 | 504 | [Minimum Sum of Mountain Triplets I](https://leetcode.com/problems/minimum-sum-of-mountain-triplets-i/) | LeetCode | Easy | 12 Dec 2026 | 03:39 pm |
+| 505 | [Maximum Length](https://www.geeksforgeeks.org/problems/maximum-length--170647/1?source=explore) | GeeksForGeeks | Medium | 12 Dec 2026 | 03:42 pm |
