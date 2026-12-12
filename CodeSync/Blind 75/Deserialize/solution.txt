@@ -1,0 +1,13 @@
+/*
+ * Platform: InterviewBit
+ * Problem: Deserialize
+ * URL: https://www.interviewbit.com/problems/deserialize/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Programming, Strings, Description, Discussion, Submissions, Hints, 78.0%
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-12T15:56:21.764Z
+ */
+
+A = 'scaler6~academy7~'
