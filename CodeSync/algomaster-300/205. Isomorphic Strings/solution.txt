@@ -7,7 +7,7 @@
  * Topics: Hash Table, String
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-12T19:01:39.683Z
+ * Synced: 2026-12-12T19:01:45.269Z
  */
 
 HashMap<Character, Character> mapTS = new HashMap<>();
@@ -22,10 +22,9 @@ HashMap<Character, Character> mapTS = new HashMap<>();
             
 
             if (mapTS.containsKey(c2)) {
-                if (mapTS.get(c2) != c1) {
-     return false;
+                if (mapTS.get(c2) != c1)  return false;
                 
-            } else {
+            else 
                 mapTS.put(c2, c1);
             }
         }
