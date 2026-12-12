@@ -7,11 +7,30 @@
  * Topics: Array, Math, Greedy, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-12T10:26:23.577Z
+ * Synced: 2026-12-12T10:26:45.667Z
  */
 
-class Solution {
-    public long maxProduct(int[] nums) {
-        
+for (int num : nums) {
+            if (num > max1) {
+                max2 = max1;
+                max1 = num;
+            } else if (num > max2) {
+                max2 = num;
+            }
+
+            if (num < min1) {
+                min2 = min1;
+                min1 = num;
+            } else if (num < min2) {
+                min2 = num;
+            }
+        }
+
+        long pair1 = max1 * max2;
+        long pair2 = min1 * min2;
+
+        long bestPair = Math.max(Math.abs(pair1), Math.abs(pair2));
+
+        return bestPair * 100000L;
     }
 }
