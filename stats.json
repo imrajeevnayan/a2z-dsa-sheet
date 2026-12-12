@@ -1,11 +1,11 @@
 {
-  "totalSolved": 501,
+  "totalSolved": 502,
   "currentStreak": 15,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-12",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
-    "easy": 175,
+    "easy": 176,
     "medium": 277,
     "hard": 27,
     "basic": 22
@@ -511,7 +511,8 @@
     "GeeksForGeeks_Graph_Diameter": true,
     "GeeksForGeeks_Reverse_First_K_of_Queue": true,
     "GeeksForGeeks_Cat_and_Hat": true,
-    "GeeksForGeeks_Minimum_Height_Roots": true
+    "GeeksForGeeks_Minimum_Height_Roots": true,
+    "LeetCode_Minimum_Sum_of_Mountain_Triplets_I": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -589,7 +590,7 @@
     "2026-12-09": 2,
     "2026-12-10": 1,
     "2026-12-11": 3,
-    "2026-12-12": 3
+    "2026-12-12": 4
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1090,6 +1091,7 @@
     "Graph Diameter",
     "Reverse First K of Queue",
     "Cat and Hat",
-    "Minimum Height Roots"
+    "Minimum Height Roots",
+    "Minimum Sum of Mountain Triplets I"
   ]
 }
