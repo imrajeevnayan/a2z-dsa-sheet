@@ -1,12 +1,12 @@
 {
-  "totalSolved": 507,
+  "totalSolved": 508,
   "currentStreak": 16,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-13",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 176,
-    "medium": 281,
+    "medium": 282,
     "hard": 28,
     "basic": 22
   },
@@ -517,7 +517,8 @@
     "LeetCode_Interval_List_Intersections": true,
     "LeetCode_Maximum_Matching_of_Players_With_Trainers": true,
     "LeetCode_Largest_Merge_Of_Two_Strings": true,
-    "GeeksForGeeks_Longest_Cycle_in_Special_Graph": true
+    "GeeksForGeeks_Longest_Cycle_in_Special_Graph": true,
+    "LeetCode_Set_Matrix_Zeroes": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -596,7 +597,7 @@
     "2026-12-10": 1,
     "2026-12-11": 3,
     "2026-12-12": 8,
-    "2026-12-13": 1
+    "2026-12-13": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1103,6 +1104,7 @@
     "Interval List Intersections",
     "Maximum Matching of Players With Trainers",
     "Largest Merge Of Two Strings",
-    "Longest Cycle in Special Graph"
+    "Longest Cycle in Special Graph",
+    "Set Matrix Zeroes"
   ]
 }
