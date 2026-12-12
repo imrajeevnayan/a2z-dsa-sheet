@@ -5,35 +5,34 @@
  * Language: Top Interview 150
  * Difficulty: Medium
  * Topics: Array, Hash Table, Matrix
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-12T18:59:07.097Z
+ * Runtime: 0 ms
+ * Memory: 46.97 MB
+ * Synced: 2026-12-12T18:59:41.055Z
  */
 
-for (int i = 1; i < m; i++) {
-            for (int j = 1; j < n; j++) {
-        // Mark rows and columns
-        }
+boolean[] col = new boolean[n];
 
-            }
-                break;
-                firstColZero = true;
-            if (matrix[i][0] == 0) {
+        // Mark rows and columns containing 0
         for (int i = 0; i < m; i++) {
-        // Check first column
-
-        }
+            for (int j = 0; j < n; j++) {
+                if (matrix[i][j] == 0) {
+                    row[i] = true;
+                    col[j] = true;
+                }
             }
-                break;
-            if (matrix[0][j] == 0) {
-                firstRowZero = true;
-        // Check first row
-        for (int j = 0; j < n; j++) {
-        boolean firstColZero = false;
+        }
 
+        // Set elements to 0
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                if (row[i] || col[j]) {
+                    matrix[i][j] = 0;
+                }
+            }
+        }
 
-        boolean firstRowZero = false;
+        boolean[] row = new boolean[m];
         int m = matrix.length;
         int n = matrix[0].length;
-    public void setZeroes(int[][] matrix) {
 class Solution {
+    public void setZeroes(int[][] matrix) {
