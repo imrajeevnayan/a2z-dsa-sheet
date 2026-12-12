@@ -7,29 +7,26 @@
  * Topics: Hash Table, String
  * Runtime: 0 ms
  * Memory: 43.06 MB
- * Synced: 2026-12-12T19:03:11.565Z
+ * Synced: 2026-12-12T19:03:25.921Z
  */
 
 char c2 = t.charAt(i);
 
-            if (mapST.containsKey(c1)) {
-                if (mapST.get(c1) != c2) {
-                    return false;
-                }
-            } else {
-                mapST.put(c1, c2);
-            }
+            if (mapS[c1] != mapT[c2]) {
+        return false;
+            
 
-            if (mapTS.containsKey(c2)) {
-                if (mapTS.get(c2) != c1) {
-                    return false;
-                }
-            } else {
-                mapTS.put(c2, c1);
-            }
+            mapS[c1] = i + 1;
+            mapT[c2] = i + 1;
         }
 
         return true;
-            char c1 = s.charAt(i);
     }
 }
+class Solution {
+    public boolean isIsomorphic(String s, String t) {
+        int[] mapS = new int[256];
+        int[] mapT = new int[256];
+
+        for (int i = 0; i < s.length(); i++) {
+            char c1 = s.charAt(i);
