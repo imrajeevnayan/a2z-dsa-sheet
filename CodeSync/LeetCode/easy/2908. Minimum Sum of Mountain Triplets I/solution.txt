@@ -2,17 +2,16 @@
  * Platform: LeetCode
  * Problem: 2908. Minimum Sum of Mountain Triplets I
  * URL: https://leetcode.com/problems/minimum-sum-of-mountain-triplets-i/
- * Language: Problem List Previous: 2907. Maximum Profitable Triplets With Increasing Prices I Next: 2909. Minimum Sum of Mountain Triplets II
+ * Language: Problem List
  * Difficulty: Easy
  * Topics: Array
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-12T10:08:26.367Z
+ * Synced: 2026-12-12T10:08:35.084Z
  */
 
-Input: nums = [8,6,1,5,3]
-Output: 9
-Explanation: Triplet (2, 3, 4) is a mountain triplet of sum 9 since: 
-- 2 < 3 < 4
-- nums[2] < nums[3] and nums[4] < nums[3]
-And the sum of this triplet is nums[2] + nums[3] + nums[4] = 9. It can be shown that there are no mountain triplets with a sum of less than 9.
+class Solution {
+    public int minimumSum(int[] nums) {
+        
+    }
+}
