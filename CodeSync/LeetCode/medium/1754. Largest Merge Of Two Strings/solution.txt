@@ -1,0 +1,21 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1754. Largest Merge Of Two Strings
+ * URL: https://leetcode.com/problems/largest-merge-of-two-strings/
+ * Language: Problem List Previous: 1753. Maximum Score From Removing Stones Next: 1755. Closest Subsequence Sum
+ * Difficulty: Medium
+ * Topics: Two Pointers, String, Greedy
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-12T10:23:34.982Z
+ */
+
+Input: word1 = "cabaa", word2 = "bcaaa"
+Output: "cbcabaaaaa"
+Explanation: One way to get the lexicographically largest merge is:
+- Take from word1: merge = "c", word1 = "abaa", word2 = "bcaaa"
+- Take from word2: merge = "cb", word1 = "abaa", word2 = "caaa"
+- Take from word2: merge = "cbc", word1 = "abaa", word2 = "aaa"
+- Take from word1: merge = "cbca", word1 = "baa", word2 = "aaa"
+- Take from word1: merge = "cbcab", word1 = "aa", word2 = "aaa"
+- Append the remaining 5 a's from word1 and word2 at the end of merge.
