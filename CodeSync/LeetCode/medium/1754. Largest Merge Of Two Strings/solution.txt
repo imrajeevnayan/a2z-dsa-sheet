@@ -7,7 +7,7 @@
  * Topics: Two Pointers, String, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-12T10:24:29.345Z
+ * Synced: 2026-12-12T10:24:34.564Z
  */
 
 class Solution {
@@ -18,11 +18,8 @@ class Solution {
 
         while (i < word1.length() && j < word2.length()) {
             if (word1.substring(i).compareTo(word2.substring(j)) > 0)  ans.append(word1.charAt(i++));
-            else {
-    ans.append(word2.charAt(j++));
-            
+            else ans.append(word2.charAt(j++));
         }
-
         while (i < word1.length()) {
             ans.append(word1.charAt(i++));
         }
