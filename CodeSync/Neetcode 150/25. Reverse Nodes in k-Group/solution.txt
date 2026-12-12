@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 25. Reverse Nodes in k-Group
+ * URL: https://leetcode.com/problems/reverse-nodes-in-k-group/
+ * Language: Problem List Previous: 24. Swap Nodes in Pairs Next: 26. Remove Duplicates from Sorted Array
+ * Difficulty: Hard
+ * Topics: Linked List, Recursion
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-11T18:35:38.741Z
+ */
+
+Input: head = [1,2,3,4,5], k = 2
+Output: [2,1,4,3,5]
