@@ -7,7 +7,7 @@
  * Topics: Hash Table, String
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-12T19:01:29.398Z
+ * Synced: 2026-12-12T19:01:34.226Z
  */
 
 HashMap<Character, Character> mapTS = new HashMap<>();
@@ -17,9 +17,8 @@ HashMap<Character, Character> mapTS = new HashMap<>();
             char c2 = t.charAt(i);
 
             if (mapST.containsKey(c1)) {
-                if (mapST.get(c1) != c2)  return false;
-           
-            else  mapST.put(c1, c2);
+                if (mapST.get(c1) != c2)  return false;   
+             else  mapST.put(c1, c2);
             
 
             if (mapTS.containsKey(c2)) {
@@ -36,3 +35,4 @@ class Solution {
     public boolean isIsomorphic(String s, String t) {
         return true;
     }
+}
