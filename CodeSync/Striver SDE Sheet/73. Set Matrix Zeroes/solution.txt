@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 73. Set Matrix Zeroes
+ * URL: https://leetcode.com/problems/set-matrix-zeroes/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Array, Hash Table, Matrix
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-12T18:58:29.800Z
+ */
+
+Input: matrix = [[1,1,1],[1,0,1],[1,1,1]]
+Output: [[1,0,1],[0,0,0],[1,0,1]]
