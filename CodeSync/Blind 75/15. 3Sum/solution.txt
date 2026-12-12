@@ -5,17 +5,12 @@
  * Language: Two Pointers (Copy-two-pointers)
  * Difficulty: Medium
  * Topics: Array, Two Pointers, Sorting
- * Runtime: N/A
+ * Runtime: 1 ms
  * Memory: N/A
- * Synced: 2026-12-12T04:55:58.014Z
+ * Synced: 2026-12-12T04:56:17.822Z
  */
 
-if (i > 0 && nums[i] == nums[i - 1]) continue;
-            
-            int left = i + 1;
-            int right = n - 1;
-            
-            while (left < right) {
+while (left < right) {
                 int sum = nums[i] + nums[left] + nums[right];
                 
                 if (sum == 0) {
@@ -28,7 +23,7 @@ if (i > 0 && nums[i] == nums[i - 1]) continue;
                     left++;
                     right--;
                 } else if (sum < 0) {
-                    left++;
+    left++;
                 } else {
                     right--;
                 }
@@ -37,3 +32,4 @@ if (i > 0 && nums[i] == nums[i - 1]) continue;
         
         return result;
     }
+}
