@@ -5,13 +5,35 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Array
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-12T10:08:35.084Z
+ * Runtime: 0 ms
+ * Memory: 43.35 MB
+ * Synced: 2026-12-12T10:10:04.904Z
  */
 
+int ans = Integer.MAX_VALUE;
+
+        for (int j = 1; j < n - 1; j++) {
+            int leftMin = Integer.MAX_VALUE;
+            int rightMin = Integer.MAX_VALUE;
+
+            for (int i = 0; i < j; i++) {
+                if (nums[i] < nums[j]) {
+                    leftMin = Math.min(leftMin, nums[i]);
+                }
+            }
+
+            for (int k = j + 1; k < n; k++) {
+                if (nums[k] < nums[j]) {
+                    rightMin = Math.min(rightMin, nums[k]);
+                }
+            }
+
+            if (leftMin != Integer.MAX_VALUE && rightMin != Integer.MAX_VALUE) {
+                ans = Math.min(ans, leftMin + nums[j] + rightMin);
+            }
+        }
+
+        int n = nums.length;
 class Solution {
     public int minimumSum(int[] nums) {
-        
-    }
-}
+        return ans == Integer.MAX_VALUE ? -1 : ans;
