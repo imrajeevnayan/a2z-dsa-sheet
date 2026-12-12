@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 986. Interval List Intersections
+ * URL: https://leetcode.com/problems/interval-list-intersections/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Array, Two Pointers, Sweep Line
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-12T10:20:48.571Z
+ */
+
+Input: firstList = [[0,2],[5,10],[13,23],[24,25]], secondList = [[1,5],[8,12],[15,24],[25,26]]
+Output: [[1,2],[5,5],[8,10],[15,23],[24,24],[25,25]]
