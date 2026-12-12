@@ -7,7 +7,7 @@
  * Topics: Array, Two Pointers, Sorting
  * Runtime: 1 ms
  * Memory: N/A
- * Synced: 2026-12-12T04:56:25.066Z
+ * Synced: 2026-12-12T04:56:29.500Z
  */
 
 while (left < right) {
@@ -23,9 +23,8 @@ while (left < right) {
                     left++;
                     right--;
                 } else if (sum < 0) left++;
-                else {
-             right--;
-                
+                else  right--;
+    
             }
         }
         
