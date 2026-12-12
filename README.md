@@ -545,3 +545,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 506 | [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | LeetCode | Medium | 12 Dec 2026 | 03:52 pm |
 | 507 | [Maximum Matching of Players With Trainers](https://leetcode.com/problems/maximum-matching-of-players-with-trainers/) | LeetCode | Medium | 12 Dec 2026 | 03:53 pm |
 | 508 | [Largest Merge Of Two Strings](https://leetcode.com/problems/largest-merge-of-two-strings/) | LeetCode | Medium | 12 Dec 2026 | 03:55 pm |
+| 509 | [Longest Cycle in Special Graph](https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1) | GeeksForGeeks | Hard | 13 Dec 2026 | 12:26 am |
