@@ -1,12 +1,12 @@
 {
-  "totalSolved": 500,
+  "totalSolved": 501,
   "currentStreak": 15,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-12",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 175,
-    "medium": 276,
+    "medium": 277,
     "hard": 27,
     "basic": 22
   },
@@ -510,7 +510,8 @@
     "LeetCode_Subsequence_After_One_Replacement": true,
     "GeeksForGeeks_Graph_Diameter": true,
     "GeeksForGeeks_Reverse_First_K_of_Queue": true,
-    "GeeksForGeeks_Cat_and_Hat": true
+    "GeeksForGeeks_Cat_and_Hat": true,
+    "GeeksForGeeks_Minimum_Height_Roots": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -588,7 +589,7 @@
     "2026-12-09": 2,
     "2026-12-10": 1,
     "2026-12-11": 3,
-    "2026-12-12": 2
+    "2026-12-12": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1088,6 +1089,7 @@
     "Subsequence After One Replacement",
     "Graph Diameter",
     "Reverse First K of Queue",
-    "Cat and Hat"
+    "Cat and Hat",
+    "Minimum Height Roots"
   ]
 }
