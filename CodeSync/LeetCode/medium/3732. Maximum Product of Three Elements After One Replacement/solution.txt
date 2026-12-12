@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3732. Maximum Product of Three Elements After One Replacement
+ * URL: https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/
+ * Language: Daily Question
+ * Difficulty: Medium
+ * Topics: Array, Math, Greedy, Sorting
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-12T10:26:23.577Z
+ */
+
+class Solution {
+    public long maxProduct(int[] nums) {
+        
+    }
+}
