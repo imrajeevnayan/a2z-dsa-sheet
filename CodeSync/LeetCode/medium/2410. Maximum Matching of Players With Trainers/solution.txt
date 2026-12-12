@@ -1,0 +1,19 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2410. Maximum Matching of Players With Trainers
+ * URL: https://leetcode.com/problems/maximum-matching-of-players-with-trainers/
+ * Language: Problem List Previous: 2409. Count Days Spent Together Next: 2411. Smallest Subarrays With Maximum Bitwise OR
+ * Difficulty: Medium
+ * Topics: Array, Two Pointers, Greedy, Sorting
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-12T10:22:07.935Z
+ */
+
+Input: players = [4,7,9], trainers = [8,2,5,8]
+Output: 2
+Explanation:
+One of the ways we can form two matchings is as follows:
+- players[0] can be matched with trainers[0] since 4 <= 8.
+- players[1] can be matched with trainers[3] since 7 <= 8.
+It can be proven that 2 is the maximum number of matchings that can be formed.
