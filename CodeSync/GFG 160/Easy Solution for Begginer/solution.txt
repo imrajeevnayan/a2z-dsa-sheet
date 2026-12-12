@@ -1,0 +1,52 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Easy Solution for Begginer
+ * URL: https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1
+ * Language: class Solution { vector<vector<int>> toAdj(int v, vector<vector<int>>& edges){ vector<vector<int>> adj(v); for(auto it: edges){ int u = it[0]; int v = it[1]; adj[u].push_back(v); } return adj; } // state: 0 = unvisited, 1 = in current DFS path, 2 = fully processed void dfs(int u, int d, vector<vector<int>>& adj, vector<int> &depth, vector<int> &state, int &maxLen ){ state[u] = 1; depth[u] = d; for(auto it: adj[u]){ if(state[it] == 0){ dfs(it, d+1, adj, depth, state, maxLen); } else if(state[it] == 1){ int currDepth = d - depth[it] + 1; maxLen = max(maxLen, currDepth); } } state[u] = 2; } public: int longestCycle(int v, vector<vector<int>>& edges) { vector<vector<int>> adj = toAdj(v, edges); vector<int> depth(v, 0); vector<int> state(v, 0); // 0=unvisited, 1=in-stack, 2=done int maxLen = -1; for(int i=0; i<v; i++){ if(state[i] == 0){ dfs(i, 0, adj, depth, state, maxLen); } } if(maxLen <= 0){ return -1; } return maxLen; } }; /* 7 7 0 5 1 0 2 4 3 1 4 6 5 6 6 3 8 8 0 1 1 2 2 3 3 0 4 1 5 4 6 2 7 6 */
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags GoogleJUSPAYAmazon, Company Tags, Google, JUSPAY, Amazon, Topic Tags, Graph
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-12T18:56:49.199Z
+ */
+
+class Solution {
+    int ans = -1;
+
+    public int longestCycle(ArrayList<ArrayList<Integer>> adj) {
+        int n = adj.size();
+
+        boolean[] visited = new boolean[n];
+        int[] pathIndex = new int[n];
+
+        for (int i = 0; i < n; i++) {
+            if (!visited[i]) {
+                dfs(i, adj, visited, pathIndex, 0);
+            }
+        }
+
+        return ans;
+    }
+
+    private void dfs(int node, ArrayList<ArrayList<Integer>> adj,
+                     boolean[] visited, int[] pathIndex, int depth) {
+
+        visited[node] = true;
+        pathIndex[node] = depth;
+
+        if (adj.get(node).size() > 0) {
+            int next = adj.get(node).get(0);
+
+            if (!visited[next]) {
+                dfs(next, adj, visited, pathIndex, depth + 1);
+            } 
+            else if (pathIndex[next] != -1) {
+                // cycle found
+                ans = Math.max(ans, depth - pathIndex[next] + 1);
+            }
+        }
+
+        // remove from current DFS path
+        pathIndex[node] = -1;
+    }
+}
