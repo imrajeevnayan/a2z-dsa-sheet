@@ -1,0 +1,19 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2746. Decremental String Concatenation
+ * URL: https://leetcode.com/problems/decremental-string-concatenation/
+ * Language: Problem List Previous: 2745. Construct the Longest New String Next: 2747. Count Zero Request Servers
+ * Difficulty: Medium
+ * Topics: Array, String, Dynamic Programming
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-12T10:25:46.513Z
+ */
+
+Input: words = ["aa","ab","bc"]
+Output: 4
+Explanation: In this example, we can perform join operations in the following order to minimize the length of str2: 
+str0 = "aa"
+str1 = join(str0, "ab") = "aab"
+str2 = join(str1, "bc") = "aabc" 
+It can be shown that the minimum possible length of str2 is 4.
