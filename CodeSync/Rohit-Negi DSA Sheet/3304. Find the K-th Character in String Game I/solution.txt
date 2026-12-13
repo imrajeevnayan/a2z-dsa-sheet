@@ -7,7 +7,11 @@
  * Topics: Math, Bit Manipulation, Recursion, Simulation
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-13T05:41:07.058Z
+ * Synced: 2026-12-13T05:41:07.297Z
  */
 
-word = "a"
+class Solution {
+    public String shiftingLetters(String s, int[] shifts) {
+        
+    }
+}
