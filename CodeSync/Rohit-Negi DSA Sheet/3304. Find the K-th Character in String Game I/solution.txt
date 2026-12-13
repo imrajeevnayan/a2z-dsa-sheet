@@ -7,12 +7,12 @@
  * Topics: Math, Bit Manipulation, Recursion, Simulation
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-13T05:44:35.415Z
+ * Synced: 2026-12-13T05:44:37.727Z
  */
 
 class Solution {
     public char kthCharacter(int k) {
         
     }
-        StringBuider word=new St
+        StringBuider word=new StringBuide
 }
