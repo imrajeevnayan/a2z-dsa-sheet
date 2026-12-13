@@ -1,0 +1,29 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Removing Consecutive Balls with Same Color and Radius using Stack in Java/C++ !!!
+ * URL: https://www.geeksforgeeks.org/problems/remove-the-balls--170647/1
+ * Language: public static int finLength(int N, int[] color, int[] radius) { // code here Stack<Integer> stack = new Stack<>(); // create a stack to store ball indices for (int i = 0; i < N; i++) { // iterate over all balls if (!stack.isEmpty() && // check if the stack is not empty and color[i] == color[stack.peek()] && // the current ball has the same color as the top ball in the stack and radius[i] == radius[stack.peek()]) { // the current ball has the same radius as the top ball in the stack stack.pop(); // remove the top ball from the stack } else { stack.push(i); // add the current ball to the stack } } return stack.size(); // return the size of the remaining balls in the stack }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Stack, Related Articles, Length Of Array After Removing Consecutive Balls
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-13T15:54:52.293Z
+ */
+
+class Solution {
+    public int findLength(int[] color, int[] radius) {
+        Stack<int[]> st = new Stack<>();
+
+        for (int i = 0; i < color.length; i++) {
+            if (!st.isEmpty() &&st.peek()[0] == color[i] &&
+                st.peek()[1] == radius[i]) {
+
+                st.pop(); // remove both matching balls
+            } else {
+                st.push(new int[]{color[i], radius[i]});
+            }
+        }
+
+        return st.size();
+    }
+}
