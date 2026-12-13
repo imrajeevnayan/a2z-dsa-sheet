@@ -7,14 +7,27 @@
  * Topics: String, Dynamic Programming, Longest Common Subsequence
  * Runtime: 0 ms
  * Memory: 48.26 MB
- * Synced: 2026-12-13T17:08:33.094Z
+ * Synced: 2026-12-13T17:08:39.991Z
  */
 
-"sea"
-"eat"
-"delete"
-"leet"
-231
-403
-231
-403
+for (char ch : s2.toCharArray()) {
+            sum2 += ch;
+        }
+
+        int[][] dp = new int[m + 1][n + 1];
+
+        for (int i = 1; i <= m; i++) {
+            for (int j = 1; j <= n; j++) {
+
+                if (s1.charAt(i - 1) == s2.charAt(j - 1)) {
+
+sum1 += ch;
+        
+
+        for (char ch : s1.toCharArray()) {
+
+        int sum1 = 0, sum2 = 0;
+    public int minimumDeleteSum(String s1, String s2) {
+        int m = s1.length();
+        int n = s2.length();
+class Solution {
