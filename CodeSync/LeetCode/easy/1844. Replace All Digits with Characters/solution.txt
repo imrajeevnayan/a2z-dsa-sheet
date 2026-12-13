@@ -7,7 +7,7 @@
  * Topics: String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-13T05:36:10.353Z
+ * Synced: 2026-12-13T05:36:14.250Z
  */
 
 class Solution {
@@ -16,7 +16,7 @@ class Solution {
        for(int i=1;i<sb.length();i+=2) {
          char prev=sb.charAt(i-1);
          int shift=sb.charAt(i)-'0';
-         s
+         sb.chaa
        }
     }
 }
