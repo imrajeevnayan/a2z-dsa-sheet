@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: Q2. Count Pairs With Equal Digit Sum and Index Gap
+ * URL: https://leetcode.com/contest/weekly-contest-532/problems/count-pairs-with-equal-digit-sum-and-index-gap/description/
+ * Language: Weekly Contest 532
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-13T05:49:40.445Z
+ */
+
+class Solution {
+    public long countPairs(int[] nums, int d) {
+        
+    }
+}
