@@ -6,24 +6,15 @@
  * Difficulty: Medium
  * Topics: String, Dynamic Programming, Longest Common Subsequence
  * Runtime: 0 ms
- * Memory: N/A
- * Synced: 2026-12-13T17:06:15.861Z
+ * Memory: 48.26 MB
+ * Synced: 2026-12-13T17:08:33.094Z
  */
 
-sum += s1.charAt(i++);
-            }
-            return sum;
-        }
-
-        if (dp[i][j] != null)  return dp[i][j];
-        
-        if (s1.charAt(i) == s2.charAt(j)) {
-            return dp[i][j] = solve(i + 1, j + 1, s1, s2, dp);
-        }
-
-        int deleteS1 = s1.charAt(i) + solve(i + 1, j, s1, s2, dp);
-        int deleteS2 = s2.charAt(j) + solve(i, j + 1, s1, s2, dp);
-
-        return dp[i][j] = Math.min(deleteS1, deleteS2);
-    }
-}
+"sea"
+"eat"
+"delete"
+"leet"
+231
+403
+231
+403
