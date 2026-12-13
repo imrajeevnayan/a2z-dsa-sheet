@@ -1,0 +1,40 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Best CPP Solution
+ * URL: https://www.geeksforgeeks.org/problems/count-the-reversals0401/1
+ * Language: class Solution { public: int countMinReversals(string s) { if (s.length() % 2 != 0) return -1; stack<char> st; for (int i = 0; i < s.length(); i++) { if (s[i] == '{') { st.push(s[i]); } else { if (!st.empty() && st.top() == '{') st.pop(); else st.push(s[i]); } } int open = 0, close = 0; while (!st.empty()) { if (st.top() == '{') open++; else close++; st.pop(); } return (open + 1) / 2 + (close + 1) / 2; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Strings, Stack, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-13T15:54:00.420Z
+ */
+
+class Solution {
+    public int countMinReversals(String s) {
+        int n = s.length();
+
+        // Odd length hai toh balance nhi hoga
+        if (n % 2 != 0) return -1;
+        
+        Stack<Character> st = new Stack<>();
+
+        for (char ch : s.toCharArray()) {
+            if (ch == '{')  st.push(ch);
+            else {
+                if (!st.isEmpty() && st.peek() == '{')  st.pop(); // balanced pair found
+                else st.push(ch);
+                
+            }
+        }
+
+        int open = 0, close = 0;
+
+        while (!st.isEmpty()) {
+            if (st.pop() == '{')open++;
+            else  close++;
+        }
+
+        return (open + 1) / 2 + (close + 1) / 2;
+    }
+}
