@@ -7,11 +7,11 @@
  * Topics: String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-13T05:33:29.956Z
+ * Synced: 2026-12-13T05:34:25.916Z
  */
 
 class Solution {
     public String replaceDigits(String s) {
-        char[] arr = s.toCharArray();
-
-        for (int i = 1; i < arr.length; i += 2) {
+       St 
+    }
+}
