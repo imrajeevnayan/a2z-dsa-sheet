@@ -1,12 +1,12 @@
 {
-  "totalSolved": 512,
+  "totalSolved": 513,
   "currentStreak": 16,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-13",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
     "easy": 179,
-    "medium": 283,
+    "medium": 284,
     "hard": 28,
     "basic": 22
   },
@@ -522,7 +522,8 @@
     "LeetCode_Isomorphic_Strings": true,
     "LeetCode_Replace_All_Digits_with_Characters": true,
     "LeetCode_Find_the_K-th_Character_in_String_Game_I": true,
-    "GeeksForGeeks_Minimum_Bracket_Reversals_to_Balance": true
+    "GeeksForGeeks_Minimum_Bracket_Reversals_to_Balance": true,
+    "GeeksForGeeks_Remove_Consecutive_Similar_Balls": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -601,7 +602,7 @@
     "2026-12-10": 1,
     "2026-12-11": 3,
     "2026-12-12": 8,
-    "2026-12-13": 6
+    "2026-12-13": 7
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1113,6 +1114,7 @@
     "Isomorphic Strings",
     "Replace All Digits with Characters",
     "Find the K-th Character in String Game I",
-    "Minimum Bracket Reversals to Balance"
+    "Minimum Bracket Reversals to Balance",
+    "Remove Consecutive Similar Balls"
   ]
 }
