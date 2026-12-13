@@ -548,3 +548,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 509 | [Longest Cycle in Special Graph](https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1) | GeeksForGeeks | Hard | 13 Dec 2026 | 12:26 am |
 | 510 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | LeetCode | Medium | 13 Dec 2026 | 12:29 am |
 | 511 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | LeetCode | Easy | 13 Dec 2026 | 12:32 am |
+| 512 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | LeetCode | Easy | 13 Dec 2026 | 11:09 am |
