@@ -7,7 +7,7 @@
  * Topics: String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-13T05:36:50.252Z
+ * Synced: 2026-12-13T05:36:54.165Z
  */
 
 class Solution {
@@ -19,5 +19,5 @@ class Solution {
          sb.charAt(i,(char)(prev+shift));
        }
     }
-       re
+       return sb.toS
 }
