@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-13T05:50:29.068Z
+ * Synced: 2026-12-13T05:50:40.190Z
  */
 
 class Solution {
@@ -16,8 +16,7 @@ class Solution {
         int[] sum = new int[n];
 
 
-        for (int i = 0; i < n; i++) {
-sum[i] = digitSum(nums[i]);
+        for (int i = 0; i < n; i++) sum[i] = digitSum(nums[i]);
 
 
         long ans = 0;
@@ -25,11 +24,9 @@ sum[i] = digitSum(nums[i]);
 
 
         for (int j = 0; j < n; j++) {
-
-
             if (j - d >= 0) {
                 map.put(sum[j - d],
-                        map.getOrDefault(sum[j - d], 0) + 1);
+map.getOrDefault(sum[j - d], 0) + 1);
             }
 
 
