@@ -1,11 +1,11 @@
 {
-  "totalSolved": 510,
+  "totalSolved": 511,
   "currentStreak": 16,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-13",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
-    "easy": 178,
+    "easy": 179,
     "medium": 282,
     "hard": 28,
     "basic": 22
@@ -520,7 +520,8 @@
     "GeeksForGeeks_Longest_Cycle_in_Special_Graph": true,
     "LeetCode_Set_Matrix_Zeroes": true,
     "LeetCode_Isomorphic_Strings": true,
-    "LeetCode_Replace_All_Digits_with_Characters": true
+    "LeetCode_Replace_All_Digits_with_Characters": true,
+    "LeetCode_Find_the_K-th_Character_in_String_Game_I": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -599,7 +600,7 @@
     "2026-12-10": 1,
     "2026-12-11": 3,
     "2026-12-12": 8,
-    "2026-12-13": 4
+    "2026-12-13": 5
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1109,6 +1110,7 @@
     "Longest Cycle in Special Graph",
     "Set Matrix Zeroes",
     "Isomorphic Strings",
-    "Replace All Digits with Characters"
+    "Replace All Digits with Characters",
+    "Find the K-th Character in String Game I"
   ]
 }
