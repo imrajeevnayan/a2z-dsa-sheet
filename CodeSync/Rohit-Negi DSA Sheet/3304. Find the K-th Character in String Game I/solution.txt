@@ -7,7 +7,7 @@
  * Topics: Math, Bit Manipulation, Recursion, Simulation
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-13T05:46:09.369Z
+ * Synced: 2026-12-13T05:46:17.314Z
  */
 
 class Solution {
@@ -21,5 +21,5 @@ class Solution {
                 char ch=word.charAt(i);
             }
     }
-                word.
+                word.append(c)
 }
