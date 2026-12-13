@@ -5,13 +5,14 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Math, Bit Manipulation, Recursion, Simulation
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-13T05:41:07.297Z
+ * Synced: 2026-12-13T05:44:26.711Z
  */
 
 class Solution {
-    public String shiftingLetters(String s, int[] shifts) {
+    public char kthCharacter(int k) {
         
     }
+        St
 }
