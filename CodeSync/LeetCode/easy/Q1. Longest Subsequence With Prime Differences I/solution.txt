@@ -7,36 +7,11 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-13T05:55:18.960Z
+ * Synced: 2026-12-13T05:55:19.358Z
  */
 
 class Solution {
-    public long countPairs(int[] nums, int d) {
-        int n = nums.length;
-        int[] sum = new int[n];
-
-
-        for (int i = 0; i < n; i++) sum[i] = digitSum(nums[i]);
-
-
-        long ans = 0;
-        Map<Integer, Integer> map = new HashMap<>();
-
-
-        for (int j = 0; j < n; j++) {
-            if (j - d >= 0) {
-                map.put(sum[j - d], map.getOrDefault(sum[j - d], 0) + 1);
-            }
-            ans += map.getOrDefault(sum[j], 0);
-        }
-        return ans;
-    }
-    private int digitSum(int num) {
-        int sum = 0;
-        while (num > 0) {
-            sum += num % 10;
-            num /= 10;
-        }
-        return sum;
+    public int longestGoodSubsequence(int[] nums) {
+        
     }
 }
