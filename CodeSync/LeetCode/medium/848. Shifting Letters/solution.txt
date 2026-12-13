@@ -1,0 +1,18 @@
+/*
+ * Platform: LeetCode
+ * Problem: 848. Shifting Letters
+ * URL: https://leetcode.com/problems/shifting-letters/
+ * Language: Problem List Previous: 847. Shortest Path Visiting All Nodes Next: 849. Maximize Distance to Closest Person
+ * Difficulty: Medium
+ * Topics: Array, String, Prefix Sum
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-13T05:39:59.561Z
+ */
+
+Input: s = "abc", shifts = [3,5,9]
+Output: "rpl"
+Explanation: We start with "abc".
+After shifting the first 1 letters of s by 3, we have "dbc".
+After shifting the first 2 letters of s by 5, we have "igc".
+After shifting the first 3 letters of s by 9, we have "rpl", the answer.
