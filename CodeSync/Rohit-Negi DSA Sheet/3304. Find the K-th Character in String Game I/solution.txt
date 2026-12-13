@@ -7,7 +7,7 @@
  * Topics: Math, Bit Manipulation, Recursion, Simulation
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-13T05:45:44.936Z
+ * Synced: 2026-12-13T05:45:49.906Z
  */
 
 class Solution {
@@ -18,7 +18,7 @@ class Solution {
             for(int i=0;i<n;i++){
         }
         
-                ch
+                char ch=w
             }
     }
 }
