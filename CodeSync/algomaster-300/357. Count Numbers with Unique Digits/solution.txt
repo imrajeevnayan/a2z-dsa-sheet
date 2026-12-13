@@ -6,15 +6,11 @@
  * Difficulty: Medium
  * Topics: Math, Dynamic Programming, Backtracking
  * Runtime: 0 ms
- * Memory: 41.60 MB
- * Synced: 2026-12-13T18:44:17.466Z
+ * Memory: 41.42 MB
+ * Synced: 2026-12-13T18:45:59.891Z
  */
 
-if (n == 0) return 1;
-
-        int[] dp = new int[11];
-
-        dp[1] = 10;
+dp[1] = 10;
         int ans = 10;
 
         int curr = 9;      // first digit choices
@@ -29,5 +25,5 @@ if (n == 0) return 1;
 
         return ans;
     }
-    public int countNumbersWithUniqueDigits(int n) {
 }
+        int[] dp = new int[11];
