@@ -1,0 +1,13 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3304. Find the K-th Character in String Game I
+ * URL: https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/
+ * Language: Problem List
+ * Difficulty: Easy
+ * Topics: Math, Bit Manipulation, Recursion, Simulation
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-13T05:41:07.058Z
+ */
+
+word = "a"
