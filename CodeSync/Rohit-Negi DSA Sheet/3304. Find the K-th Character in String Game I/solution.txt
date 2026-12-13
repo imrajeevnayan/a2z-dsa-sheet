@@ -7,7 +7,7 @@
  * Topics: Math, Bit Manipulation, Recursion, Simulation
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-13T05:45:35.347Z
+ * Synced: 2026-12-13T05:45:44.936Z
  */
 
 class Solution {
@@ -15,8 +15,10 @@ class Solution {
         StringBuider word=new StringBuider("a");
 
         while(word.length()< k){
-            for(int i=0;i<n)
+            for(int i=0;i<n;i++){
         }
         
+                ch
+            }
     }
 }
