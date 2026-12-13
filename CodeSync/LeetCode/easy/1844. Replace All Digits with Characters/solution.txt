@@ -7,11 +7,11 @@
  * Topics: String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-13T05:34:32.773Z
+ * Synced: 2026-12-13T05:34:34.817Z
  */
 
 class Solution {
     public String replaceDigits(String s) {
-       StringBuilder sb=n 
+       StringBuilder sb=new Strin 
     }
 }
