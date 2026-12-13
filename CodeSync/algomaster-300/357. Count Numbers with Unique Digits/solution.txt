@@ -2,14 +2,16 @@
  * Platform: LeetCode
  * Problem: 357. Count Numbers with Unique Digits
  * URL: https://leetcode.com/problems/count-numbers-with-unique-digits/
- * Language: Text
+ * Language: DP for Beginners (Copy-x1k8lxi5)
  * Difficulty: Medium
  * Topics: Math, Dynamic Programming, Backtracking
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-13T18:41:45.905Z
+ * Synced: 2026-12-13T18:41:49.995Z
  */
 
-Input: n = 2
-Output: 91
-Explanation: The answer should be the total numbers in the range of 0 ≤ x < 100, excluding 11,22,33,44,55,66,77,88,99
+class Solution {
+    public int countNumbersWithUniqueDigits(int n) {
+        
+    }
+}
