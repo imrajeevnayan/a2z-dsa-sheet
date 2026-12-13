@@ -7,7 +7,7 @@
  * Topics: Math, Bit Manipulation, Recursion, Simulation
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-13T05:46:32.278Z
+ * Synced: 2026-12-13T05:46:39.464Z
  */
 
 class Solution {
@@ -17,7 +17,7 @@ class Solution {
         while(word.length()< k){
             for(int i=0;i<n;i++){
         }
-        
+      return
                 char ch=word.charAt(i);
             }
     }
