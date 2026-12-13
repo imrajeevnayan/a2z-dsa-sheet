@@ -550,3 +550,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 511 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | LeetCode | Easy | 13 Dec 2026 | 12:32 am |
 | 512 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | LeetCode | Easy | 13 Dec 2026 | 11:09 am |
 | 513 | [Find the K-th Character in String Game I](https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/) | LeetCode | Easy | 13 Dec 2026 | 11:11 am |
+| 514 | [Minimum Bracket Reversals to Balance](https://www.geeksforgeeks.org/problems/count-the-reversals0401/1?source=explore) | GeeksForGeeks | Medium | 13 Dec 2026 | 09:24 pm |
