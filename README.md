@@ -552,3 +552,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 513 | [Find the K-th Character in String Game I](https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/) | LeetCode | Easy | 13 Dec 2026 | 11:11 am |
 | 514 | [Minimum Bracket Reversals to Balance](https://www.geeksforgeeks.org/problems/count-the-reversals0401/1?source=explore) | GeeksForGeeks | Medium | 13 Dec 2026 | 09:24 pm |
 | 515 | [Remove Consecutive Similar Balls](https://www.geeksforgeeks.org/problems/remove-the-balls--170647/1?source=explore) | GeeksForGeeks | Medium | 13 Dec 2026 | 09:25 pm |
+| 516 | [Minimum ASCII Delete Sum for Two Strings](https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/) | LeetCode | Medium | 13 Dec 2026 | 10:36 pm |
