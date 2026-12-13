@@ -7,7 +7,7 @@
  * Topics: String, Dynamic Programming, Longest Common Subsequence
  * Runtime: 0 ms
  * Memory: 48.26 MB
- * Synced: 2026-12-13T17:08:49.886Z
+ * Synced: 2026-12-13T17:08:50.220Z
  */
 
 for (char ch : s2.toCharArray())  sum2 += ch;
@@ -22,8 +22,6 @@ for (char ch : s2.toCharArray())  sum2 += ch;
 
 
         for (char ch : s1.toCharArray()) sum1 += ch;
-
-        int sum1 = 0, sum2 = 0;
                     dp[i][j] = dp[i - 1][j - 1] + s1.charAt(i - 1);
                 } else {
                     dp[i][j] = Math.max(dp[i - 1][j], dp[i][j - 1]);
@@ -32,3 +30,4 @@ for (char ch : s2.toCharArray())  sum2 += ch;
         }
 
         return sum1 + sum2 - 2 * dp[m][n];
+    }
