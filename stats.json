@@ -1,13 +1,13 @@
 {
-  "totalSolved": 515,
+  "totalSolved": 516,
   "currentStreak": 17,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-14",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 179,
     "medium": 286,
-    "hard": 28,
+    "hard": 29,
     "basic": 22
   },
   "syncedProblems": {
@@ -525,7 +525,8 @@
     "GeeksForGeeks_Minimum_Bracket_Reversals_to_Balance": true,
     "GeeksForGeeks_Remove_Consecutive_Similar_Balls": true,
     "LeetCode_Minimum_ASCII_Delete_Sum_for_Two_Strings": true,
-    "LeetCode_Count_Numbers_with_Unique_Digits": true
+    "LeetCode_Count_Numbers_with_Unique_Digits": true,
+    "GeeksForGeeks_Reachable_Rooms": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -605,7 +606,7 @@
     "2026-12-11": 3,
     "2026-12-12": 8,
     "2026-12-13": 8,
-    "2026-12-14": 1
+    "2026-12-14": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1120,6 +1121,7 @@
     "Minimum Bracket Reversals to Balance",
     "Remove Consecutive Similar Balls",
     "Minimum ASCII Delete Sum for Two Strings",
-    "Count Numbers with Unique Digits"
+    "Count Numbers with Unique Digits",
+    "Reachable Rooms"
   ]
 }

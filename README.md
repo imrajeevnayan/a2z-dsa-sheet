@@ -554,3 +554,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 515 | [Remove Consecutive Similar Balls](https://www.geeksforgeeks.org/problems/remove-the-balls--170647/1?source=explore) | GeeksForGeeks | Medium | 13 Dec 2026 | 09:25 pm |
 | 516 | [Minimum ASCII Delete Sum for Two Strings](https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/) | LeetCode | Medium | 13 Dec 2026 | 10:36 pm |
 | 517 | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/) | LeetCode | Medium | 14 Dec 2026 | 12:13 am |
+| 518 | [Reachable Rooms](https://www.geeksforgeeks.org/problems/kill-captain-america0228/1) | GeeksForGeeks | Hard | 14 Dec 2026 | 11:48 pm |
