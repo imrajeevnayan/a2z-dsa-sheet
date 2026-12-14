@@ -557,3 +557,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 518 | [Reachable Rooms](https://www.geeksforgeeks.org/problems/kill-captain-america0228/1) | GeeksForGeeks | Hard | 14 Dec 2026 | 11:48 pm |
 | 519 | [Sum of 2 Primes](https://www.geeksforgeeks.org/problems/sum-of-prime4751/1?source=explore) | GeeksForGeeks | Medium | 14 Dec 2026 | 11:53 pm |
 | 520 | [Kth Missing Positive in Sorted](https://www.geeksforgeeks.org/problems/kth-missing-positive-number-in-a-sorted-array/1?source=explore) | GeeksForGeeks | Medium | 14 Dec 2026 | 11:54 pm |
+| 521 | [Even Odd Tree](https://leetcode.com/problems/even-odd-tree/) | LeetCode | Medium | 15 Dec 2026 | 12:25 am |
