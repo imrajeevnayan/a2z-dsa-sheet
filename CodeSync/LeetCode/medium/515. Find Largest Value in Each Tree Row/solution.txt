@@ -5,9 +5,9 @@
  * Language: Tree For Placement (Copy-5chyqxsi)
  * Difficulty: Medium
  * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-14T12:31:15.920Z
+ * Runtime: 0 ms
+ * Memory: 47.08 MB
+ * Synced: 2026-12-14T12:31:29.307Z
  */
 
 for (int i = 0; i < size; i++) {
@@ -24,6 +24,11 @@ for (int i = 0; i < size; i++) {
             }
             ans.add(maxVal);
         }
+        while (!q.isEmpty()) {
+            int size = q.size();
+
+        q.offer(root);
+        Queue<TreeNode> q = new LinkedList<>();
+        
         return ans;
     }
-}
