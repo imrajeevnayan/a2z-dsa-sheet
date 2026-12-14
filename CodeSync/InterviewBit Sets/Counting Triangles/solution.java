@@ -7,10 +7,7 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, 30.7%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T08:32:09.365Z
+ * Synced: 2026-12-14T08:32:08.494Z
  */
 
-public class Solution {
-    public int nTriang(ArrayList<Integer> A) {
-    }
-}
+Output goes here... Test/Submit
