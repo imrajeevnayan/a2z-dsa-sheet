@@ -7,7 +7,7 @@
  * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T18:00:17.909Z
+ * Synced: 2026-12-14T18:00:22.346Z
  */
 
 class Solution {
@@ -17,6 +17,8 @@ class Solution {
     }
     private int dfs(TreeNode ,boolean isLeft){
         if(root==null)return 0;
-        //left leaf
+        //left leaf 
     }
+
+        if
 }
