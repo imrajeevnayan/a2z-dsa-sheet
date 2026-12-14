@@ -7,15 +7,15 @@
  * Topics: Binary Search, Dynamic Programming, Bit Manipulation, Tree, Depth-First Search, Breadth-First Search, Design, Binary Lifting
  * Runtime: 1 ms
  * Memory: N/A
- * Synced: 2026-12-14T17:45:13.950Z
+ * Synced: 2026-12-14T17:45:17.442Z
  */
 
-for (int j = 1; j < LOG; j++) {
+for (int i = 0; i < n; i++) {
+            up[i][0] = parent[i];
+        }
+        for (int j = 1; j < LOG; j++) {
             for (int i = 0; i < n; i++) {
                 int p = up[i][j - 1];
-        }
-        for (int i = 0; i < n; i++) {
-            up[i][0] = parent[i];
                 up[i][j] = (p == -1) ? -1 : up[p][j - 1];
             }
         }
