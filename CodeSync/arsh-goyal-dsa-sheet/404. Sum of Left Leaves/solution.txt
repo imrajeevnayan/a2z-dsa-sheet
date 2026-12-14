@@ -7,12 +7,12 @@
  * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T17:58:39.062Z
+ * Synced: 2026-12-14T17:58:40.481Z
  */
 
 class Solution {
     public int sumOfLeftLeaves(TreeNode root) {
         
     }
-        r
+        return d
 }
