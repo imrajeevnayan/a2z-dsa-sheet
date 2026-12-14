@@ -7,7 +7,7 @@
  * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T18:01:02.383Z
+ * Synced: 2026-12-14T18:01:10.275Z
  */
 
 class Solution {
@@ -20,5 +20,5 @@ class Solution {
         //left leaf 
     }
 
-        if(node.left==null && node.right==null) return isLeft ?node.v
+        if(node.left==null && node.right==null) return isLeft ?node.val :
 }
