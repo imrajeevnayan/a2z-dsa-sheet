@@ -7,7 +7,7 @@
  * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T17:59:24.639Z
+ * Synced: 2026-12-14T17:59:29.590Z
  */
 
 class Solution {
@@ -15,5 +15,5 @@ class Solution {
         
     }
         return dfs(root,false);
-    private int dfs
+    private int dfs(Tree)
 }
