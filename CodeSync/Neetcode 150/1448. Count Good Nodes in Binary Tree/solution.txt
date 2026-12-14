@@ -1,34 +1,19 @@
 /*
  * Platform: LeetCode
  * Problem: 1448. Count Good Nodes in Binary Tree
- * URL: https://leetcode.com/problems/count-good-nodes-in-binary-tree/submissions/2195383288/?envType=study-plan-v2&envId=leetcode-75
- * Language: LeetCode 75
+ * URL: https://leetcode.com/problems/count-good-nodes-in-binary-tree/
+ * Language: Text
  * Difficulty: Medium
  * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
- * Runtime: 0 ms
- * Memory: 56.74 MB
- * Synced: 2026-11-13T16:02:51.905Z
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-14T12:31:54.082Z
  */
 
-return dfs(root, Integer.MIN_VALUE);
-    }
-
-    private int dfs(TreeNode node, int maxSoFar) {
-        if (node == null) {
-            return 0;
-        }
-
-        int count = 0;
-
-        if (node.val >= maxSoFar) {
-            count = 1;
-        }
-
-        maxSoFar = Math.max(maxSoFar, node.val);
-
-        count += dfs(node.left, maxSoFar);
-        count += dfs(node.right, maxSoFar);
-
-        return count;
-    }
-}
+Input: root = [3,1,4,3,null,1,5]
+Output: 4
+Explanation: Nodes in blue are good.
+Root Node (3) is always a good node.
+Node 4 -> (3,4) is the maximum value in the path starting from the root.
+Node 5 -> (3,4,5) is the maximum value in the path
+Node 3 -> (3,1,3) is the maximum value in the path.
