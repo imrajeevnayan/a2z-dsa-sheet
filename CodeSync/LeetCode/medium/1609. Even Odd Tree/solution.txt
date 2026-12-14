@@ -7,7 +7,7 @@
  * Topics: Tree, Breadth-First Search, Binary Tree
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-14T18:55:00.157Z
+ * Synced: 2026-12-14T18:55:04.361Z
  */
 
 if (level % 2 == 0) { // even level
@@ -17,8 +17,7 @@ if (level % 2 == 0) { // even level
 
 
                       : Integer.MAX_VALUE;
-                     ? Integer.MIN_VALUE
-            int prev = (level % 2 == 0)
+            int prev = (level % 2 == 0 ? Integer.MIN_VALUE
 
             int size = q.size();
 
