@@ -5,29 +5,29 @@
  * Language: Tree For Placement (Copy-5chyqxsi)
  * Difficulty: Medium
  * Topics: Tree, Breadth-First Search, Binary Tree
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-14T18:54:27.652Z
+ * Synced: 2026-12-14T18:55:00.157Z
  */
 
-// Even level: values must be odd and increasing
-                    if (node.val % 2 == 0 || node.val <= prev) {
-                        return false;
-                    }
-                } else {
-                    // Odd level: values must be even and decreasing
-                    if (node.val % 2 != 0 || node.val >= prev) {
-                        return false;
-                    }
-                }
+if (level % 2 == 0) { // even level
+                TreeNode node = q.poll();
 
-                prev = node.val;
+            for (int i = 0; i < size; i++) {
 
-                if (node.left != null) {
-                    queue.offer(node.left);
-                }
 
-                if (node.right != null) {
-                    queue.offer(node.right);
-                }
-            }
+                      : Integer.MAX_VALUE;
+                     ? Integer.MIN_VALUE
+            int prev = (level % 2 == 0)
+
+            int size = q.size();
+
+        while (!q.isEmpty()) {
+
+        int level = 0;
+
+        q.offer(root);
+        
+        Queue<TreeNode> q = new LinkedList<>();
+class Solution {
+    public boolean isEvenOddTree(TreeNode root) {
