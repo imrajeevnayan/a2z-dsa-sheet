@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming, Matrix
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T12:27:44.134Z
+ * Synced: 2026-12-14T17:41:06.444Z
  */
 
 Input: grid = [[0,1,1,0],[1,1,1,1]]
