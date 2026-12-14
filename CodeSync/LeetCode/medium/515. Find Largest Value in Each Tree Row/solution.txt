@@ -7,12 +7,11 @@
  * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T12:30:59.952Z
+ * Synced: 2026-12-14T12:31:10.682Z
  */
 
 for (int i = 0; i < size; i++) {
                 TreeNode node = q.poll();
-
                 maxVal = Math.max(maxVal, node.val);
 
             // Current level traverse karo
@@ -23,11 +22,13 @@ for (int i = 0; i < size; i++) {
         while (!q.isEmpty()) {
 
                 if (node.left != null) q.offer(node.left);
-                
-
-                if (node.right != null) {q.offer(node.right);
+    
+                if (node.right != null) q.offer(node.right);
                 
             }
 
             ans.add(maxVal);
         }
+
+        return ans;
+    }
