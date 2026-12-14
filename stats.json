@@ -1,12 +1,12 @@
 {
-  "totalSolved": 516,
+  "totalSolved": 517,
   "currentStreak": 17,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-14",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 179,
-    "medium": 286,
+    "medium": 287,
     "hard": 29,
     "basic": 22
   },
@@ -526,7 +526,8 @@
     "GeeksForGeeks_Remove_Consecutive_Similar_Balls": true,
     "LeetCode_Minimum_ASCII_Delete_Sum_for_Two_Strings": true,
     "LeetCode_Count_Numbers_with_Unique_Digits": true,
-    "GeeksForGeeks_Reachable_Rooms": true
+    "GeeksForGeeks_Reachable_Rooms": true,
+    "GeeksForGeeks_Sum_of_2_Primes": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -606,7 +607,7 @@
     "2026-12-11": 3,
     "2026-12-12": 8,
     "2026-12-13": 8,
-    "2026-12-14": 2
+    "2026-12-14": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1122,6 +1123,7 @@
     "Remove Consecutive Similar Balls",
     "Minimum ASCII Delete Sum for Two Strings",
     "Count Numbers with Unique Digits",
-    "Reachable Rooms"
+    "Reachable Rooms",
+    "Sum of 2 Primes"
   ]
 }
