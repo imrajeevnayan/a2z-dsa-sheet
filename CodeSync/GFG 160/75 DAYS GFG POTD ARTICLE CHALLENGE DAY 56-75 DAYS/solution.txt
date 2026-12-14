@@ -1,0 +1,51 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: 75 DAYS GFG POTD ARTICLE CHALLENGE DAY 56/75 DAYS
+ * URL: https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1
+ * Language: class Solution: def nodeLevel(self, num_nodes, adjacency_list, target_node): # Initialize the queue with the starting node and its level queue = [[0, 0]] # Format: [node, level] current_position, queue_length = 0, 1 # Track current position in the queue and its length visited_nodes = set() # Keep track of visited nodes while current_position < queue_length: # Get the current node and its level from the queue current_node, current_level = queue[current_position] visited_nodes.add(current_node) # Mark the node as visited # Explore adjacent nodes for neighbor in adjacency_list[current_node]: if neighbor == target_node: return current_level + 1 # Target node found, return its level elif neighbor not in visited_nodes: queue.append([neighbor, current_level + 1]) # Add unvisited neighbors to the queue queue_length += 1 # Increment the queue length current_position += 1 # Move to the next node in the queue return -1 # Target node not found within the graph
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Graph, BFS, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-14T19:02:00.662Z
+ */
+
+class Solution {
+    public int nodeLevel(ArrayList<ArrayList<Integer>> adj, int x) {
+
+        int n = adj.size();
+
+        boolean[] vis = new boolean[n];
+        Queue<Integer> q = new LinkedList<>();
+
+        q.offer(0);
+        vis[0] = true;
+
+        int level = 0;
+
+        while (!q.isEmpty()) {
+
+            int size = q.size();
+
+            for (int i = 0; i < size; i++) {
+
+                int node = q.poll();
+
+                if (node == x) {
+                    return level;
+                }
+
+                for (int nei : adj.get(node)) {
+                    if (!vis[nei]) {
+                        vis[nei] = true;
+                        q.offer(nei);
+                    }
+                }
+            }
+
+            level++;
+        }
+
+        return -1;
+    }
+}
