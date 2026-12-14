@@ -1,0 +1,18 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Kth Missing Positive in Sorted
+ * URL: https://www.geeksforgeeks.org/problems/kth-missing-positive-number-in-a-sorted-array/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags NPCI, Company Tags, NPCI, Topic Tags, Binary Search, Arrays, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-14T18:23:58.001Z
+ */
+
+class Solution {
+    public int kthMissing(int[] arr, int k) {
+        // code here
+        
+    }
+}
