@@ -1,55 +1,54 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: 🌟 C++ Solution || Easy Approach and Step by Step Explanation
- * URL: https://www.geeksforgeeks.org/problems/minimum-height-roots/1
- * Language: class Solution { public: vector<int> minHeightRoot(vector<vector<int>>& adj) { int n = adj.size(); // Edge case if (n <= 2) { vector<int> ans; for (int i = 0; i < n; i++) { ans.push_back(i); } return ans; } // Calculate degree of every node vector<int> degree(n); queue<int> q; for (int i = 0; i < n; i++) { degree[i] = adj[i].size(); // Leaf nodes if (degree[i] == 1) { q.push(i); } } // Remove leaf nodes level by level while (n > 2) { int size = q.size(); n -= size; for (int i = 0; i < size; i++) { int node = q.front(); q.pop(); for (int neighbor : adj[node]) { degree[neighbor]--; if (degree[neighbor] == 1) { q.push(neighbor); } } } } // Remaining nodes are minimum height roots vector<int> ans; while (!q.empty()) { ans.push_back(q.front()); q.pop(); } return ans; } };
+ * URL: https://www.geeksforgeeks.org/problems/kill-captain-america0228/1
+ * Language: class Solution { void dfs(int node, vector<int>& vis, vector<int> adj[]) { stack<int> st; st.push(node); vis[node] = 1; while (!st.empty()) { int currNode = st.top(); st.pop(); for (int neighbor : adj[currNode]) { if (vis[neighbor] == 0) { st.push(neighbor); vis[neighbor] = 1; } } } } int dfsCount(int node, vector<int>& vis, vector<int> adj[]) { stack<int> st; st.push(node); vis[node] = 1; int count = 0; while (!st.empty()) { int currNode = st.top(); st.pop(); count++; for (int neighbor : adj[currNode]) { if (vis[neighbor] == 0) { st.push(neighbor); vis[neighbor] = 1; } } } return count; } int findMotherVertex(int V, vector<int> adj[]) { vector<int> vis(V + 1, 0); int motherVertex = 0; for (int i = 1; i <= V; i++) { if (vis[i] == 0) { dfs(i, vis, adj); motherVertex = i; } } fill(vis.begin(), vis.end(), 0); dfs(motherVertex, vis, adj); for (int i = 1; i <= V; i++) { if (vis[i] == 0) { return -1; } } return motherVertex; } public: int reachableRooms(int n, vector<vector<int>>& gates) { vector<int> adj[n + 1]; vector<int> adjT[n + 1]; for (auto& gate : gates) { int u = gate[0]; int v = gate[1]; adj[u].push_back(v); adjT[v].push_back(u); } int motherVertex = findMotherVertex(n, adjT); if (motherVertex == -1) { return 0; } vector<int> vis(n + 1, 0); return dfsCount(motherVertex, vis, adj); } };
  * Difficulty: Unknown
- * Topics: Expected Complexities, Company Tags BloombergAmazonMicrosoftAdobeGoogle, Company Tags, Bloomberg, Amazon, Microsoft, Adobe, Google
+ * Topics: Expected Complexities, Topic Tags, DFS, Graph, BFS, Related Articles, Reachable Rooms
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-12T07:48:21.720Z
+ * Synced: 2026-12-14T18:18:58.597Z
  */
 
 class Solution {
-    public ArrayList<Integer> minHeightRoot(ArrayList<ArrayList<Integer>> adj) {
 
-        int n = adj.size();
-        ArrayList<Integer> ans = new ArrayList<>();
+    void dfs1(int u, ArrayList<ArrayList<Integer>> adj,
+              boolean[] vis, Stack<Integer> st) {
 
-        if (n == 1) {
-            ans.add(0);
-            return ans;
+        vis[u] = true;
+
+        for (int v : adj.get(u)) {
+            if (!vis[v]) dfs1(v, adj, vis, st);
         }
 
-        int[] degree = new int[n];
-        Queue<Integer> q = new LinkedList<>();
+        st.push(u);
+    }
 
-        for (int i = 0; i < n; i++) {
-            degree[i] = adj.get(i).size();
+    void dfs2(int u, ArrayList<ArrayList<Integer>> rev,
+              boolean[] vis, int[] comp, int id) {
 
-            if (degree[i] == 1) {
-                q.offer(i);
-            }
+        vis[u] = true;
+        comp[u] = id;
+
+        for (int v : rev.get(u)) {
+            if (!vis[v]) dfs2(v, rev, vis, comp, id);
+        }
+    }
+
+    int reachableRooms(int n, int gates[][]) {
+
+        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
+        ArrayList<ArrayList<Integer>> rev = new ArrayList<>();
+
+        for (int i = 0; i <= n; i++) {
+            adj.add(new ArrayList<>());
+            rev.add(new ArrayList<>());
         }
 
-        int remainingNodes = n;
+        for (int[] e : gates) {
+            int u = e[0];
+            int v = e[1];
 
-        while (remainingNodes > 2) {
-
-            int size = q.size();
-            remainingNodes -= size;
-
-            for (int i = 0; i < size; i++) {
-
-                int leaf = q.poll();
-
-                for (int neighbor : adj.get(leaf)) {
-
-                    degree[neighbor]--;
-
-                    if (degree[neighbor] == 1) {
-                        q.offer(neighbor);
-                    }
-                }
-            }
+            adj.get(u).add(v);
+            rev.get(v).add(u);
         }
