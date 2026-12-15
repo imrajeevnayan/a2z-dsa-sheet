@@ -7,17 +7,9 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-15T05:21:01.615Z
+ * Synced: 2026-12-15T05:21:34.054Z
  */
 
-/**
- * @param {...(null|boolean|number|string|Array|Object)} args
- * @return {number}
- */
 var argumentsLength = function(...args) {
-    
+    return args.length;
 };
-
-/**
- * argumentsLength(1, 2, 3); // 3
- */
