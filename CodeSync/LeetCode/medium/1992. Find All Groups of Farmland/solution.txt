@@ -7,11 +7,27 @@
  * Topics: Array, Depth-First Search, Breadth-First Search, Matrix
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-15T05:14:40.875Z
+ * Synced: 2026-12-15T05:20:03.269Z
  */
 
-class Solution {
-    public int[][] findFarmland(int[][] land) {
-        
+while (row + 1 < m && land[row + 1][c] == 1) {
+                        row++;
+                    }
+
+                    while (col + 1 < n && land[r][col + 1] == 1) {
+                        col++;
+                    }
+
+                    result.add(new int[]{r, c, row, col});
+
+                    for (int i = r; i <= row; i++) {
+                        for (int j = c; j <= col; j++) {
+                            land[i][j] = 0;
+                        }
+                    }
+                }
+            }
+        }
+
+        return result.toArray(new int[result.size()][]);
     }
-}
