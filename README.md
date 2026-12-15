@@ -560,3 +560,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 521 | [Even Odd Tree](https://leetcode.com/problems/even-odd-tree/) | LeetCode | Medium | 15 Dec 2026 | 12:25 am |
 | 522 | [Level of Node](https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1) | GeeksForGeeks | Medium | 15 Dec 2026 | 12:32 am |
 | 523 | [Array Wrapper](https://leetcode.com/problems/array-wrapper/) | LeetCode | Easy | 15 Dec 2026 | 10:55 am |
+| 524 | [Design Parking System](https://leetcode.com/problems/design-parking-system/) | LeetCode | Easy | 15 Dec 2026 | 10:57 am |
