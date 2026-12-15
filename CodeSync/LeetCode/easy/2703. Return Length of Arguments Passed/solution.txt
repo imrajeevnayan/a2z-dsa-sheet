@@ -1,0 +1,18 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2703. Return Length of Arguments Passed
+ * URL: https://leetcode.com/problems/return-length-of-arguments-passed/
+ * Language: Problem List Previous: 2702. Minimum Operations to Make Numbers Non-positive Next: 2704. To Be Or Not To Be
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-15T05:20:58.665Z
+ */
+
+Input: args = [5]
+Output: 1
+Explanation:
+argumentsLength(5); // 1
+
+One value was passed to the function so it should return 1.
