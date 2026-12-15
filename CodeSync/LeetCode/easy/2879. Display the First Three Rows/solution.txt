@@ -1,0 +1,21 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2879. Display the First Three Rows
+ * URL: https://leetcode.com/problems/display-the-first-three-rows/
+ * Language: Problem List Previous: 2878. Get the Size of a DataFrame Next: 2880. Select Data
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-15T05:23:04.314Z
+ */
+
+DataFrame: employees
++-------------+--------+
+| Column Name | Type   |
++-------------+--------+
+| employee_id | int    |
+| name        | object |
+| department  | object |
+| salary      | int    |
++-------------+--------+
