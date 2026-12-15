@@ -5,11 +5,18 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-15T05:25:03.593Z
+ * Runtime: 47 ms
+ * Memory: 56.16 MB
+ * Synced: 2026-12-15T05:25:27.961Z
  */
 
+var ArrayWrapper = function(nums) {
+    this.nums = nums;
+};
+
+
+ArrayWrapper.prototype.valueOf = function() {
+    return this.nums.reduce((sum, num) => sum + num, 0);
 };
 
 /**
@@ -18,16 +25,3 @@
 ArrayWrapper.prototype.toString = function() {
     return `[${this.nums.join(",")}]`;
 };
-};
-
-/**
- * @return {number}
- */
-ArrayWrapper.prototype.valueOf = function() {
-    return this.nums.reduce((sum, num) => sum + num, 0);
-    this.nums = nums;
-var ArrayWrapper = function(nums) {
- */
- * @param {number[]} nums
- * @return {void}
-/**
