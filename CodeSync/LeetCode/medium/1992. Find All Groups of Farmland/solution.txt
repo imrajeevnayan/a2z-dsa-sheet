@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1992. Find All Groups of Farmland
+ * URL: https://leetcode.com/problems/find-all-groups-of-farmland/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Array, Depth-First Search, Breadth-First Search, Matrix
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-15T05:14:39.094Z
+ */
+
+Input: land = [[1,0,0],[0,1,1],[0,1,1]]
+Output: [[0,0,0,0],[1,1,2,2]]
+Explanation:
+The first group has a top left corner at land[0][0] and a bottom right corner at land[0][0].
+The second group has a top left corner at land[1][1] and a bottom right corner at land[2][2].
