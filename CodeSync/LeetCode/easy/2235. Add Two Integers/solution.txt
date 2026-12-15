@@ -2,16 +2,14 @@
  * Platform: LeetCode
  * Problem: 2235. Add Two Integers
  * URL: https://leetcode.com/problems/add-two-integers/
- * Language: Problem List
+ * Language: Problem List Previous: 2234. Maximum Total Beauty of the Gardens Next: 2236. Root Equals Sum of Children
  * Difficulty: Easy
  * Topics: Math
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-19T04:45:41.407Z
+ * Synced: 2026-12-15T05:24:12.490Z
  */
 
-class Solution {
-    public int sum(int num1, int num2) {
-        return num1+num2\
-    }
-}
+Input: num1 = 12, num2 = 5
+Output: 17
+Explanation: num1 is 12, num2 is 5, and their sum is 12 + 5 = 17, so 17 is returned.
