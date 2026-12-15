@@ -1,13 +1,13 @@
 {
-  "totalSolved": 522,
+  "totalSolved": 523,
   "currentStreak": 18,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-15",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
     "easy": 181,
     "medium": 290,
-    "hard": 29,
+    "hard": 30,
     "basic": 22
   },
   "syncedProblems": {
@@ -532,7 +532,8 @@
     "LeetCode_Even_Odd_Tree": true,
     "GeeksForGeeks_Level_of_Node": true,
     "LeetCode_Array_Wrapper": true,
-    "LeetCode_Design_Parking_System": true
+    "LeetCode_Design_Parking_System": true,
+    "GeeksForGeeks_Minimum_Front_Insertion_for_Palindrome": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -613,7 +614,7 @@
     "2026-12-12": 8,
     "2026-12-13": 8,
     "2026-12-14": 4,
-    "2026-12-15": 4
+    "2026-12-15": 5
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1135,6 +1136,7 @@
     "Even Odd Tree",
     "Level of Node",
     "Array Wrapper",
-    "Design Parking System"
+    "Design Parking System",
+    "Minimum Front Insertion for Palindrome"
   ]
 }
