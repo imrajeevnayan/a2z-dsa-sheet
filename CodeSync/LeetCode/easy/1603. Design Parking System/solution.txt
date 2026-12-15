@@ -1,0 +1,24 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1603. Design Parking System
+ * URL: https://leetcode.com/problems/design-parking-system/
+ * Language: Problem List Previous: 1602. Find Nearest Right Node in Binary Tree Next: 1604. Alert Using Same Key-Card Three or More Times in a One Hour Period
+ * Difficulty: Easy
+ * Topics: Design, Simulation, Counting
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-15T05:26:23.467Z
+ */
+
+Input
+["ParkingSystem", "addCar", "addCar", "addCar", "addCar"]
+[[1, 1, 0], [1], [2], [3], [1]]
+Output
+[null, true, true, false, false]
+
+Explanation
+ParkingSystem parkingSystem = new ParkingSystem(1, 1, 0);
+parkingSystem.addCar(1); // return true because there is 1 available slot for a big car
+parkingSystem.addCar(2); // return true because there is 1 available slot for a medium car
+parkingSystem.addCar(3); // return false because there is no available slot for a small car
+parkingSystem.addCar(1); // return false because there is no available slot for a big car. It is already occupied.
