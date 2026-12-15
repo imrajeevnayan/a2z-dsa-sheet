@@ -1,0 +1,18 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2695. Array Wrapper
+ * URL: https://leetcode.com/problems/array-wrapper/
+ * Language: Problem List Previous: 2694. Event Emitter Next: 2696. Minimum String Length After Removing Substrings
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-15T05:23:53.687Z
+ */
+
+Input: nums = [[1,2],[3,4]], operation = "Add"
+Output: 10
+Explanation:
+const obj1 = new ArrayWrapper([1,2]);
+const obj2 = new ArrayWrapper([3,4]);
+obj1 + obj2; // 10
