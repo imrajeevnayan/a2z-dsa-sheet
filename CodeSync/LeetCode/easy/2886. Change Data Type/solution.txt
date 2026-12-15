@@ -1,0 +1,21 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2886. Change Data Type
+ * URL: https://leetcode.com/problems/change-data-type/
+ * Language: Problem List Previous: 2885. Rename Columns Next: 2887. Fill Missing Data
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-15T05:26:18.743Z
+ */
+
+DataFrame students
++-------------+--------+
+| Column Name | Type   |
++-------------+--------+
+| student_id  | int    |
+| name        | object |
+| age         | int    |
+| grade       | float  |
++-------------+--------+
