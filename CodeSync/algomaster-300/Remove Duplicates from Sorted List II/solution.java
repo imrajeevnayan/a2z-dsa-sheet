@@ -7,7 +7,33 @@
  * Topics: Programming, Linked Lists, Description, Discussion, Submissions, Hints, Even Reverse 46 Minutes Medium Asked in:, Kth Node From Middle 30 Minutes Easy Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-15T06:52:56.685Z
+ * Synced: 2026-12-15T06:54:05.839Z
  */
 
-Output goes here... Test/Submit
+/**
+ * Definition for singly-linked list.
+ * class ListNode {
+ *     public int val;
+ *     public ListNode next;
+ *     ListNode(int x) { val = x; next = null; }
+ * }
+ */
+public class Solution {
+    public ListNode deleteDuplicates(ListNode A) {
+        ListNode dummy = new ListNode(0);
+        dummy.next = A;
+
+        ListNode prev = dummy;
+        ListNode curr = A;
+
+        while (curr != null) {
+            boolean duplicate = false;
+
+            while (curr.next != null && curr.val == curr.next.val) {
+                duplicate = true;
+                curr = curr.next;
+            }
+
+            if (duplicate) {
+                prev.next = curr.next; // remove all duplicates
+            } else {
