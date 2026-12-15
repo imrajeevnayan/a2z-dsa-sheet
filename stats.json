@@ -1,11 +1,11 @@
 {
-  "totalSolved": 520,
+  "totalSolved": 521,
   "currentStreak": 18,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-15",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 179,
+    "easy": 180,
     "medium": 290,
     "hard": 29,
     "basic": 22
@@ -530,7 +530,8 @@
     "GeeksForGeeks_Sum_of_2_Primes": true,
     "GeeksForGeeks_Kth_Missing_Positive_in_Sorted": true,
     "LeetCode_Even_Odd_Tree": true,
-    "GeeksForGeeks_Level_of_Node": true
+    "GeeksForGeeks_Level_of_Node": true,
+    "LeetCode_Array_Wrapper": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -611,7 +612,7 @@
     "2026-12-12": 8,
     "2026-12-13": 8,
     "2026-12-14": 4,
-    "2026-12-15": 2
+    "2026-12-15": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1131,6 +1132,7 @@
     "Sum of 2 Primes",
     "Kth Missing Positive in Sorted",
     "Even Odd Tree",
-    "Level of Node"
+    "Level of Node",
+    "Array Wrapper"
   ]
 }
