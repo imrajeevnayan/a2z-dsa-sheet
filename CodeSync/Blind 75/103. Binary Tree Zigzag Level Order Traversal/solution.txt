@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 103. Binary Tree Zigzag Level Order Traversal
+ * URL: https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Tree, Breadth-First Search, Binary Tree
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T15:35:35.689Z
+ */
+
+Input: root = [3,9,20,null,null,15,7]
+Output: [[3],[20,9],[15,7]]
