@@ -1,0 +1,36 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: 💡 Diameter of a Binary Tree (C++)
+ * URL: https://www.geeksforgeeks.org/problems/diameter-of-binary-tree/1
+ * Language: // Binary tree node /* class Node { public: int data; Node* left; Node* right; Node(int val) : data(val), left(nullptr), right(nullptr) {} }; */ class Solution { private: // Returns {diameter_in_nodes, height_in_nodes} pair<int, int> diam(Node* root) { if (!root) return {0, 0}; auto left = diam(root->left); auto right = diam(root->right); int throughRoot = left.second + right.second + 1; int bestDiam = max({left.first, right.first, throughRoot}); int height = max(left.second, right.second) + 1; return {bestDiam, height}; } public: // Diameter in edges int diameter(Node* root) { return diam(root).first - 1; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags AmazonMicrosoftOYO RoomsNPCI, Company Tags, Amazon, Microsoft, OYO Rooms, NPCI, Topic Tags
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T19:14:49.271Z
+ */
+
+class Solution {
+    int maxDiameter = 0;
+
+    public int diameter(Node root) {
+        maxDiameter = 0;
+        height(root);
+        return maxDiameter;
+    }
+
+    int height(Node root) {
+        if (root == null) {
+            return 0;
+        }
+
+        int left = height(root.left);
+        int right = height(root.right);
+
+        // Update maximum diameter
+        maxDiameter = Math.max(maxDiameter, left + right);
+
+        // Return height of current node
+        return 1 + Math.max(left, right);
+    }
+}
