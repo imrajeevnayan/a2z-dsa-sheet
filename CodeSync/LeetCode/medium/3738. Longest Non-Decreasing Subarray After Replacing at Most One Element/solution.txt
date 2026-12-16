@@ -7,11 +7,25 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T15:30:50.750Z
+ * Synced: 2026-12-16T15:31:19.917Z
  */
 
-class Solution {
-    public int longestSubarray(int[] nums) {
-        
+// Replace first element
+        ans = Math.max(ans, 1 + suff[1]);
+
+        // Replace last element
+        ans = Math.max(ans, 1 + pref[n - 2]);
+
+        for (int i = 1; i < n - 1; i++) {
+            if (nums[i - 1] <= nums[i + 1]) {
+                ans = Math.max(ans, pref[i - 1] + suff[i + 1]);
+            } else {
+                ans = Math.max(ans,
+                               Math.max(pref[i - 1] + 1,
+                                        suff[i + 1] + 1));
+            }
+        }
+
+        return Math.min(ans, n);
     }
 }
