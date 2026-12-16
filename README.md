@@ -566,3 +566,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 527 | [Slowest Key](https://leetcode.com/problems/slowest-key/) | LeetCode | Easy | 16 Dec 2026 | 09:04 pm |
 | 528 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | LeetCode | Medium | 16 Dec 2026 | 09:07 pm |
 | 529 | [Check If a String Can Break Another String](https://leetcode.com/problems/check-if-a-string-can-break-another-string/) | LeetCode | Medium | 16 Dec 2026 | 09:11 pm |
+| 530 | [Twice Counter](https://www.geeksforgeeks.org/problems/twice-counter4236/1?source=explore) | GeeksForGeeks | Easy | 16 Dec 2026 | 10:20 pm |
