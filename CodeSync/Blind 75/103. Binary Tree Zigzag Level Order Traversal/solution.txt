@@ -5,28 +5,26 @@
  * Language: Striver SDE Sheet (Copy-eeudwo2i)
  * Difficulty: Medium
  * Topics: Tree, Breadth-First Search, Binary Tree
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-16T15:36:42.780Z
+ * Runtime: 0 ms
+ * Memory: 43.08 MB
+ * Synced: 2026-12-16T15:37:19.124Z
  */
 
-for (int i = 0; i < size; i++) {
-                TreeNode node = queue.poll();
-
-            LinkedList<Integer> level = new LinkedList<>();
-            int size = queue.size();
-
-        while (!queue.isEmpty()) {
-
-        boolean leftToRight = true;
-        queue.offer(root);
-        Queue<TreeNode> queue = new LinkedList<>();
-        
-                if (leftToRight)  level.addLast(node.val);
-                 else {
-                    level.addFirst(node.val);
-                }
-
-                if (node.left != null) {
+if (node.left != null) {
                     queue.offer(node.left);
                 }
+
+                if (node.right != null) {
+                    queue.offer(node.right);
+                }
+            }
+            result.add(level);
+            leftToRight = !leftToRight;
+        }
+
+        return result;
+    }
+}
+                }
+                 else {
+                    level.addFirst(node.val);
