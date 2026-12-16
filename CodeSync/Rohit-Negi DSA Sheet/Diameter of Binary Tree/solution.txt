@@ -1,29 +1,29 @@
 /*
- * Platform: LeetCode
+ * Platform: GeeksforGeeks
  * Problem: Diameter of Binary Tree
- * URL: https://leetcode.com/problems/diameter-of-binary-tree/description/
- * Language: Problem List
- * Difficulty: Easy
- * Topics: Tree, Depth-First Search, Binary Tree, DP on Trees
- * Runtime: 0 ms
+ * URL: https://www.geeksforgeeks.org/problems/diameter-of-binary-tree/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags AmazonMicrosoftOYO RoomsNPCI, Company Tags, Amazon, Microsoft, OYO Rooms, NPCI, Topic Tags
+ * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-09-07T11:44:11.960Z
+ * Synced: 2026-12-16T19:14:23.317Z
  */
 
-height(root);
-        return diameter;
+/*Structure of binary tree Node
+class Node {
+    int data;
+    Node left;
+    Node right;
+    Node(int data) {
+        this.data = data;
+        left = right = null;
     }
-    int height(TreeNode root) {
-        if (root == null) return 0;
-        int left = height(root.left);
-        int right = height(root.right);
+};*/
 
-        // Current node ke through diameter
-        diameter = Math.max(diameter, left + right);
-        // Height return karo
-    public int diameterOfBinaryTree(TreeNode root) {
-    int diameter = 0;
 class Solution {
-        return 1 + Math.max(left, right);
+    public int diameter(Node root) {
+        // code here
+        
     }
 }
