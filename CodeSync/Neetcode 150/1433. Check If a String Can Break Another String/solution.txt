@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1433. Check If a String Can Break Another String
+ * URL: https://leetcode.com/problems/check-if-a-string-can-break-another-string/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: String, Greedy, Sorting
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T15:39:36.624Z
+ */
+
+Input: s1 = "abc", s2 = "xya"
+Output: true
+Explanation: "ayx" is a permutation of s2="xya" which can break to string "abc" which is a permutation of s1="abc".
