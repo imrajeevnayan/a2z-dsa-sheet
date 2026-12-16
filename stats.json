@@ -1,12 +1,12 @@
 {
-  "totalSolved": 526,
+  "totalSolved": 527,
   "currentStreak": 19,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-16",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 182,
-    "medium": 292,
+    "medium": 293,
     "hard": 30,
     "basic": 22
   },
@@ -536,7 +536,8 @@
     "GeeksForGeeks_Minimum_Front_Insertion_for_Palindrome": true,
     "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
     "LeetCode_Slowest_Key": true,
-    "LeetCode_Binary_Tree_Zigzag_Level_Order_Traversal": true
+    "LeetCode_Binary_Tree_Zigzag_Level_Order_Traversal": true,
+    "LeetCode_Check_If_a_String_Can_Break_Another_String": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -618,7 +619,7 @@
     "2026-12-13": 8,
     "2026-12-14": 4,
     "2026-12-15": 5,
-    "2026-12-16": 3
+    "2026-12-16": 4
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1144,6 +1145,7 @@
     "Minimum Front Insertion for Palindrome",
     "Longest Non-Decreasing Subarray After Replacing at Most One Element",
     "Slowest Key",
-    "Binary Tree Zigzag Level Order Traversal"
+    "Binary Tree Zigzag Level Order Traversal",
+    "Check If a String Can Break Another String"
   ]
 }

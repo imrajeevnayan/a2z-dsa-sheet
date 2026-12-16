@@ -565,3 +565,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 526 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | LeetCode | Medium | 16 Dec 2026 | 09:03 pm |
 | 527 | [Slowest Key](https://leetcode.com/problems/slowest-key/) | LeetCode | Easy | 16 Dec 2026 | 09:04 pm |
 | 528 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | LeetCode | Medium | 16 Dec 2026 | 09:07 pm |
+| 529 | [Check If a String Can Break Another String](https://leetcode.com/problems/check-if-a-string-can-break-another-string/) | LeetCode | Medium | 16 Dec 2026 | 09:11 pm |
