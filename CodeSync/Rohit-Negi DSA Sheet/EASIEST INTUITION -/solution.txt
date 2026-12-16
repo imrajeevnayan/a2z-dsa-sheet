@@ -1,0 +1,47 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: EASIEST INTUITION :-
+ * URL: https://www.geeksforgeeks.org/problems/print-all-nodes-that-dont-have-sibling/1
+ * Language: /* class Node { constructor(x){ this.data=x; this.left=null; this.right=null; } } */ class Solution { noSibling(root, values = [], atRootLevel = true) { const mergeArrays = (arr1, arr2) => { let [i, j] = [0, 0] const merged = [] while (i < arr1.length && j < arr2.length) { if (arr1[i] <= arr2[j]) merged.push(arr1[i++]) else merged.push(arr2[j++]) } while (i < arr1.length) merged.push(arr1[i++]) while (j < arr2.length) merged.push(arr2[j++]) return merged } const mergeSort = arr => { if (arr.length <= 1) return arr const half = Math.floor(arr.length / 2) const left = mergeSort(arr.slice(0, half)) const right = mergeSort(arr.slice(half)) return mergeArrays(left, right) } if (!root.left || !root.right) { if (root.left) values.push(root.left.data) else if (root.right) values.push(root.right.data) } if (root.left) this.noSibling(root.left, values, false) if (root.right) this.noSibling(root.right, values, false) return values.length > 0 ? (atRootLevel ? mergeSort(values) : values) : [-1] } }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags AmazonD-E-Shaw, Company Tags, Amazon, D-E-Shaw, Topic Tags, Tree, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T19:14:15.880Z
+ */
+
+import java.util.*;
+
+class Solution {
+    public List<Integer> noSibling(Node root) {
+        List<Integer> ans = new ArrayList<>();
+
+        dfs(root, ans);
+
+        if (ans.isEmpty()) {
+            ans.add(-1);
+        }
+
+        Collections.sort(ans);
+        return ans;
+    }
+
+    void dfs(Node root, List<Integer> ans) {
+        if (root == null) {
+            return;
+        }
+
+        // Only left child exists
+        if (root.left != null && root.right == null) {
+            ans.add(root.left.data);
+        }
+
+        // Only right child exists
+        if (root.right != null && root.left == null) {
+            ans.add(root.right.data);
+        }
+
+        dfs(root.left, ans);
+        dfs(root.right, ans);
+    }
+}
