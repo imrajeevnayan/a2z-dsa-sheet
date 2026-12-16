@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Topic Tags, Arrays, Strings, Hash, Related Articles, Fascinating Number
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T16:54:34.359Z
+ * Synced: 2026-12-16T16:54:40.145Z
  */
 
 class Solution {
@@ -16,14 +16,12 @@ class Solution {
         String s = "" + n + (n * 2) + (n * 3);
 
         if (s.length() != 9) return false;
-        
+    
 
         HashMap<Character, Integer> map = new HashMap<>();
 
         for (char ch : s.toCharArray()) {
-
-            if (ch == '0') {
-            return false;
+            if (ch == '0') return false;
             
 
             map.put(ch, map.getOrDefault(ch, 0) + 1);
