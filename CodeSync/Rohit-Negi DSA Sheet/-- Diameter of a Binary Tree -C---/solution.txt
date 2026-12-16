@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Company Tags AmazonMicrosoftOYO RoomsNPCI, Company Tags, Amazon, Microsoft, OYO Rooms, NPCI, Topic Tags
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T19:14:49.271Z
+ * Synced: 2026-12-16T19:14:56.653Z
  */
 
 class Solution {
@@ -22,7 +22,7 @@ class Solution {
     int height(Node root) {
         if (root == null) {
             return 0;
-        }
+        
 
         int left = height(root.left);
         int right = height(root.right);
