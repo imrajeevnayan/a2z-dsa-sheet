@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T15:31:47.747Z
+ * Synced: 2026-12-16T15:31:49.143Z
  */
 
 // Replace last element
@@ -18,11 +18,11 @@
                 ans = Math.max(ans, pref[i - 1] + suff[i + 1]);
             } else {
                 ans = Math.max(ans,
-                               Math.max(pref[i - 1] + 1,
-                            suff[i + 1] + 1));
+                               Math.max(pref[i - 1] + 1,suff[i + 1] + 1));
             }
         }
 
         return Math.min(ans, n);
     }
 }
+        ans = Math.max(ans, 1 + suff[1]);
