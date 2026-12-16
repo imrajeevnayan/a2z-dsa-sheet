@@ -570,3 +570,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 531 | [Fascinating Number](https://www.geeksforgeeks.org/problems/fascinating-number3751/1?source=explore) | GeeksForGeeks | Easy | 16 Dec 2026 | 10:21 pm |
 | 532 | [Graph is Tree or Not](https://www.geeksforgeeks.org/problems/is-it-a-tree/1) | GeeksForGeeks | Medium | 17 Dec 2026 | 12:43 am |
 | 533 | [Diameter of Binary Tree](https://www.geeksforgeeks.org/problems/diameter-of-binary-tree/1?source=explore) | GeeksForGeeks | Medium | 17 Dec 2026 | 12:45 am |
+| 534 | [Height of Spiral Tree](https://www.geeksforgeeks.org/problems/height-of-spiral-tree/1?source=explore) | GeeksForGeeks | Easy | 17 Dec 2026 | 12:53 am |
