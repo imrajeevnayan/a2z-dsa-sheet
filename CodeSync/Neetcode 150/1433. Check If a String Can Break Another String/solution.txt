@@ -2,14 +2,29 @@
  * Platform: LeetCode
  * Problem: 1433. Check If a String Can Break Another String
  * URL: https://leetcode.com/problems/check-if-a-string-can-break-another-string/
- * Language: Text
+ * Language: String for placement (Copy-5yz5vikt)
  * Difficulty: Medium
  * Topics: String, Greedy, Sorting
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T15:39:36.624Z
+ * Synced: 2026-12-16T15:40:43.916Z
  */
 
-Input: s1 = "abc", s2 = "xya"
-Output: true
-Explanation: "ayx" is a permutation of s2="xya" which can break to string "abc" which is a permutation of s1="abc".
+Arrays.sort(a);
+        Arrays.sort(b);
+
+        boolean aBreaksB = true;
+        boolean bBreaksA = true;
+
+        for (int i = 0; i < a.length; i++) {
+            if (a[i] < b[i]) {
+                aBreaksB = false;
+            }
+            if (b[i] < a[i]) {
+                bBreaksA = false;
+            }
+        }
+
+        return aBreaksB || bBreaksA;
+    }
+}
