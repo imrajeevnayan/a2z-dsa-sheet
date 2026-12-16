@@ -563,3 +563,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 524 | [Design Parking System](https://leetcode.com/problems/design-parking-system/) | LeetCode | Easy | 15 Dec 2026 | 10:57 am |
 | 525 | [Minimum Front Insertion for Palindrome](https://www.geeksforgeeks.org/problems/minimum-characters-to-be-added-at-front-to-make-string-palindrome/1?source=explore) | GeeksForGeeks | Hard | 15 Dec 2026 | 12:26 pm |
 | 526 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | LeetCode | Medium | 16 Dec 2026 | 09:03 pm |
+| 527 | [Slowest Key](https://leetcode.com/problems/slowest-key/) | LeetCode | Easy | 16 Dec 2026 | 09:04 pm |

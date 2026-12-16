@@ -1,11 +1,11 @@
 {
-  "totalSolved": 524,
+  "totalSolved": 525,
   "currentStreak": 19,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-16",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 181,
+    "easy": 182,
     "medium": 291,
     "hard": 30,
     "basic": 22
@@ -534,7 +534,8 @@
     "LeetCode_Array_Wrapper": true,
     "LeetCode_Design_Parking_System": true,
     "GeeksForGeeks_Minimum_Front_Insertion_for_Palindrome": true,
-    "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true
+    "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
+    "LeetCode_Slowest_Key": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -616,7 +617,7 @@
     "2026-12-13": 8,
     "2026-12-14": 4,
     "2026-12-15": 5,
-    "2026-12-16": 1
+    "2026-12-16": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1140,6 +1141,7 @@
     "Array Wrapper",
     "Design Parking System",
     "Minimum Front Insertion for Palindrome",
-    "Longest Non-Decreasing Subarray After Replacing at Most One Element"
+    "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "Slowest Key"
   ]
 }
