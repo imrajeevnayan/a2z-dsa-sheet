@@ -1,0 +1,13 @@
+# Diameter of Binary Tree
+
+## Difficulty: Medium
+
+## Platform: GeeksForGeeks
+
+## Problem Link
+[View Problem](https://www.geeksforgeeks.org/problems/diameter-of-binary-tree/1?source=explore)
+
+## Solved On
+17 Dec 2026 at 12:45 am
+
+<h2><a href="https://www.geeksforgeeks.org/problems/diameter-of-binary-tree/1?source=explore">Diameter of Binary Tree</a></h2><h3>Difficulty Level: Medium</h3><hr><p><span style="font-size: 14pt;">Given the <strong>root</strong> of a binary tree, find the diameter of the binary tree.&nbsp;</span><span style="font-size: 14pt;">The diameter&nbsp;of a binary tree is defined as the number of edges on the <strong data-start="378" data-end="421">longest </strong>path between any two nodes. Note that this path may or may not pass through the root of the tree.</span></p><p><span style="font-size: 14pt;"><strong>Examples:</strong></span></p><pre><span style="font-size: 14pt;"><strong>Input: </strong>root = [1, 2, N, 3, 4]<br><img style="font-size: 14pt;" src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/700165/Web/Other/blobid6_1785493641.webp" width="155" height="172"><br><strong>Output: </strong>2<br><strong>Explanation: </strong>The longest path has 2 edges (node 3 -&gt; node 2 -&gt; node 4).<br></span><img style="font-size: 14pt;" src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/700165/Web/Other/blobid7_1785493657.webp" width="155" height="175"></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong><span class="hljs-string">root</span> <span class="hljs-string">=</span> [<span class="hljs-number">5</span>, <span class="hljs-number">8</span>, <span class="hljs-number">6</span>, <span class="hljs-number">3</span>, <span class="hljs-number">7</span>, <span class="hljs-number">9, N</span>]<br><img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/700165/Web/Other/blobid8_1785493658.webp" width="200" height="159"><br><strong>Output: </strong>4</span><br><span style="font-size: 14pt;"><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">Explanation: </strong>The longest path has 4 edges (node 3 -&gt; node 8 -&gt; node 5 -&gt; node 6 -&gt; node 9).<br><img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/700165/Web/Other/blobid10_1785493978.webp" width="200" height="159"></span></pre>
