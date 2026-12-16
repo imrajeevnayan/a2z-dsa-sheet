@@ -7,8 +7,10 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, 63.6%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T15:29:25.575Z
+ * Synced: 2026-12-16T15:29:26.550Z
  */
 
-A = [2, 5, 6]
- B = 10
+public class Solution {
+    public int solve(ArrayList<Integer> A, int B) {
+    }
+}
