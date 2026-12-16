@@ -7,16 +7,13 @@
  * Topics: Expected Complexities, Topic Tags, Arrays, Strings, Hash, Related Articles, Fascinating Number
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T16:54:40.145Z
+ * Synced: 2026-12-16T16:54:47.317Z
  */
 
 class Solution {
     boolean fascinating(long n) {
-
         String s = "" + n + (n * 2) + (n * 3);
-
         if (s.length() != 9) return false;
-    
 
         HashMap<Character, Integer> map = new HashMap<>();
 
@@ -28,7 +25,7 @@ class Solution {
 
             if (map.get(ch) > 1) {
                 return false;
-            }
+            
         }
 
         return map.size() == 9;
