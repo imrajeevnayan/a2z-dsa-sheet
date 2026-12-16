@@ -1,0 +1,37 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Fascinating Number
+ * URL: https://www.geeksforgeeks.org/problems/fascinating-number3751/1
+ * Language: class Solution { public: bool fascinating(int n) { string res = to_string(n) + to_string(n * 2) + to_string(n * 3); if (res.length() != 9) return false; int counts[10] = {0}; for (char c : res) { counts[c - '0']++; } for (int i = 1; i <= 9; i++) { if (counts[i] != 1) return false; } if (counts[0] != 0) return false; return true; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Arrays, Strings, Hash, Related Articles, Fascinating Number
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T16:51:50.984Z
+ */
+
+class Solution {
+    boolean fascinating(long n) {
+
+        String s = String.valueOf(n) +  String.valueOf(n * 2) +  String.valueOf(n * 3);
+
+        if (s.length() != 9) return false;
+        
+
+        int[] freq = new int[10];
+
+        for (char ch : s.toCharArray()) {
+            int digit = ch - '0';
+
+            if (digit == 0) return false;
+            
+
+            freq[digit]++;
+
+            if (freq[digit] > 1) return false;
+            
+        }
+
+        return true;
+    }
+}
