@@ -1,11 +1,11 @@
 {
-  "totalSolved": 530,
+  "totalSolved": 531,
   "currentStreak": 20,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 184,
+    "easy": 185,
     "medium": 294,
     "hard": 30,
     "basic": 22
@@ -540,7 +540,8 @@
     "LeetCode_Check_If_a_String_Can_Break_Another_String": true,
     "GeeksForGeeks_Twice_Counter": true,
     "GeeksForGeeks_Fascinating_Number": true,
-    "GeeksForGeeks_Graph_is_Tree_or_Not": true
+    "GeeksForGeeks_Graph_is_Tree_or_Not": true,
+    "GeeksForGeeks_Nodes_Without_Sibling": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -623,7 +624,7 @@
     "2026-12-14": 4,
     "2026-12-15": 5,
     "2026-12-16": 6,
-    "2026-12-17": 1
+    "2026-12-17": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1153,6 +1154,7 @@
     "Check If a String Can Break Another String",
     "Twice Counter",
     "Fascinating Number",
-    "Graph is Tree or Not"
+    "Graph is Tree or Not",
+    "Nodes Without Sibling"
   ]
 }
