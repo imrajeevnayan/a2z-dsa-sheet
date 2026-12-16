@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Topic Tags, Arrays, Strings, Hash, Related Articles, Fascinating Number
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T16:54:53.099Z
+ * Synced: 2026-12-16T16:54:55.406Z
  */
 
 class Solution {
@@ -20,11 +20,9 @@ class Solution {
         for (char ch : s.toCharArray()) {
             if (ch == '0') return false;
             
-
             map.put(ch, map.getOrDefault(ch, 0) + 1);
 
             if (map.get(ch) > 1) return false;
-          
         }
 
         return map.size() == 9;
