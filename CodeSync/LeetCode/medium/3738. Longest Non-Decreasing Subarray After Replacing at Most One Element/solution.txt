@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3738. Longest Non-Decreasing Subarray After Replacing at Most One Element
+ * URL: https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/
+ * Language: Daily Question
+ * Difficulty: Medium
+ * Topics: Array, Dynamic Programming
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T15:30:50.750Z
+ */
+
+class Solution {
+    public int longestSubarray(int[] nums) {
+        
+    }
+}
