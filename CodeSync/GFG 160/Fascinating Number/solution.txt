@@ -7,31 +7,33 @@
  * Topics: Expected Complexities, Topic Tags, Arrays, Strings, Hash, Related Articles, Fascinating Number
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T16:51:50.984Z
+ * Synced: 2026-12-16T16:54:22.264Z
  */
 
 class Solution {
     boolean fascinating(long n) {
 
-        String s = String.valueOf(n) +  String.valueOf(n * 2) +  String.valueOf(n * 3);
+        String s = "" + n + (n * 2) + (n * 3);
 
-        if (s.length() != 9) return false;
-        
-
-        int[] freq = new int[10];
-
-        for (char ch : s.toCharArray()) {
-            int digit = ch - '0';
-
-            if (digit == 0) return false;
-            
-
-            freq[digit]++;
-
-            if (freq[digit] > 1) return false;
-            
+        if (s.length() != 9) {
+            return false;
         }
 
-        return true;
+        HashMap<Character, Integer> map = new HashMap<>();
+
+        for (char ch : s.toCharArray()) {
+
+            if (ch == '0') {
+                return false;
+            }
+
+            map.put(ch, map.getOrDefault(ch, 0) + 1);
+
+            if (map.get(ch) > 1) {
+                return false;
+            }
+        }
+
+        return map.size() == 9;
     }
 }
