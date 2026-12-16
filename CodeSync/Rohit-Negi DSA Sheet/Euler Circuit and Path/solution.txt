@@ -1,0 +1,55 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Euler Circuit and Path
+ * URL: https://www.geeksforgeeks.org/problems/euler-circuit-and-path/1
+ * Language: class Solution { public int isEulerCircuit(ArrayList<ArrayList<Integer>> adj) { int V = adj.size(); boolean[] visited = new boolean[V]; int start = -1; int oddCount = 0; // Find a vertex with at least one edge for (int i = 0; i < V; i++) { if (adj.get(i).size() > 0) { start = i; } if (adj.get(i).size() % 2 != 0) { oddCount++; } } // No edges: Euler Circuit if (start == -1) { return 2; } // Check connectivity using DFS dfs(start, adj, visited); for (int i = 0; i < V; i++) { if (adj.get(i).size() > 0 && !visited[i]) { return 0; } } // Determine Euler Path or Circuit if (oddCount == 0) { return 2; } if (oddCount == 2) { return 1; } return 0; } private void dfs(int node, ArrayList<ArrayList<Integer>> adj, boolean[] visited) { visited[node] = true; for (int neighbor : adj.get(node)) { if (!visited[neighbor]) { dfs(neighbor, adj, visited); } } } }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Graph, Related Articles, Eulerian Path And Circuit
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T15:44:50.750Z
+ */
+
+class Solution {
+
+    private void dfs(int node, ArrayList<ArrayList<Integer>> adj,
+                     boolean[] vis) {
+        vis[node] = true;
+
+        for (int nei : adj.get(node)) {
+            if (!vis[nei]) {
+                dfs(nei, adj, vis);
+            }
+        }
+    }
+
+    public int isEulerCircuit(ArrayList<ArrayList<Integer>> adj) {
+        int n = adj.size();
+
+        // Find a vertex with non-zero degree
+        int start = -1;
+        for (int i = 0; i < n; i++) {
+            if (adj.get(i).size() > 0) {
+                start = i;
+                break;
+            }
+        }
+
+        // No edges in graph
+        if (start == -1) {
+            return 2;
+        }
+
+        boolean[] vis = new boolean[n];
+        dfs(start, adj, vis);
+
+        // Check connectivity of all non-zero degree vertices
+        for (int i = 0; i < n; i++) {
+            if (adj.get(i).size() > 0 && !vis[i]) {
+                return 0;
+            }
+        }
+
+        int odd = 0;
+        for (int i = 0; i < n; i++) {
+            if ((adj.get(i).size() & 1) == 1) {
