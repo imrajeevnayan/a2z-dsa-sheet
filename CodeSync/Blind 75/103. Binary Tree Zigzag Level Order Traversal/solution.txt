@@ -7,7 +7,7 @@
  * Topics: Tree, Breadth-First Search, Binary Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T15:36:25.088Z
+ * Synced: 2026-12-16T15:36:33.207Z
  */
 
 for (int i = 0; i < size; i++) {
@@ -21,11 +21,11 @@ for (int i = 0; i < size; i++) {
         boolean leftToRight = true;
         queue.offer(root);
         Queue<TreeNode> queue = new LinkedList<>();
-
-return result;
         
-        if (root == null) {
-
+        if (root == null) return result;
     public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
         List<List<Integer>> result = new ArrayList<>();
 class Solution {
+                if (leftToRight) {
+
+                    level.addLast(node.val);
