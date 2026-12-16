@@ -7,28 +7,22 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T15:31:34.441Z
+ * Synced: 2026-12-16T15:31:47.747Z
  */
 
-if (nums[i] <= nums[i + 1]) {
-        for (int i = n - 2; i >= 0; i--) {
-        suff[n - 1] = 1;
+// Replace last element
+        ans = Math.max(ans, 1 + pref[n - 2]);
 
-        }
- 
-            } 
-                pref[i] = pref[i - 1] + 1;
-            if (nums[i] >= nums[i - 1]) {
-        for (int i = 1; i < n; i++) {
-
-        pref[0] = 1;
-
-        int[] pref = new int[n];
-        int[] suff = new int[n];
-                suff[i] = suff[i + 1] + 1;
+        for (int i = 1; i < n - 1; i++) {
+            if (nums[i - 1] <= nums[i + 1]) {
+                ans = Math.max(ans, pref[i - 1] + suff[i + 1]);
             } else {
-                suff[i] = 1;
+                ans = Math.max(ans,
+                               Math.max(pref[i - 1] + 1,
+                            suff[i + 1] + 1));
             }
         }
 
-            else pref[i] = 1;
+        return Math.min(ans, n);
+    }
+}
