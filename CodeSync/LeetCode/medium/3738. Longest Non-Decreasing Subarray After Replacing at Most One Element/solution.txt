@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T15:31:28.226Z
+ * Synced: 2026-12-16T15:31:34.441Z
  */
 
 if (nums[i] <= nums[i + 1]) {
@@ -15,8 +15,8 @@ if (nums[i] <= nums[i + 1]) {
         suff[n - 1] = 1;
 
         }
-            
-            } else pref[i] = 1;
+ 
+            } 
                 pref[i] = pref[i - 1] + 1;
             if (nums[i] >= nums[i - 1]) {
         for (int i = 1; i < n; i++) {
@@ -31,4 +31,4 @@ if (nums[i] <= nums[i + 1]) {
             }
         }
 
-        int ans = 1;
+            else pref[i] = 1;
