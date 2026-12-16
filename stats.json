@@ -1,12 +1,12 @@
 {
-  "totalSolved": 525,
+  "totalSolved": 526,
   "currentStreak": 19,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-16",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 182,
-    "medium": 291,
+    "medium": 292,
     "hard": 30,
     "basic": 22
   },
@@ -535,7 +535,8 @@
     "LeetCode_Design_Parking_System": true,
     "GeeksForGeeks_Minimum_Front_Insertion_for_Palindrome": true,
     "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
-    "LeetCode_Slowest_Key": true
+    "LeetCode_Slowest_Key": true,
+    "LeetCode_Binary_Tree_Zigzag_Level_Order_Traversal": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -617,7 +618,7 @@
     "2026-12-13": 8,
     "2026-12-14": 4,
     "2026-12-15": 5,
-    "2026-12-16": 2
+    "2026-12-16": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1142,6 +1143,7 @@
     "Design Parking System",
     "Minimum Front Insertion for Palindrome",
     "Longest Non-Decreasing Subarray After Replacing at Most One Element",
-    "Slowest Key"
+    "Slowest Key",
+    "Binary Tree Zigzag Level Order Traversal"
   ]
 }
