@@ -1,0 +1,26 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Twice Counter
+ * URL: https://www.geeksforgeeks.org/problems/twice-counter4236/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Hash, Strings, Map
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T16:50:26.099Z
+ */
+
+class Solution {
+    int countWords(String[] list) {
+        HashMap<String, Integer> map = new HashMap<>();
+
+        for (String word : list) map.put(word, map.getOrDefault(word, 0) + 1);
+        
+        int count = 0;
+
+        for (int freq : map.values()) {
+            if (freq == 2)  count++;
+        }
+        return count;
+    }
+}
