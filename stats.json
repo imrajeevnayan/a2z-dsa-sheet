@@ -1,12 +1,12 @@
 {
-  "totalSolved": 529,
-  "currentStreak": 19,
+  "totalSolved": 530,
+  "currentStreak": 20,
   "maxStreak": 36,
-  "lastSyncDate": "2026-12-16",
-  "todayCount": 6,
+  "lastSyncDate": "2026-12-17",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 184,
-    "medium": 293,
+    "medium": 294,
     "hard": 30,
     "basic": 22
   },
@@ -539,7 +539,8 @@
     "LeetCode_Binary_Tree_Zigzag_Level_Order_Traversal": true,
     "LeetCode_Check_If_a_String_Can_Break_Another_String": true,
     "GeeksForGeeks_Twice_Counter": true,
-    "GeeksForGeeks_Fascinating_Number": true
+    "GeeksForGeeks_Fascinating_Number": true,
+    "GeeksForGeeks_Graph_is_Tree_or_Not": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -621,7 +622,8 @@
     "2026-12-13": 8,
     "2026-12-14": 4,
     "2026-12-15": 5,
-    "2026-12-16": 6
+    "2026-12-16": 6,
+    "2026-12-17": 1
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1150,6 +1152,7 @@
     "Binary Tree Zigzag Level Order Traversal",
     "Check If a String Can Break Another String",
     "Twice Counter",
-    "Fascinating Number"
+    "Fascinating Number",
+    "Graph is Tree or Not"
   ]
 }

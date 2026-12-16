@@ -568,3 +568,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 529 | [Check If a String Can Break Another String](https://leetcode.com/problems/check-if-a-string-can-break-another-string/) | LeetCode | Medium | 16 Dec 2026 | 09:11 pm |
 | 530 | [Twice Counter](https://www.geeksforgeeks.org/problems/twice-counter4236/1?source=explore) | GeeksForGeeks | Easy | 16 Dec 2026 | 10:20 pm |
 | 531 | [Fascinating Number](https://www.geeksforgeeks.org/problems/fascinating-number3751/1?source=explore) | GeeksForGeeks | Easy | 16 Dec 2026 | 10:21 pm |
+| 532 | [Graph is Tree or Not](https://www.geeksforgeeks.org/problems/is-it-a-tree/1) | GeeksForGeeks | Medium | 17 Dec 2026 | 12:43 am |
