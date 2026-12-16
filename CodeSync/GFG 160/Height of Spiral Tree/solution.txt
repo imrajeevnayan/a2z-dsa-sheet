@@ -1,0 +1,31 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Height of Spiral Tree
+ * URL: https://www.geeksforgeeks.org/problems/height-of-spiral-tree/1
+ * Language: class QueueNode { constructor(value) { this.value = value this.next = null } } class Queue { #first = null #last = null #size = 0 enqueue(value) { const node = new QueueNode(value) if (this.#last) this.#last.next = node else this.#first = node this.#last = node this.#size++ } dequeue() { if (!this.#first) return null const node = this.#first this.#first = node.next if (!this.#first) this.#last = null this.#size-- return node.value } peek() { return this.#first?.value } get size() { return this.#size } } class Solution { findTreeHeight(root) { const queue = new Queue() queue.enqueue(root) let height = 0 while (queue.size > 0) { let size = queue.size while (size > 0) { const node = queue.dequeue() if (!node.left || !node.right || node.left.right !== node || node.right.left !== node) { if (node.left) queue.enqueue(node.left) if (node.right) queue.enqueue(node.right) } size-- } if (queue.size > 0) height++ } return height } }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Tree, Related Interview Experiences, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-16T19:23:37.739Z
+ */
+
+class Solution {
+    public int findTreeHeight(Node root) {
+        if (root == null) {
+            return -1;
+        }
+
+        // Check if current node is a leaf
+        if (root.left != null && root.right != null &&
+            root.left.right == root &&
+            root.right.left == root) {
+            return 0;
+        }
+
+        int left = findTreeHeight(root.left);
+        int right = findTreeHeight(root.right);
+
+        return 1 + Math.max(left, right);
+    }
+}
