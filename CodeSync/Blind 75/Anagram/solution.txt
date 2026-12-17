@@ -7,14 +7,13 @@
  * Topics: Expected Complexities, Company Tags, Flipkart, Directi, Adobe, Google, Nagarro, Media.net
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T04:17:30.125Z
+ * Synced: 2026-12-17T04:17:39.405Z
  */
 
 class Solution {
     public static boolean areAnagrams(String s1, String s2) {
 
-        if (s1.length() != s2.length()) {
-         return false;
+        if (s1.length() != s2.length())  return false;
         
 
         int[] freq = new int[26];
@@ -26,8 +25,8 @@ class Solution {
 
         for (int count : freq) {
             if (count != 0) {
-                return false;
-            }
+            return false;
+        
         }
 
         return true;
