@@ -574,3 +574,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 535 | [Duplicates in Array](https://www.geeksforgeeks.org/problems/unordered-set-find-duplicate/1?source=explore) | GeeksForGeeks | Basic | 17 Dec 2026 | 09:46 am |
 | 536 | [Non Repeating Character](https://www.geeksforgeeks.org/problems/non-repeating-character-1587115620/1?source=explore) | GeeksForGeeks | Easy | 17 Dec 2026 | 09:49 am |
 | 537 | [Check Pairs of Equal Sum](https://www.geeksforgeeks.org/problems/sum-equals-to-sum4006/1?source=explore) | GeeksForGeeks | Easy | 17 Dec 2026 | 09:53 am |
+| 538 | [Count Paired Elements](https://www.geeksforgeeks.org/problems/love-for-the-twins2623/1?source=explore) | GeeksForGeeks | Easy | 17 Dec 2026 | 09:58 am |
