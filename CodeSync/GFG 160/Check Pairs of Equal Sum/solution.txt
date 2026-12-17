@@ -7,8 +7,10 @@
  * Topics: Expected Complexities, Company Tags AmazonOYO Rooms, Company Tags, Amazon, OYO Rooms, Topic Tags, Arrays, Hash
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T04:23:57.274Z
+ * Synced: 2026-12-17T04:25:09.057Z
  */
+
+import java.util.*;
 
 class Solution {
     public boolean findPairs(int arr[]) {
@@ -16,15 +18,16 @@ class Solution {
 
         for (int i = 0; i < arr.length; i++) {
             for (int j = i + 1; j < arr.length; j++) {
+
                 int sum = arr[i] + arr[j];
 
                 if (map.containsKey(sum)) {
-                    int[] pair = map.get(sum);
+                    int[] p = map.get(sum);
 
-                    if (pair[0] != i && pair[0] != j &&  pair[1] != i && pair[1] != j)  return true;
-                } 
-                
-                else {
+                    if (p[0] != i && p[1] != j &&
+                        p[0] != j && p[1] != i)
+                        return true;
+                } else {
                     map.put(sum, new int[]{i, j});
                 }
             }
