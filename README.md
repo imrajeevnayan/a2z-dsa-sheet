@@ -573,3 +573,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 534 | [Height of Spiral Tree](https://www.geeksforgeeks.org/problems/height-of-spiral-tree/1?source=explore) | GeeksForGeeks | Easy | 17 Dec 2026 | 12:53 am |
 | 535 | [Duplicates in Array](https://www.geeksforgeeks.org/problems/unordered-set-find-duplicate/1?source=explore) | GeeksForGeeks | Basic | 17 Dec 2026 | 09:46 am |
 | 536 | [Non Repeating Character](https://www.geeksforgeeks.org/problems/non-repeating-character-1587115620/1?source=explore) | GeeksForGeeks | Easy | 17 Dec 2026 | 09:49 am |
+| 537 | [Check Pairs of Equal Sum](https://www.geeksforgeeks.org/problems/sum-equals-to-sum4006/1?source=explore) | GeeksForGeeks | Easy | 17 Dec 2026 | 09:53 am |
