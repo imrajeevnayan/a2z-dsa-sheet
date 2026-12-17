@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Company Tags, Flipkart, Amazon, Microsoft, D-E-Shaw, MakeMyTrip, Ola Cabs
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T04:19:29.166Z
+ * Synced: 2026-12-17T04:19:42.119Z
  */
 
 class Solution {
@@ -21,7 +21,7 @@ class Solution {
 
         for (int i = 0; i < s.length(); i++) {
             if (freq[s.charAt(i) - 'a'] == 1) 
-                return s.charAt(i);
+               return s.charAt(i);
         }
 
         return '$';
