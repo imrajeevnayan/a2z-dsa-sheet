@@ -1,0 +1,29 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Title: Finding the Non-Repeating Character in a String ????
+ * URL: https://www.geeksforgeeks.org/problems/non-repeating-character-1587115620/1
+ * Language: class Solution { //Function to find the first non-repeating character in a string. static char nonrepeatingCharacter(String S) { //Your code here Map<Character,Integer> m = new HashMap(); int n = S.length(); for(int i=0;i<n;i++){ char ch = S.charAt(i); m.put(ch,m.getOrDefault(ch,0)+1); } for(int i=0;i<n;i++){ char ch = S.charAt(i); if(m.get(ch)==1){ return ch; } } return '$'; } }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags, Flipkart, Amazon, Microsoft, D-E-Shaw, MakeMyTrip, Ola Cabs
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-17T04:19:29.166Z
+ */
+
+class Solution {
+    public char nonRepeatingChar(String s) {
+
+        int[] freq = new int[26];
+
+        for (int i = 0; i < s.length(); i++) {
+            freq[s.charAt(i) - 'a']++;
+        }
+
+        for (int i = 0; i < s.length(); i++) {
+            if (freq[s.charAt(i) - 'a'] == 1) 
+                return s.charAt(i);
+        }
+
+        return '$';
+    }
+}
