@@ -1,0 +1,34 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Check Pairs of Equal Sum
+ * URL: https://www.geeksforgeeks.org/problems/sum-equals-to-sum4006/1
+ * Language: def findPairs(self, arr): sum_occurence={} for i in range(len(arr)): val=arr.pop(0) for j in arr: #now array contains all other elements except arr[0] sum=val+j sum_occurence[sum]=sum_occurence.get(sum,0)+1 if sum_occurence[sum]==2: return True #>1 pairs have been found with same sum exactly 1x return False
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags AmazonOYO Rooms, Company Tags, Amazon, OYO Rooms, Topic Tags, Arrays, Hash
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-17T04:23:57.274Z
+ */
+
+class Solution {
+    public boolean findPairs(int arr[]) {
+        HashMap<Integer, int[]> map = new HashMap<>();
+
+        for (int i = 0; i < arr.length; i++) {
+            for (int j = i + 1; j < arr.length; j++) {
+                int sum = arr[i] + arr[j];
+
+                if (map.containsKey(sum)) {
+                    int[] pair = map.get(sum);
+
+                    if (pair[0] != i && pair[0] != j &&  pair[1] != i && pair[1] != j)  return true;
+                } 
+                
+                else {
+                    map.put(sum, new int[]{i, j});
+                }
+            }
+        }
+        return false;
+    }
+}
