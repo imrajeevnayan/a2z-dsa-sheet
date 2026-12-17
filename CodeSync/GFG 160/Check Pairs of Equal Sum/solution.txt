@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Company Tags AmazonOYO Rooms, Company Tags, Amazon, OYO Rooms, Topic Tags, Arrays, Hash
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T04:25:29.411Z
+ * Synced: 2026-12-17T04:25:53.904Z
  */
 
 class Solution {
@@ -22,8 +22,7 @@ class Solution {
                 if (map.containsKey(sum)) {
                     int[] p = map.get(sum);
 
-                    if (p[0] != i && p[1] != j &&  p[0] != j && p[1] != i)
-        return true;
+                    if (p[0] != i && p[1] != j &&  p[0] != j && p[1] != i) return true;
                 } else {
                     map.put(sum, new int[]{i, j});
                 }
