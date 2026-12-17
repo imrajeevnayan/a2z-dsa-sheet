@@ -571,3 +571,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 532 | [Graph is Tree or Not](https://www.geeksforgeeks.org/problems/is-it-a-tree/1) | GeeksForGeeks | Medium | 17 Dec 2026 | 12:43 am |
 | 533 | [Diameter of Binary Tree](https://www.geeksforgeeks.org/problems/diameter-of-binary-tree/1?source=explore) | GeeksForGeeks | Medium | 17 Dec 2026 | 12:45 am |
 | 534 | [Height of Spiral Tree](https://www.geeksforgeeks.org/problems/height-of-spiral-tree/1?source=explore) | GeeksForGeeks | Easy | 17 Dec 2026 | 12:53 am |
+| 535 | [Duplicates in Array](https://www.geeksforgeeks.org/problems/unordered-set-find-duplicate/1?source=explore) | GeeksForGeeks | Basic | 17 Dec 2026 | 09:46 am |
