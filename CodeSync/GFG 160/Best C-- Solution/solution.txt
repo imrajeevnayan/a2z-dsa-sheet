@@ -1,0 +1,35 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Best C++ Solution
+ * URL: https://www.geeksforgeeks.org/problems/unordered-set-find-duplicate/1
+ * Language: vector<int> DuplicateMe(vector<int>& arr) { unordered_set<int> seen; unordered_set<int> dup; vector<int> result; for (int x : arr) { if (seen.find(x) != seen.end()) { dup.insert(x); } else { seen.insert(x); } } for (auto it = dup.begin(); it != dup.end(); ++it) { result.push_back(*it); } return result; }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Arrays, Hash, Related Articles, Duplicates In Array
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-17T04:16:36.987Z
+ */
+
+class Solution {
+    public List<Integer> findDuplicates(int[] arr) {
+        List<Integer> ans = new ArrayList<>();
+        HashMap<Integer, Integer> map = new HashMap<>();
+
+        // Step 1: Count frequency
+        for (int num : arr) map.put(num, map.getOrDefault(num, 0) + 1);
+        
+
+        // Step 2: Find duplicates in original order
+        for (int num : arr) {
+            if (map.get(num) > 1) {
+                ans.add(num);
+                map.put(num, 0);
+            }
+        }
+
+        // Step 3: If no duplicates
+        if (ans.isEmpty()) ans.add(-1);
+        
+        return ans;
+    }
+}
