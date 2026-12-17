@@ -1,0 +1,26 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: C++ simple solution
+ * URL: https://www.geeksforgeeks.org/problems/love-for-the-twins2623/1
+ * Language: class Solution { public: int getTwinCount(vector<int> &arr) { // code here int cnt=0; unordered_map<int, int> myMp; for(int i=0; i<arr.size(); i++){ if(myMp.find(arr[i])!=myMp.end()){ cnt+=2; myMp.erase(arr[i]); }else{ myMp[arr[i]]++; } } return cnt; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Hash, Mathematics, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-17T04:28:02.991Z
+ */
+
+class Solution {
+    public int getTwinCount(int[] arr) {
+        int[] freq = new int[100001];
+        int count = 0;
+
+        for (int num : arr) freq[num]++;
+        
+
+        for (int f : freq) {
+            count += (f / 2) * 2;
+        }
+        return count;
+    }
+}
