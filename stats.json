@@ -1,13 +1,13 @@
 {
-  "totalSolved": 538,
+  "totalSolved": 539,
   "currentStreak": 21,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-18",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 189,
     "medium": 296,
-    "hard": 30,
+    "hard": 31,
     "basic": 23
   },
   "syncedProblems": {
@@ -548,7 +548,8 @@
     "GeeksForGeeks_Check_Pairs_of_Equal_Sum": true,
     "GeeksForGeeks_Count_Paired_Elements": true,
     "LeetCode_Merge_Strings_Alternately": true,
-    "LeetCode_Minimum_Additions_to_Make_Valid_String": true
+    "LeetCode_Minimum_Additions_to_Make_Valid_String": true,
+    "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -632,7 +633,7 @@
     "2026-12-15": 5,
     "2026-12-16": 6,
     "2026-12-17": 7,
-    "2026-12-18": 2
+    "2026-12-18": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1169,6 +1170,7 @@
     "Check Pairs of Equal Sum",
     "Count Paired Elements",
     "Merge Strings Alternately",
-    "Minimum Additions to Make Valid String"
+    "Minimum Additions to Make Valid String",
+    "Minimum Cost to Divide Array Into Subarrays"
   ]
 }
