@@ -1,0 +1,18 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Case Insensitive Search
+ * URL: https://www.geeksforgeeks.org/problems/case-insensitive-search/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Strings, Pattern Searching, Related Articles, Case Insensitive Search
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-18T10:33:58.509Z
+ */
+
+class Solution {
+    static ArrayList<Integer> search(String pat, String txt) {
+        // Code here
+        
+    }
+}
