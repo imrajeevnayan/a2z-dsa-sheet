@@ -5,10 +5,12 @@
  * Language: Free SQL questions (Copy-m8baczxh)
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 109 ms
  * Memory: N/A
- * Synced: 2026-12-18T10:40:23.945Z
+ * Synced: 2026-12-18T11:52:28.160Z
  */
 
-# Write your MySQL query statement below
-# Write your MySQL query statement below
+SELECT  user_id,MAX(time_stamp) AS last_stamp
+FROM Logins
+WHERE YEAR(time_stamp) = 2020
+GROUP BY user_id;
