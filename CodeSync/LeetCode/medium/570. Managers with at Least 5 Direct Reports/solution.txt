@@ -1,0 +1,20 @@
+/*
+ * Platform: LeetCode
+ * Problem: 570. Managers with at Least 5 Direct Reports
+ * URL: https://leetcode.com/problems/managers-with-at-least-5-direct-reports/
+ * Language: Free SQL questions (Copy-m8baczxh)
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: 81 ms
+ * Memory: N/A
+ * Synced: 2026-12-18T11:53:29.474Z
+ */
+
+SELECT name
+FROM Employee
+WHERE id IN (
+    SELECT managerId
+    FROM Employee
+    GROUP BY managerId
+    HAVING COUNT(*) >= 5
+);
