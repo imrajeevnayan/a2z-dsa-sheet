@@ -576,3 +576,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 537 | [Check Pairs of Equal Sum](https://www.geeksforgeeks.org/problems/sum-equals-to-sum4006/1?source=explore) | GeeksForGeeks | Easy | 17 Dec 2026 | 09:53 am |
 | 538 | [Count Paired Elements](https://www.geeksforgeeks.org/problems/love-for-the-twins2623/1?source=explore) | GeeksForGeeks | Easy | 17 Dec 2026 | 09:58 am |
 | 539 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | LeetCode | Easy | 18 Dec 2026 | 10:15 am |
+| 540 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | LeetCode | Medium | 18 Dec 2026 | 10:18 am |
