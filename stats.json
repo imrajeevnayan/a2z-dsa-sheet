@@ -1,11 +1,11 @@
 {
-  "totalSolved": 544,
+  "totalSolved": 545,
   "currentStreak": 21,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-18",
-  "todayCount": 8,
+  "todayCount": 9,
   "difficultyCounts": {
-    "easy": 189,
+    "easy": 190,
     "medium": 301,
     "hard": 31,
     "basic": 23
@@ -554,7 +554,8 @@
     "GeeksForGeeks_Count_Unique_Vowel_Strings": true,
     "GeeksForGeeks_Case_Insensitive_Search": true,
     "GeeksForGeeks_Find_and_Replace_in_String": true,
-    "GeeksForGeeks_Concatenate_Equal_to_Target": true
+    "GeeksForGeeks_Concatenate_Equal_to_Target": true,
+    "LeetCode_The_Latest_Login_in_2020": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -638,7 +639,7 @@
     "2026-12-15": 5,
     "2026-12-16": 6,
     "2026-12-17": 7,
-    "2026-12-18": 8
+    "2026-12-18": 9
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1181,6 +1182,7 @@
     "Count Unique Vowel Strings",
     "Case Insensitive Search",
     "Find and Replace in String",
-    "Concatenate Equal to Target"
+    "Concatenate Equal to Target",
+    "The Latest Login in 2020"
   ]
 }
