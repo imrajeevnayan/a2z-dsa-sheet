@@ -7,11 +7,26 @@
  * Topics: Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-18T04:48:30.090Z
+ * Synced: 2026-12-18T04:49:06.748Z
  */
 
-class Solution {
-    public int maxRemoval(int[] nums, int[][] queries) {
-        
+pq.offer(queries[j][1]);
+                j++;
+            }
+
+            while (active < nums[i]) {
+                if (pq.isEmpty() || pq.peek() < i) {
+                    return -1;
+                }
+
+                int end = pq.poll();
+                active++;
+                count++;
+
+                diff[end + 1]--;
+            }
+        }
+
+        return queries.length - count;
     }
 }
