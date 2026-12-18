@@ -2,17 +2,30 @@
  * Platform: GeeksforGeeks
  * Problem: Case Insensitive Search
  * URL: https://www.geeksforgeeks.org/problems/case-insensitive-search/1
- * Language: Java (21)
+ * Language: class Solution: def search(self, pat, txt): # code here pat=pat.lower() txt=txt.lower() n=len(txt) #try with sliding window k=len(pat) i,j=0,0 l=[] l1=[] while j<n: if j-i+1<k: j+=1 elif j-i+1==k: if txt[i:j+1]==pat: l.append(i) i+=1 j+=1 return l
  * Difficulty: Unknown
  * Topics: Expected Complexities, Topic Tags, Strings, Pattern Searching, Related Articles, Case Insensitive Search
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-18T10:33:58.509Z
+ * Synced: 2026-12-18T10:34:27.669Z
  */
+
+import java.util.*;
 
 class Solution {
     static ArrayList<Integer> search(String pat, String txt) {
-        // Code here
-        
+        ArrayList<Integer> ans = new ArrayList<>();
+
+        pat = pat.toLowerCase();
+        txt = txt.toLowerCase();
+
+        int index = txt.indexOf(pat);
+
+        while (index != -1) {
+            ans.add(index);
+            index = txt.indexOf(pat, index + 1);
+        }
+
+        return ans;
     }
 }
