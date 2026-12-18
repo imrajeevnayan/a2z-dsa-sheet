@@ -7,23 +7,28 @@
  * Topics: String, Dynamic Programming, Stack, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-18T04:47:07.886Z
+ * Synced: 2026-12-18T04:47:08.186Z
  */
 
-public String mergeAlternately(String word1, String word2) {
-        StringBuilder sb = new StringBuilder();
+public int addMinimum(String word) {
 
-        int i = 0, j = 0;
+        int count = 0;
+        int i = 0;
 
-        while (i < word1.length() || j < word2.length()) {
-            if (i < word1.length()) {
-                sb.append(word1.charAt(i++));
+        while (i < word.length()) {
+
+            // a hona chahiye
+            if (word.charAt(i) == 'a') {
+                i++;
+            } else {
+                count++;
             }
-            if (j < word2.length()) {
-                sb.append(word2.charAt(j++));
-            }
-        }
 
-        return sb.toString();
-    }
-}
+            // b hona chahiye
+            if (i < word.length() && word.charAt(i) == 'b') {
+                i++;
+            } else {
+                count++;
+            }
+
+            // c hona chahiye
