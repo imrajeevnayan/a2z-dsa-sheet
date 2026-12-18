@@ -7,11 +7,26 @@
  * Topics: Array, Dynamic Programming, Prefix Sum, Li Chao Tree
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-18T04:50:36.516Z
+ * Synced: 2026-12-18T04:51:11.682Z
  */
 
-class Solution {
-    public long minimumCost(int[] nums, int[] cost, int k) {
-        
+preCost[i + 1] = preCost[i] + cost[i];
+        }
+
+        for (int i = n - 1; i >= 0; i--) {
+            dp[i] = Long.MAX_VALUE;
+
+            for (int j = i; j < n; j++) {
+                long sum = preCost[j + 1] - preCost[i];
+
+                long total = preNums[j + 1] * sum
+                           + (long) k * (preCost[n] - preCost[i])
+                           + dp[j + 1];
+
+                dp[i] = Math.min(dp[i], total);
+            }
+        }
+
+        return dp[0];
     }
 }
