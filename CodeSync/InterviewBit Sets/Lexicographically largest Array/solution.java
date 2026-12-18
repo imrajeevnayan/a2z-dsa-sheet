@@ -7,7 +7,10 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, Merge Two Sorted Lists II Medium, Solutions Thread in Discussions
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-18T07:07:34.401Z
+ * Synced: 2026-12-18T07:07:34.739Z
  */
 
-A = [4, 1, 3, 2]
+public class Solution {
+    public ArrayList<Integer> solve(ArrayList<Integer> A) {
+    }
+}
