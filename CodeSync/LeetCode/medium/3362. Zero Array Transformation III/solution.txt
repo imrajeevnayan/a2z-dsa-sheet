@@ -7,17 +7,13 @@
  * Topics: Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-18T04:49:33.892Z
+ * Synced: 2026-12-18T04:49:39.834Z
  */
 
-while (j < queries.length && queries[j][0] <= i) {
-                pq.offer(queries[j][1]);
-                j++;
-            }
+}
 
             while (active < nums[i]) {
-                if (pq.isEmpty() || pq.peek() < i) {
-         return -1;
+                if (pq.isEmpty() || pq.peek() < i) return -1;
                 
 
                 int end = pq.poll();
@@ -27,6 +23,7 @@ while (j < queries.length && queries[j][0] <= i) {
                 diff[end + 1]--;
             }
         }
-
         return queries.length - count;
     }
+}
+                j++;
