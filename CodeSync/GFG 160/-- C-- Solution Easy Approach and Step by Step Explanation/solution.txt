@@ -1,54 +1,55 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: 🌟 C++ Solution || Easy Approach and Step by Step Explanation
- * URL: https://www.geeksforgeeks.org/problems/kill-captain-america0228/1
- * Language: class Solution { void dfs(int node, vector<int>& vis, vector<int> adj[]) { stack<int> st; st.push(node); vis[node] = 1; while (!st.empty()) { int currNode = st.top(); st.pop(); for (int neighbor : adj[currNode]) { if (vis[neighbor] == 0) { st.push(neighbor); vis[neighbor] = 1; } } } } int dfsCount(int node, vector<int>& vis, vector<int> adj[]) { stack<int> st; st.push(node); vis[node] = 1; int count = 0; while (!st.empty()) { int currNode = st.top(); st.pop(); count++; for (int neighbor : adj[currNode]) { if (vis[neighbor] == 0) { st.push(neighbor); vis[neighbor] = 1; } } } return count; } int findMotherVertex(int V, vector<int> adj[]) { vector<int> vis(V + 1, 0); int motherVertex = 0; for (int i = 1; i <= V; i++) { if (vis[i] == 0) { dfs(i, vis, adj); motherVertex = i; } } fill(vis.begin(), vis.end(), 0); dfs(motherVertex, vis, adj); for (int i = 1; i <= V; i++) { if (vis[i] == 0) { return -1; } } return motherVertex; } public: int reachableRooms(int n, vector<vector<int>>& gates) { vector<int> adj[n + 1]; vector<int> adjT[n + 1]; for (auto& gate : gates) { int u = gate[0]; int v = gate[1]; adj[u].push_back(v); adjT[v].push_back(u); } int motherVertex = findMotherVertex(n, adjT); if (motherVertex == -1) { return 0; } vector<int> vis(n + 1, 0); return dfsCount(motherVertex, vis, adj); } };
+ * URL: https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1
+ * Language: vector<int> shortestPath(int n, int m, vector<vector<int>>& edges) { vector<vector<pair<int,int>>> adj(n+1); for(auto &it:edges){ adj[it[0]].push_back({it[1],it[2]}); adj[it[1]].push_back({it[0],it[2]}); } priority_queue<pair<int,int>, vector<pair<int,int>>, greater<pair<int,int>>> pq; vector<int> dist(n+1,1e9), parent(n+1); for(int i=1;i<=n;i++) parent[i] = i; vector<int>vis(n+1,0); dist[1] = 0; pq.push({0,1}); while(!pq.empty()){ auto it = pq.top(); int dis = it.first; int node = it.second; pq.pop(); if(vis[node]) continue; vis[node]=1; for(auto &it:adj[node]){ int adjNode = it.first; int edW = it.second; if(dis + edW < dist[adjNode]){ dist[adjNode] = dis + edW; pq.push({dist[adjNode],adjNode}); parent[adjNode] = node; } } } if(dist[n]==1e9) return {-1}; vector<int> path; int node = n; while(parent[node] != node){ path.push_back(node); node = parent[node]; } path.push_back(1); path.push_back(dist[n]); reverse(path.begin(),path.end()); return path; }
  * Difficulty: Unknown
- * Topics: Expected Complexities, Topic Tags, DFS, Graph, BFS, Related Articles, Reachable Rooms
+ * Topics: Expected Complexities, Topic Tags, Graph, Related Articles, Shortest Path In An Undirected Graph
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T18:18:58.597Z
+ * Synced: 2026-12-18T10:31:42.540Z
  */
 
+import java.util.*;
+
 class Solution {
+    public ArrayList<Integer> shortestPath(
+            ArrayList<ArrayList<ArrayList<Integer>>> adj,
+            int src, int dest) {
 
-    void dfs1(int u, ArrayList<ArrayList<Integer>> adj,
-              boolean[] vis, Stack<Integer> st) {
+        int n = adj.size();
+        long[] dist = new long[n + 1];
+        Arrays.fill(dist, Long.MAX_VALUE);
 
-        vis[u] = true;
+        PriorityQueue<long[]> pq =
+            new PriorityQueue<>((a, b) -> Long.compare(a[0], b[0]));
 
-        for (int v : adj.get(u)) {
-            if (!vis[v]) dfs1(v, adj, vis, st);
+        dist[dest] = 0;
+        pq.offer(new long[]{0, dest});
+
+        while (!pq.isEmpty()) {
+            long[] curr = pq.poll();
+            long d = curr[0];
+            int u = (int) curr[1];
+
+            if (d > dist[u]) continue;
+
+            for (ArrayList<Integer> edge : adj.get(u - 1)) {
+                int v = edge.get(0);
+                int w = edge.get(1);
+
+                if (dist[u] + w < dist[v]) {
+                    dist[v] = dist[u] + w;
+                    pq.offer(new long[]{dist[v], v});
+                }
+            }
         }
 
-        st.push(u);
-    }
+        ArrayList<Integer> path = new ArrayList<>();
 
-    void dfs2(int u, ArrayList<ArrayList<Integer>> rev,
-              boolean[] vis, int[] comp, int id) {
-
-        vis[u] = true;
-        comp[u] = id;
-
-        for (int v : rev.get(u)) {
-            if (!vis[v]) dfs2(v, rev, vis, comp, id);
-        }
-    }
-
-    int reachableRooms(int n, int gates[][]) {
-
-        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
-        ArrayList<ArrayList<Integer>> rev = new ArrayList<>();
-
-        for (int i = 0; i <= n; i++) {
-            adj.add(new ArrayList<>());
-            rev.add(new ArrayList<>());
+        if (dist[src] == Long.MAX_VALUE) {
+            path.add(-1);
+            return path;
         }
 
-        for (int[] e : gates) {
-            int u = e[0];
-            int v = e[1];
-
-            adj.get(u).add(v);
-            rev.get(v).add(u);
-        }
+        int u = src;
