@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 706. Design HashMap
- * URL: https://leetcode.com/problems/design-hashmap/description/
- * Language: Text
+ * URL: https://leetcode.com/problems/design-hashmap/
+ * Language: Problem List Previous: 705. Design HashSet Next: 707. Design Linked List
  * Difficulty: Easy
- * Topics: Array, Hash Table, Linked List, Design, Hash Function
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-08-06T20:05:19.782Z
+ * Synced: 2026-12-18T13:00:10.516Z
  */
 
 Input
