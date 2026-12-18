@@ -1,12 +1,12 @@
 {
-  "totalSolved": 540,
+  "totalSolved": 541,
   "currentStreak": 21,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-18",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
     "easy": 189,
-    "medium": 297,
+    "medium": 298,
     "hard": 31,
     "basic": 23
   },
@@ -550,7 +550,8 @@
     "LeetCode_Merge_Strings_Alternately": true,
     "LeetCode_Minimum_Additions_to_Make_Valid_String": true,
     "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true,
-    "GeeksForGeeks_Shortest_Path_from_Source_to_Destination": true
+    "GeeksForGeeks_Shortest_Path_from_Source_to_Destination": true,
+    "GeeksForGeeks_Count_Unique_Vowel_Strings": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -634,7 +635,7 @@
     "2026-12-15": 5,
     "2026-12-16": 6,
     "2026-12-17": 7,
-    "2026-12-18": 4
+    "2026-12-18": 5
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1173,6 +1174,7 @@
     "Merge Strings Alternately",
     "Minimum Additions to Make Valid String",
     "Minimum Cost to Divide Array Into Subarrays",
-    "Shortest Path from Source to Destination"
+    "Shortest Path from Source to Destination",
+    "Count Unique Vowel Strings"
   ]
 }
