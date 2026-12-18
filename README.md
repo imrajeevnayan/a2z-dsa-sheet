@@ -578,3 +578,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 539 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | LeetCode | Easy | 18 Dec 2026 | 10:15 am |
 | 540 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | LeetCode | Medium | 18 Dec 2026 | 10:18 am |
 | 541 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | LeetCode | Hard | 18 Dec 2026 | 10:21 am |
+| 542 | [Shortest Path from Source to Destination](https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1) | GeeksForGeeks | Medium | 18 Dec 2026 | 04:01 pm |
