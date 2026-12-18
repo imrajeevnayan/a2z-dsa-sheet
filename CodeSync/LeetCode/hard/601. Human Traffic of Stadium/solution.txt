@@ -7,22 +7,21 @@
  * Topics: Uncategorized
  * Runtime: 78 ms
  * Memory: N/A
- * Synced: 2026-12-18T11:54:07.335Z
+ * Synced: 2026-12-18T11:54:15.115Z
  */
 
 # Write your MySQL query statement below
 WITH cte AS (
     SELECT *, id - ROW_NUMBER() OVER (ORDER BY id) AS 
-    FROM Stadium
     WHERE people >= 100
 ),
 cte2 AS (
     SELECT *,
-           COUNT(*) OVER (PARTITION BY grp) AS cnt
+COUNT(*) OVER (PARTITION BY grp) AS cnt
     FROM cte
 )
 SELECT id, visit_date, people
 FROM cte2
 WHERE cnt >= 3
-    grp
+    grp  FROM Stadium
 ORDER BY visit_date;
