@@ -1,12 +1,12 @@
 {
-  "totalSolved": 543,
+  "totalSolved": 544,
   "currentStreak": 21,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-18",
-  "todayCount": 7,
+  "todayCount": 8,
   "difficultyCounts": {
     "easy": 189,
-    "medium": 300,
+    "medium": 301,
     "hard": 31,
     "basic": 23
   },
@@ -553,7 +553,8 @@
     "GeeksForGeeks_Shortest_Path_from_Source_to_Destination": true,
     "GeeksForGeeks_Count_Unique_Vowel_Strings": true,
     "GeeksForGeeks_Case_Insensitive_Search": true,
-    "GeeksForGeeks_Find_and_Replace_in_String": true
+    "GeeksForGeeks_Find_and_Replace_in_String": true,
+    "GeeksForGeeks_Concatenate_Equal_to_Target": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -637,7 +638,7 @@
     "2026-12-15": 5,
     "2026-12-16": 6,
     "2026-12-17": 7,
-    "2026-12-18": 7
+    "2026-12-18": 8
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1179,6 +1180,7 @@
     "Shortest Path from Source to Destination",
     "Count Unique Vowel Strings",
     "Case Insensitive Search",
-    "Find and Replace in String"
+    "Find and Replace in String",
+    "Concatenate Equal to Target"
   ]
 }
