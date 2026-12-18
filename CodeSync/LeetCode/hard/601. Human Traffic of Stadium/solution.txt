@@ -7,12 +7,12 @@
  * Topics: Uncategorized
  * Runtime: 78 ms
  * Memory: N/A
- * Synced: 2026-12-18T11:54:06.735Z
+ * Synced: 2026-12-18T11:54:07.335Z
  */
 
 # Write your MySQL query statement below
 WITH cte AS (
-    SELECT *,id - ROW_NUMBER() OVER (ORDER BY id) AS 
+    SELECT *, id - ROW_NUMBER() OVER (ORDER BY id) AS 
     FROM Stadium
     WHERE people >= 100
 ),
