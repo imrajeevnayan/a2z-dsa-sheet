@@ -584,3 +584,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 545 | [Find and Replace in String](https://www.geeksforgeeks.org/problems/find-an-replace-in-string/1?source=explore) | GeeksForGeeks | Medium | 18 Dec 2026 | 04:06 pm |
 | 546 | [Concatenate Equal to Target](https://www.geeksforgeeks.org/problems/concatenate-equal-to-target/1?source=explore) | GeeksForGeeks | Medium | 18 Dec 2026 | 04:08 pm |
 | 547 | [The Latest Login in 2020](https://leetcode.com/problems/the-latest-login-in-2020/) | LeetCode | Easy | 18 Dec 2026 | 05:22 pm |
+| 548 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | LeetCode | Easy | 18 Dec 2026 | 06:30 pm |
