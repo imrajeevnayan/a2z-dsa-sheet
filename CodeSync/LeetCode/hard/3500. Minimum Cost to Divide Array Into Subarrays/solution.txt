@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3500. Minimum Cost to Divide Array Into Subarrays
+ * URL: https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/
+ * Language: Daily Question
+ * Difficulty: Hard
+ * Topics: Array, Dynamic Programming, Prefix Sum, Li Chao Tree
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-18T04:50:36.516Z
+ */
+
+class Solution {
+    public long minimumCost(int[] nums, int[] cost, int k) {
+        
+    }
+}
