@@ -1,0 +1,28 @@
+/*
+ * Platform: LeetCode
+ * Problem: 601. Human Traffic of Stadium
+ * URL: https://leetcode.com/problems/human-traffic-of-stadium/
+ * Language: Free SQL questions (Copy-m8baczxh)
+ * Difficulty: Hard
+ * Topics: Uncategorized
+ * Runtime: 78 ms
+ * Memory: N/A
+ * Synced: 2026-12-18T11:54:06.735Z
+ */
+
+# Write your MySQL query statement below
+WITH cte AS (
+    SELECT *,id - ROW_NUMBER() OVER (ORDER BY id) AS 
+    FROM Stadium
+    WHERE people >= 100
+),
+cte2 AS (
+    SELECT *,
+           COUNT(*) OVER (PARTITION BY grp) AS cnt
+    FROM cte
+)
+SELECT id, visit_date, people
+FROM cte2
+WHERE cnt >= 3
+    grp
+ORDER BY visit_date;
