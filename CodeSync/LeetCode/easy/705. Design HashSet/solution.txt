@@ -5,16 +5,12 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-18T12:47:57.826Z
+ * Runtime: 0 ms
+ * Memory: 53.58 MB
+ * Synced: 2026-12-18T12:51:07.826Z
  */
 
-class MyHashSet {
-
-    private boolean[] set;
-
-    public MyHashSet() {
+public MyHashSet() {
         set = new boolean[1000001];
     }
 
