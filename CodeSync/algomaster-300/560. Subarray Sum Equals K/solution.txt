@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 560. Subarray Sum Equals K
+ * URL: https://leetcode.com/problems/subarray-sum-equals-k/
+ * Language: Problem List Previous: 559. Maximum Depth of N-ary Tree Next: 561. Array Partition
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-18T13:00:58.601Z
+ */
+
+Input: nums = [1,1,1], k = 2
+Output: 2
