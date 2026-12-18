@@ -1,0 +1,29 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2645. Minimum Additions to Make Valid String
+ * URL: https://leetcode.com/problems/minimum-additions-to-make-valid-string/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: String, Dynamic Programming, Stack, Greedy
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-18T04:47:07.886Z
+ */
+
+public String mergeAlternately(String word1, String word2) {
+        StringBuilder sb = new StringBuilder();
+
+        int i = 0, j = 0;
+
+        while (i < word1.length() || j < word2.length()) {
+            if (i < word1.length()) {
+                sb.append(word1.charAt(i++));
+            }
+            if (j < word2.length()) {
+                sb.append(word2.charAt(j++));
+            }
+        }
+
+        return sb.toString();
+    }
+}
