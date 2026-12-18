@@ -1,0 +1,35 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Concatenate Equal to Target
+ * URL: https://www.geeksforgeeks.org/problems/concatenate-equal-to-target/1
+ * Language: class Solution { public static int countPairs(int N,String[] nums,String target) { int count = 0; HashMap<String, Integer> freqMap = new HashMap<>(); for (String num : nums) { int numLength = num.length(); int targetLength = target.length(); if (numLength < targetLength && target.startsWith(num)) { String part2 = target.substring(numLength); count += freqMap.getOrDefault(part2, 0); } if (numLength < targetLength && target.endsWith(num)) { String part1 = target.substring(0, targetLength - numLength); count += freqMap.getOrDefault(part1, 0); } freqMap.put(num, freqMap.getOrDefault(num, 0) + 1); } return count; } }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Strings, Arrays, Map, Related Articles, Concatenate Equal To Target
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-18T10:38:00.314Z
+ */
+
+class Solution {
+    public int countPairs(String[] arr, String target) {
+        HashMap<String, Integer> map = new HashMap<>();
+
+        for (String s : arr) map.put(s, map.getOrDefault(s, 0) + 1);
+        
+
+        int count = 0;
+
+        for (String s : arr) {
+            if (target.startsWith(s)) {
+                String remaining = target.substring(s.length());
+
+                count += map.getOrDefault(remaining, 0);
+
+                if (s.equals(remaining)) count--;
+                
+            }
+        }
+
+        return count;
+    }
+}
