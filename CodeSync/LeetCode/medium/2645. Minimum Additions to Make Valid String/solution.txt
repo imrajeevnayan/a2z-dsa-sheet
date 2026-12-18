@@ -7,28 +7,11 @@
  * Topics: String, Dynamic Programming, Stack, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-18T04:47:08.186Z
+ * Synced: 2026-12-18T04:47:21.563Z
  */
 
-public int addMinimum(String word) {
+class Solution {
+    public int addMinimum(String word) {
 
         int count = 0;
         int i = 0;
-
-        while (i < word.length()) {
-
-            // a hona chahiye
-            if (word.charAt(i) == 'a') {
-                i++;
-            } else {
-                count++;
-            }
-
-            // b hona chahiye
-            if (i < word.length() && word.charAt(i) == 'b') {
-                i++;
-            } else {
-                count++;
-            }
-
-            // c hona chahiye
