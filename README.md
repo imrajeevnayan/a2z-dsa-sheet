@@ -581,3 +581,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 542 | [Shortest Path from Source to Destination](https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1) | GeeksForGeeks | Medium | 18 Dec 2026 | 04:01 pm |
 | 543 | [Count Unique Vowel Strings](https://www.geeksforgeeks.org/problems/count-unique-vowel-strings/1?source=explore) | GeeksForGeeks | Medium | 18 Dec 2026 | 04:03 pm |
 | 544 | [Case Insensitive Search](https://www.geeksforgeeks.org/problems/case-insensitive-search/1?source=explore) | GeeksForGeeks | Medium | 18 Dec 2026 | 04:04 pm |
+| 545 | [Find and Replace in String](https://www.geeksforgeeks.org/problems/find-an-replace-in-string/1?source=explore) | GeeksForGeeks | Medium | 18 Dec 2026 | 04:06 pm |
