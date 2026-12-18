@@ -6,13 +6,6 @@
 -- Topics: Uncategorized
 -- Runtime: N/A
 -- Memory: N/A
--- Synced: 2026-12-18T10:39:55.990Z
+-- Synced: 2026-12-18T10:39:59.038Z
 
-+----------------+----------+
-| Column Name    | Type     |
-+----------------+----------+
-| user_id        | int      |
-| time_stamp     | datetime |
-+----------------+----------+
-(user_id, time_stamp) is the primary key (combination of columns with unique values) for this table.
-Each row contains information about the login time for the user with ID user_id.
+# Write your MySQL query statement below
