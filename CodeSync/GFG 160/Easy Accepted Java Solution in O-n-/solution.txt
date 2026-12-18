@@ -7,34 +7,33 @@
  * Topics: Expected Complexities, Topic Tags, Strings, Combinatorial, Mathematics, Related Articles, Unique Vowel Arrangements
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-08-21T09:18:28.037Z
+ * Synced: 2026-12-18T10:33:09.907Z
  */
 
 class Solution {
     public static int vowelCount(String s) {
         int[] freq = new int[5];
         String vowels = "aeiou";
-        int count = 0, ans = 1;
 
         for (char c : s.toCharArray()) {
-            int i = vowels.indexOf(c);
-            if (i != -1)
-                freq[i]++;
+            int index = vowels.indexOf(c);
+            if (index != -1) freq[index]++;
         }
+
+        int count = 0;
+        int result = 1;
 
         for (int f : freq) {
             if (f > 0) {
-                ans *= f;
                 count++;
+                result *= f;
             }
         }
 
-        if (count == 0)
-            return 0;
+        for (int i = 2; i <= count; i++) {
+            result *= i;
+        }
 
-        for (int i = 1; i <= count; i++)
-            ans *= i;
-
-        return ans;
+        return count == 0 ? 0 : result;
     }
 }
