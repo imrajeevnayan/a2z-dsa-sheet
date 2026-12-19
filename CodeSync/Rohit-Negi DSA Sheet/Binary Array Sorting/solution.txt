@@ -1,21 +1,34 @@
 /*
- * Platform: GeeksforGeeks
+ * Platform: Coding Ninjas (Code360)
  * Problem: Binary Array Sorting
- * URL: https://www.geeksforgeeks.org/problems/binary-array-sorting-1587115620/1
- * Language: class Solution { public void binSort(int[] arr) { int count1 = 0, count0 = 0; for(int i = 0; i < arr.length; i++){ if(arr[i] == 1){ count1++; } else { count0++; } } for(int i = 0; i < count0; i++){ arr[i] = 0; } for(int i = count0; i < arr.length; i++){ arr[i] = 1; } } }
+ * URL: https://www.naukri.com/code360/problems/binary-array-sorting_985289
+ * Language: Java (17)
  * Difficulty: Unknown
- * Topics: Expected Complexities Topic Tags, Expected Complexities, Topic Tags, Sorting, Arrays, two-pointer-algorithm
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-06-14T17:04:41.003Z
+ * Synced: 2026-12-19T06:11:46.442Z
  */
 
-class Solution {
-    public void binSort(int[] arr) {
-    int j=0;
-    for(int i=0;i<arr.length;i++){
-        if(arr[i]==0)arr[j++]=0;
-    }
-    while(j<arr.length)arr[j++]=1;
+import java.util.ArrayList;
+ 
+public class Solution {
+    public static ArrayList<Integer> sortBinaryArray(ArrayList<Integer> arr, int n) {
+        int left = 0, right = n - 1;
+ 
+        while (left < right) {
+            if (arr.get(left) == 0) {
+                left++;
+            } else if (arr.get(right) == 1) {
+                right--;
+            } else {
+                arr.set(left, 0);
+                arr.set(right, 1);
+                left++;
+                right--;
+            }
+        }
+ 
+        return arr;
     }
 }
