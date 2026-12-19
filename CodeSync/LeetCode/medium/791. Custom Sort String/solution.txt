@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-19T06:28:57.609Z
+ * Synced: 2026-12-19T06:28:58.411Z
  */
 
 freq[c - 'a']++;
@@ -25,8 +25,9 @@ freq[c - 'a']++;
                 sb.append(c);
                 freq[c - 'a']--;
             }
-        }
+        for (char c : s.toCharArray()) {
 
-        return sb.toString();
-    }
-}
+        int[] freq = new int[26];
+        StringBuilder sb = new StringBuilder();
+class Solution {
+    public String customSortString(String order, String s) {
