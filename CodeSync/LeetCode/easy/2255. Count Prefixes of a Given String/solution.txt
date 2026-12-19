@@ -7,11 +7,19 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-19T05:53:16.916Z
+ * Synced: 2026-12-19T05:53:42.256Z
  */
 
 class Solution {
     public int countPrefixes(String[] words, String s) {
-        
+        int count = 0;
+
+        for (String word : words) {
+            if (s.startsWith(word)) {
+count++;
+            
+        }
+
+        return count;
     }
 }
