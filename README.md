@@ -589,3 +589,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 550 | [Count Prefixes of a Given String](https://leetcode.com/problems/count-prefixes-of-a-given-string/) | LeetCode | Easy | 19 Dec 2026 | 11:23 am |
 | 551 | [Check If a Word Occurs As a Prefix of Any Word in a Sentence](https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | LeetCode | Easy | 19 Dec 2026 | 11:25 am |
 | 552 | [Custom Sort String](https://leetcode.com/problems/custom-sort-string/) | LeetCode | Medium | 19 Dec 2026 | 11:59 am |
+| 553 | [Count Prefix and Suffix Pairs I](https://leetcode.com/problems/count-prefix-and-suffix-pairs-i/) | LeetCode | Easy | 19 Dec 2026 | 12:00 pm |
