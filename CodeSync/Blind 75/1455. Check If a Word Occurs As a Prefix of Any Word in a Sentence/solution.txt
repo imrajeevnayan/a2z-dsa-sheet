@@ -7,11 +7,18 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-19T05:54:26.257Z
+ * Synced: 2026-12-19T05:54:56.564Z
  */
 
 class Solution {
     public int isPrefixOfWord(String sentence, String searchWord) {
-        
+        String[] words = sentence.split(" ");
+
+        for (int i = 0; i < words.length; i++) {
+            if (words[i].startsWith(searchWord)) {return i + 1;
+            
+        }
+
+        return -1;
     }
 }
