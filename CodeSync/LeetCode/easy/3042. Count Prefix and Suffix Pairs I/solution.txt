@@ -1,0 +1,20 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3042. Count Prefix and Suffix Pairs I
+ * URL: https://leetcode.com/problems/count-prefix-and-suffix-pairs-i/
+ * Language: Problem List Previous: 3041. Maximize Consecutive Elements in an Array After Modification Next: 3043. Find the Length of the Longest Common Prefix
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-19T06:29:52.278Z
+ */
+
+Input: words = ["a","aba","ababa","aa"]
+Output: 4
+Explanation: In this example, the counted index pairs are:
+i = 0 and j = 1 because isPrefixAndSuffix("a", "aba") is true.
+i = 0 and j = 2 because isPrefixAndSuffix("a", "ababa") is true.
+i = 0 and j = 3 because isPrefixAndSuffix("a", "aa") is true.
+i = 1 and j = 2 because isPrefixAndSuffix("aba", "ababa") is true.
+Therefore, the answer is 4.
