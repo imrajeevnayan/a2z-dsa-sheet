@@ -2,14 +2,16 @@
  * Platform: LeetCode
  * Problem: 1455. Check If a Word Occurs As a Prefix of Any Word in a Sentence
  * URL: https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/
- * Language: Problem List Previous: 1454. Active Users Next: 1456. Maximum Number of Vowels in a Substring of Given Length
+ * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-19T05:54:23.388Z
+ * Synced: 2026-12-19T05:54:26.257Z
  */
 
-Input: sentence = "i love eating burger", searchWord = "burg"
-Output: 4
-Explanation: "burg" is prefix of "burger" which is the 4th word in the sentence.
+class Solution {
+    public int isPrefixOfWord(String sentence, String searchWord) {
+        
+    }
+}
