@@ -1,11 +1,11 @@
 {
-  "totalSolved": 546,
-  "currentStreak": 21,
+  "totalSolved": 547,
+  "currentStreak": 22,
   "maxStreak": 36,
-  "lastSyncDate": "2026-12-18",
-  "todayCount": 10,
+  "lastSyncDate": "2026-12-19",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 191,
+    "easy": 192,
     "medium": 301,
     "hard": 31,
     "basic": 23
@@ -556,7 +556,8 @@
     "GeeksForGeeks_Find_and_Replace_in_String": true,
     "GeeksForGeeks_Concatenate_Equal_to_Target": true,
     "LeetCode_The_Latest_Login_in_2020": true,
-    "LeetCode_Design_HashMap": true
+    "LeetCode_Design_HashMap": true,
+    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -640,7 +641,8 @@
     "2026-12-15": 5,
     "2026-12-16": 6,
     "2026-12-17": 7,
-    "2026-12-18": 10
+    "2026-12-18": 10,
+    "2026-12-19": 1
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1185,6 +1187,7 @@
     "Find and Replace in String",
     "Concatenate Equal to Target",
     "The Latest Login in 2020",
-    "Design HashMap"
+    "Design HashMap",
+    "Check If String Is a Prefix of Array"
   ]
 }
