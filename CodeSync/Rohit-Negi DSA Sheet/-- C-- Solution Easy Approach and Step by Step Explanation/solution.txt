@@ -1,48 +1,35 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: 🌟 C++ Solution || Easy Approach and Step by Step Explanation
- * URL: https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1
- * Language: public int primMST(ArrayList<ArrayList<ArrayList<Integer>>> adj) { boolean[] inTree = new boolean[adj.size()]; PriorityQueue<int[]> candidates = new PriorityQueue<>(Comparator.comparingInt(edge -> edge[1])); candidates.add(new int[]{0, 0}); int totalWeight = 0; int chosen = 0; while (chosen < adj.size() && !candidates.isEmpty()) { int[] candidate = candidates.remove(); int vertex = candidate[0]; if (inTree[vertex]) { continue; } inTree[vertex] = true; totalWeight += candidate[1]; chosen++; for (ArrayList<Integer> edge : adj.get(vertex)) { int neighbor = edge.get(0); if (!inTree[neighbor]) { candidates.add(new int[]{neighbor, edge.get(1)}); } } } return totalWeight; }
+ * URL: https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1
+ * Language: def getMinDiff(self, arr: list[int], k: int) -> int: arr.sort() max_diff = arr[-1] - arr[0] if max_diff <= k: return max_diff lowest = arr[0] + k highest = arr[-1] - k i = 0 while arr[i + 1] < k: i += 1 for i in range(i, len(arr) - 1): low = min(lowest, arr[i + 1] - k) high = max(highest, arr[i] + k) if (diff := high - low) < max_diff: max_diff = diff return max_diff
  * Difficulty: Unknown
- * Topics: Expected Complexities, Company Tags FlipkartAmazonMicrosoftSamsungCisco, Company Tags, Flipkart, Amazon, Microsoft, Samsung, Cisco
+ * Topics: Expected Complexities, Company Tags MicrosoftAdobe, Company Tags, Microsoft, Adobe, Topic Tags, Arrays, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T17:56:26.226Z
+ * Synced: 2026-12-19T05:58:24.157Z
  */
 
+import java.util.Arrays;
+
 class Solution {
-    public int primMST(ArrayList<ArrayList<ArrayList<Integer>>> adj) {
+    public int getMinDiff(int[] arr, int k) {
+        int n = arr.length;
+        if (n == 1) return 0;
 
-        int V = adj.size();
-        PriorityQueue<int[]> pq = new PriorityQueue<>((a, b) -> a[1] - b[1]);
+        Arrays.sort(arr);
 
-        boolean[] vis = new boolean[V];
+        int ans = arr[n - 1] - arr[0];
 
-        pq.offer(new int[]{0, 0}); // {node, weight}
-        int mstWeight = 0;
+        for (int i = 1; i < n; i++) {
+            if (arr[i] - k < 0) continue;
 
-        while (!pq.isEmpty()) {
-            int[] curr = pq.poll();
+            int min = Math.min(arr[0] + k, arr[i] - k);
+            int max = Math.max(arr[i - 1] + k, arr[n - 1] - k);
 
-            int node = curr[0];
-            int wt = curr[1];
-
-            if (vis[node]) continue;
-            
-
-            vis[node] = true;
-            mstWeight += wt;
-
-            for (ArrayList<Integer> edge : adj.get(node)) {
-                int nextNode = edge.get(0);
-                int nextWt = edge.get(1);
-
-                if (!vis[nextNode]) {
-                    pq.offer(new int[]{nextNode, nextWt});
-                }
-            }
+            ans = Math.min(ans, max - min);
         }
 
-        return mstWeight;
+        return ans;
     }
 }
