@@ -1,17 +1,32 @@
 /*
  * Platform: LeetCode
  * Problem: 2
- * URL: https://leetcode.com/problems/brace-expansion-ii/description/?envType=daily-question&envId=2026-09-25
- * Language: Daily Question
- * Difficulty: Hard
- * Topics: Hash Table, String, Backtracking, Stack, Breadth-First Search, Sorting
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-09-25T12:49:31.852Z
+ * URL: https://leetcode.com/problems/custom-sort-string/submissions/2220264474/?envType=problem-list-v2&envId=da2hb3jj
+ * Language: Strings (Copy-ehkbkaxt)
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: 1 ms
+ * Memory: 42.24 MB
+ * Synced: 2026-12-19T08:16:01.810Z
  */
 
 class Solution {
-    public List<String> braceExpansionII(String expression) {
+    public String customSortString(String order, String s) {
+        int[] freq = new int[26];
+        StringBuilder sb = new StringBuilder();
+
+        for (char c : s.toCharArray()) freq[c - 'a']++;
         
-    }
-}
+        for (char c : order.toCharArray()) {
+            while (freq[c - 'a'] > 0) {
+                sb.append(c);
+                freq[c - 'a']--;
+            }
+        }
+
+        for (char c = 'a'; c <= 'z'; c++) {
+            while (freq[c - 'a'] > 0) {
+                sb.append(c);
+                freq[c - 'a']--;
+            }
+        }
