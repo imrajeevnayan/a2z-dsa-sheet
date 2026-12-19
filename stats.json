@@ -1,11 +1,11 @@
 {
-  "totalSolved": 548,
+  "totalSolved": 549,
   "currentStreak": 22,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-19",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 193,
+    "easy": 194,
     "medium": 301,
     "hard": 31,
     "basic": 23
@@ -558,7 +558,8 @@
     "LeetCode_The_Latest_Login_in_2020": true,
     "LeetCode_Design_HashMap": true,
     "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
-    "LeetCode_Count_Prefixes_of_a_Given_String": true
+    "LeetCode_Count_Prefixes_of_a_Given_String": true,
+    "LeetCode_Check_If_a_Word_Occurs_As_a_Prefix_of_Any_Word_in_a_Sentence": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -643,7 +644,7 @@
     "2026-12-16": 6,
     "2026-12-17": 7,
     "2026-12-18": 10,
-    "2026-12-19": 2
+    "2026-12-19": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1190,6 +1191,7 @@
     "The Latest Login in 2020",
     "Design HashMap",
     "Check If String Is a Prefix of Array",
-    "Count Prefixes of a Given String"
+    "Count Prefixes of a Given String",
+    "Check If a Word Occurs As a Prefix of Any Word in a Sentence"
   ]
 }

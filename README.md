@@ -587,3 +587,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 548 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | LeetCode | Easy | 18 Dec 2026 | 06:30 pm |
 | 549 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | LeetCode | Easy | 19 Dec 2026 | 11:22 am |
 | 550 | [Count Prefixes of a Given String](https://leetcode.com/problems/count-prefixes-of-a-given-string/) | LeetCode | Easy | 19 Dec 2026 | 11:23 am |
+| 551 | [Check If a Word Occurs As a Prefix of Any Word in a Sentence](https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | LeetCode | Easy | 19 Dec 2026 | 11:25 am |
