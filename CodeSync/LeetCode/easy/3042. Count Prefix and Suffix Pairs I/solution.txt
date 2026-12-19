@@ -7,11 +7,22 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-19T06:29:54.697Z
+ * Synced: 2026-12-19T06:30:23.723Z
  */
 
 class Solution {
     public int countPrefixSuffixPairs(String[] words) {
-        
+        int count = 0;
+
+        for (int i = 0; i < words.length; i++) {
+            for (int j = i + 1; j < words.length; j++) {
+                if (words[j].startsWith(words[i]) &&
+        words[j].endsWith(words[i])) {
+                    count++;
+                }
+            }
+        }
+
+        return count;
     }
 }
