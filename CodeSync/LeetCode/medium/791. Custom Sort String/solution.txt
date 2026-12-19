@@ -1,0 +1,32 @@
+/*
+ * Platform: LeetCode
+ * Problem: 791. Custom Sort String
+ * URL: https://leetcode.com/problems/custom-sort-string/
+ * Language: Strings (Copy-ehkbkaxt)
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-19T06:28:57.609Z
+ */
+
+freq[c - 'a']++;
+        }
+
+        for (char c : order.toCharArray()) {
+            while (freq[c - 'a'] > 0) {
+                sb.append(c);
+                freq[c - 'a']--;
+            }
+        }
+
+        for (char c = 'a'; c <= 'z'; c++) {
+            while (freq[c - 'a'] > 0) {
+                sb.append(c);
+                freq[c - 'a']--;
+            }
+        }
+
+        return sb.toString();
+    }
+}
