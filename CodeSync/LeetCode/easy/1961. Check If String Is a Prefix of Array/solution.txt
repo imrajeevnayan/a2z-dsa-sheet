@@ -2,15 +2,16 @@
  * Platform: LeetCode
  * Problem: 1961. Check If String Is a Prefix of Array
  * URL: https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/
- * Language: Text
+ * Language: Daily Question
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-19T05:52:15.381Z
+ * Synced: 2026-12-19T05:52:17.883Z
  */
 
-Input: s = "iloveleetcode", words = ["i","love","leetcode","apples"]
-Output: true
-Explanation:
-s can be made by concatenating "i", "love", and "leetcode" together.
+class Solution {
+    public boolean isPrefixString(String s, String[] words) {
+        
+    }
+}
