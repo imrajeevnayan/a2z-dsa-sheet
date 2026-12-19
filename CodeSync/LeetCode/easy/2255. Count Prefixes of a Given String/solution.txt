@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-19T05:53:42.256Z
+ * Synced: 2026-12-19T05:53:47.091Z
  */
 
 class Solution {
@@ -15,11 +15,8 @@ class Solution {
         int count = 0;
 
         for (String word : words) {
-            if (s.startsWith(word)) {
-count++;
-            
+            if (s.startsWith(word)) count++;
         }
-
         return count;
     }
 }
