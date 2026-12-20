@@ -1,11 +1,11 @@
 {
-  "totalSolved": 552,
+  "totalSolved": 553,
   "currentStreak": 23,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 195,
+    "easy": 196,
     "medium": 302,
     "hard": 32,
     "basic": 23
@@ -562,7 +562,8 @@
     "LeetCode_Check_If_a_Word_Occurs_As_a_Prefix_of_Any_Word_in_a_Sentence": true,
     "LeetCode_Custom_Sort_String": true,
     "LeetCode_Count_Prefix_and_Suffix_Pairs_I": true,
-    "LeetCode_Minimum_Window_Substring": true
+    "LeetCode_Minimum_Window_Substring": true,
+    "GeeksForGeeks_Power_Set": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -648,7 +649,7 @@
     "2026-12-17": 7,
     "2026-12-18": 10,
     "2026-12-19": 5,
-    "2026-12-20": 1
+    "2026-12-20": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1199,6 +1200,7 @@
     "Check If a Word Occurs As a Prefix of Any Word in a Sentence",
     "Custom Sort String",
     "Count Prefix and Suffix Pairs I",
-    "Minimum Window Substring"
+    "Minimum Window Substring",
+    "Power Set"
   ]
 }
