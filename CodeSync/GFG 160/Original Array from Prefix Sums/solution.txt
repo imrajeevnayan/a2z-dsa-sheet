@@ -1,0 +1,25 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Original Array from Prefix Sums
+ * URL: https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1
+ * Language: public ArrayList<Integer> decodeArray(int[] presum) { ArrayList<Integer> original = new ArrayList<>(presum.length); int previous = 0; for (int sum : presum) { original.add(sum - previous); previous = sum; } return original; }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Prefix Sum, Arrays, Related Articles, Find Original Array From Given Prefix Sum Array
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-20T19:05:37.453Z
+ */
+
+class Solution {
+    public ArrayList<Integer> decodeArray(int[] presum) {
+        ArrayList<Integer> ans = new ArrayList<>();
+
+        ans.add(presum[0]);
+
+        for (int i = 1; i < presum.length; i++) {
+            ans.add(presum[i] - presum[i - 1]);
+        }
+
+        return ans;
+    }
+}
