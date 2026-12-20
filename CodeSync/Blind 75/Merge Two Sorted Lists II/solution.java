@@ -7,7 +7,7 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, 51.9%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-20T08:55:59.247Z
+ * Synced: 2026-12-20T08:56:03.104Z
  */
 
 public class Solution {
@@ -20,8 +20,7 @@ public class Solution {
 
         while (j >= 0) {
             if (i >= 0 && a.get(i) > b.get(j))  a.set(k--, a.get(i--));
-            else
-                a.set(k--, b.get(j--));
+            else  a.set(k--, b.get(j--));
         }
     }
 }
