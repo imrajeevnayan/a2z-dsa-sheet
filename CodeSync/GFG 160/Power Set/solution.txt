@@ -2,17 +2,30 @@
  * Platform: GeeksforGeeks
  * Problem: Power Set
  * URL: https://www.geeksforgeeks.org/problems/power-set-using-recursion/1
- * Language: Java (21)
+ * Language: def sub(s,st,i,a): if i == len(s): a.append(st) return a sub(s,st+s[i],i+1,a) sub(s,st,i+1,a) def powerSet(s): a = [] sub(s,"",0,a) return a
  * Difficulty: Unknown
  * Topics: Expected Complexities, Topic Tags, Recursion, Related Articles, Power Set
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-20T08:51:50.317Z
+ * Synced: 2026-12-20T08:52:15.995Z
  */
+
+import java.util.*;
 
 class Solution {
     public ArrayList<String> powerSet(String s) {
-        // code here
-        
+        ArrayList<String> ans = new ArrayList<>();
+        solve(s, 0, "", ans);
+        return ans;
+    }
+
+    void solve(String s, int i, String curr, ArrayList<String> ans) {
+        if (i == s.length()) {
+            ans.add(curr);
+            return;
+        }
+
+        solve(s, i + 1, curr, ans);
+        solve(s, i + 1, curr + s.charAt(i), ans);
     }
 }
