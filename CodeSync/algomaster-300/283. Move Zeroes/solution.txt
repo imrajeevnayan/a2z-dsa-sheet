@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 283. Move Zeroes
- * URL: https://leetcode.com/problems/move-zeroes/description/
+ * URL: https://leetcode.com/problems/move-zeroes/
  * Language: Text
  * Difficulty: Easy
- * Topics: Array, Two Pointers
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-17T17:35:54.564Z
+ * Synced: 2026-12-20T15:57:49.353Z
  */
 
 Input: nums = [0,1,0,3,12]
