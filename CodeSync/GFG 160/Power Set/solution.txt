@@ -1,0 +1,18 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Power Set
+ * URL: https://www.geeksforgeeks.org/problems/power-set-using-recursion/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Recursion, Related Articles, Power Set
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-20T08:51:50.317Z
+ */
+
+class Solution {
+    public ArrayList<String> powerSet(String s) {
+        // code here
+        
+    }
+}
