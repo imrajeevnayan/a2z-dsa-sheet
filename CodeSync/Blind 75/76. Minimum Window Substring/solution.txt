@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-20T08:45:34.272Z
+ * Synced: 2026-12-20T08:45:37.179Z
  */
 
 if (right - left + 1 < minLen) {
@@ -23,7 +23,7 @@ if (right - left + 1 < minLen) {
             }
         }
 
-        return minLen == Integer.MAX_VALUE
-                ? "" : s.substring(start, start + minLen);
+        return minLen == Integer.MAX_VALUE? "" : s.substring(start, start + minLen);
     }
 }
+            while (count == 0) {
