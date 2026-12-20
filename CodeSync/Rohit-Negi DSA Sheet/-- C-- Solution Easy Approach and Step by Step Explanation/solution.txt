@@ -1,35 +1,32 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: 🌟 C++ Solution || Easy Approach and Step by Step Explanation
- * URL: https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1
- * Language: def getMinDiff(self, arr: list[int], k: int) -> int: arr.sort() max_diff = arr[-1] - arr[0] if max_diff <= k: return max_diff lowest = arr[0] + k highest = arr[-1] - k i = 0 while arr[i + 1] < k: i += 1 for i in range(i, len(arr) - 1): low = min(lowest, arr[i + 1] - k) high = max(highest, arr[i] + k) if (diff := high - low) < max_diff: max_diff = diff return max_diff
+ * URL: https://www.geeksforgeeks.org/problems/longest-common-substring1452/1
+ * Language: class Solution: def longCommSubstr(self, s1, s2): n, m = len(s1), len(s2) if n == 0 or m == 0: return 0 prev = [0] * (m + 1) best = 0 for i in range(1, n + 1): cur = [0] * (m + 1) c = s1[i - 1] for j in range(1, m + 1): if c == s2[j - 1]: cur[j] = prev[j - 1] + 1 if cur[j] > best: best = cur[j] prev = cur return best
  * Difficulty: Unknown
- * Topics: Expected Complexities, Company Tags MicrosoftAdobe, Company Tags, Microsoft, Adobe, Topic Tags, Arrays, Greedy
+ * Topics: Expected Complexities, Company Tags Morgan StanleyAmazonMicrosoft, Company Tags, Morgan Stanley, Amazon, Microsoft, Topic Tags, Strings
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-19T05:58:24.157Z
+ * Synced: 2026-12-20T08:53:02.584Z
  */
 
-import java.util.Arrays;
-
 class Solution {
-    public int getMinDiff(int[] arr, int k) {
-        int n = arr.length;
-        if (n == 1) return 0;
+    public int longCommSubstr(String s1, String s2) {
+        int n = s1.length(), m = s2.length();
+        int[] dp = new int[m + 1];
+        int max = 0;
 
-        Arrays.sort(arr);
-
-        int ans = arr[n - 1] - arr[0];
-
-        for (int i = 1; i < n; i++) {
-            if (arr[i] - k < 0) continue;
-
-            int min = Math.min(arr[0] + k, arr[i] - k);
-            int max = Math.max(arr[i - 1] + k, arr[n - 1] - k);
-
-            ans = Math.min(ans, max - min);
+        for (int i = 1; i <= n; i++) {
+            for (int j = m; j >= 1; j--) {
+                if (s1.charAt(i - 1) == s2.charAt(j - 1)) {
+                    dp[j] = dp[j - 1] + 1;
+                    max = Math.max(max, dp[j]);
+                } else {
+                    dp[j] = 0;
+                }
+            }
         }
 
-        return ans;
+        return max;
     }
 }
