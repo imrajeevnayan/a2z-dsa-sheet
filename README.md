@@ -592,3 +592,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 553 | [Count Prefix and Suffix Pairs I](https://leetcode.com/problems/count-prefix-and-suffix-pairs-i/) | LeetCode | Easy | 19 Dec 2026 | 12:00 pm |
 | 554 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | LeetCode | Hard | 20 Dec 2026 | 02:15 pm |
 | 555 | [Power Set](https://www.geeksforgeeks.org/problems/power-set-using-recursion/1?source=explore) | GeeksForGeeks | Easy | 20 Dec 2026 | 02:22 pm |
+| 556 | [Original Array from Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | GeeksForGeeks | Easy | 21 Dec 2026 | 12:35 am |
