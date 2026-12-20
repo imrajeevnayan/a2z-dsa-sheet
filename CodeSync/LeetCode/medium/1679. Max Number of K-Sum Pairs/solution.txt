@@ -1,0 +1,18 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1679. Max Number of K-Sum Pairs
+ * URL: https://leetcode.com/problems/max-number-of-k-sum-pairs/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-20T15:58:12.354Z
+ */
+
+Input: nums = [1,2,3,4], k = 5
+Output: 2
+Explanation: Starting with nums = [1,2,3,4]:
+- Remove numbers 1 and 4, then nums = [2,3]
+- Remove numbers 2 and 3, then nums = []
+There are no more pairs that sum up to 5, hence a total of 2 operations.
