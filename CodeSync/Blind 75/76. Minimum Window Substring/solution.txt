@@ -1,15 +1,29 @@
 /*
  * Platform: LeetCode
  * Problem: 76. Minimum Window Substring
- * URL: https://leetcode.com/problems/minimum-window-substring/description/
- * Language: Problem List
+ * URL: https://leetcode.com/problems/minimum-window-substring/
+ * Language: Top Interview 150
  * Difficulty: Hard
- * Topics: Hash Table, String, Sliding Window
- * Runtime: N/A
+ * Topics: Uncategorized
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-07-11T09:46:08.540Z
+ * Synced: 2026-12-20T08:45:34.272Z
  */
 
-Input: s = "ADOBECODEBANC", t = "ABC"
-Output: "BANC"
-Explanation: The minimum window substring "BANC" includes 'A', 'B', and 'C' from string t.
+if (right - left + 1 < minLen) {
+                    minLen = right - left + 1;
+                    start = left;
+                }
+
+                char ch = s.charAt(left);
+                freq[ch]++;
+
+                if (freq[ch] > 0) count++;
+                left++;
+            }
+        }
+
+        return minLen == Integer.MAX_VALUE
+                ? "" : s.substring(start, start + minLen);
+    }
+}
