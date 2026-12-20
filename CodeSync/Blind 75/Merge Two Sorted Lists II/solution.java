@@ -7,10 +7,7 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, 51.9%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-20T08:55:24.605Z
+ * Synced: 2026-12-20T08:55:23.197Z
  */
 
-public class Solution {
-    public void merge(ArrayList<Integer> a, ArrayList<Integer> b) {
-    }
-}
+Output goes here... Test/Submit
