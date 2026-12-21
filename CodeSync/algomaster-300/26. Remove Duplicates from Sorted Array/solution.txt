@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 26. Remove Duplicates from Sorted Array
- * URL: https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/?envType=study-plan-v2&envId=top-interview-150
+ * URL: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
  * Language: Text
  * Difficulty: Easy
- * Topics: Array, Two Pointers
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T15:12:26.930Z
+ * Synced: 2026-12-21T17:25:43.457Z
  */
 
 int[] nums = [...]; // Input array
