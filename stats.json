@@ -1,13 +1,13 @@
 {
-  "totalSolved": 554,
+  "totalSolved": 555,
   "currentStreak": 24,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-21",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 197,
     "medium": 302,
-    "hard": 32,
+    "hard": 33,
     "basic": 23
   },
   "syncedProblems": {
@@ -564,7 +564,8 @@
     "LeetCode_Count_Prefix_and_Suffix_Pairs_I": true,
     "LeetCode_Minimum_Window_Substring": true,
     "GeeksForGeeks_Power_Set": true,
-    "GeeksForGeeks_Original_Array_from_Prefix_Sums": true
+    "GeeksForGeeks_Original_Array_from_Prefix_Sums": true,
+    "LeetCode_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -651,7 +652,7 @@
     "2026-12-18": 10,
     "2026-12-19": 5,
     "2026-12-20": 2,
-    "2026-12-21": 1
+    "2026-12-21": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1204,6 +1205,7 @@
     "Count Prefix and Suffix Pairs I",
     "Minimum Window Substring",
     "Power Set",
-    "Original Array from Prefix Sums"
+    "Original Array from Prefix Sums",
+    "Check if an Original String Exists Given Two Encoded Strings"
   ]
 }

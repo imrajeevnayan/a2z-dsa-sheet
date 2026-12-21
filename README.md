@@ -593,3 +593,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 554 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | LeetCode | Hard | 20 Dec 2026 | 02:15 pm |
 | 555 | [Power Set](https://www.geeksforgeeks.org/problems/power-set-using-recursion/1?source=explore) | GeeksForGeeks | Easy | 20 Dec 2026 | 02:22 pm |
 | 556 | [Original Array from Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | GeeksForGeeks | Easy | 21 Dec 2026 | 12:35 am |
+| 557 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | LeetCode | Hard | 21 Dec 2026 | 10:57 pm |
