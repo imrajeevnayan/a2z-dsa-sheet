@@ -7,13 +7,10 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, 56.5%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-21T17:24:35.227Z
+ * Synced: 2026-12-21T17:24:35.773Z
  */
 
-HashMap<Integer, Integer> map = new HashMap<>();
-        ArrayList<Integer> ans = new ArrayList<>();
-
-        for (int num : A)
+for (int num : A)
             map.put(num, map.getOrDefault(num, 0) + 1);
 
         for (int num : B) {
