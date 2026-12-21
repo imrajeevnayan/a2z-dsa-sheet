@@ -1,0 +1,32 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2060. Check if an Original String Exists Given Two Encoded Strings
+ * URL: https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/
+ * Language: Daily Question
+ * Difficulty: Hard
+ * Topics: Uncategorized
+ * Runtime: 3 ms
+ * Memory: N/A
+ * Synced: 2026-12-21T17:27:27.930Z
+ */
+
+if (diff > 0 && j < b.length()
+                && Character.isLetter(b.charAt(j))) {
+            if (dfs(i, j + 1, diff - 1)) return true;
+        }
+
+        if (diff < 0 && i < a.length()
+                && Character.isLetter(a.charAt(i))) {
+            if (dfs(i + 1, j, diff + 1)) return true;
+        }
+
+        if (diff == 0 && i < a.length() && j < b.length()
+                && Character.isLetter(a.charAt(i))
+                && Character.isLetter(b.charAt(j))
+                && a.charAt(i) == b.charAt(j)) {
+            if (dfs(i + 1, j + 1, 0)) return true;
+        }
+
+        return false;
+    }
+}
