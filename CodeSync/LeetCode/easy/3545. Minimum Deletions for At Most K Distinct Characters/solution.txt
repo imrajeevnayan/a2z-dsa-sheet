@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T06:09:59.145Z
+ * Synced: 2026-12-22T06:10:01.737Z
  */
 
 Arrays.sort(freq);
@@ -21,12 +21,12 @@ Arrays.sort(freq);
         for (int f : freq) {
             if (distinct <= k) break;
             if (f > 0) {
-            freq[c - 'a']++;
         
 
-        for (char c : s.toCharArray()) {
+        for (char c : s.toCharArray()) freq[c - 'a']++;
     public int minDeletion(String s, int k) {
         int[] freq = new int[26];
 class Solution {
                 ans += f;
                 distinct--;
+            }
