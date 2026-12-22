@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 589. N-ary Tree Preorder Traversal
- * URL: https://leetcode.com/problems/n-ary-tree-preorder-traversal/description/
+ * URL: https://leetcode.com/problems/n-ary-tree-preorder-traversal/
  * Language: Text
  * Difficulty: Easy
- * Topics: Stack, Tree, Depth-First Search
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-14T16:24:22.518Z
+ * Synced: 2026-12-22T06:13:35.822Z
  */
 
 Input: root = [1,null,3,2,4,null,5,6]
