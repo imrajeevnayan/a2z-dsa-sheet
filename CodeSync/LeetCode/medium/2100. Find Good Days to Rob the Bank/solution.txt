@@ -7,12 +7,11 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T06:21:32.371Z
+ * Synced: 2026-12-22T06:21:34.779Z
  */
 
-Input: security = [5,3,3,3,5,6,2], time = 2
-Output: [2,3]
-Explanation:
-On day 2, we have security[0] >= security[1] >= security[2] <= security[3] <= security[4].
-On day 3, we have security[1] >= security[2] >= security[3] <= security[4] <= security[5].
-No other days satisfy this condition, so days 2 and 3 are the only good days to rob the bank.
+class Solution {
+    public List<Integer> goodDaysToRobBank(int[] security, int time) {
+        
+    }
+}
