@@ -7,11 +7,26 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T06:10:38.188Z
+ * Synced: 2026-12-22T06:11:00.035Z
  */
 
-class Solution {
-    public long numberOfRightTriangles(int[][] grid) {
-        
+if (grid[i][j] == 1) {
+                    row[i]++;
+                    col[j]++;
+                }
+            }
+        }
+
+        long ans = 0;
+
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                if (grid[i][j] == 1) {
+                    ans += (long) (row[i] - 1) * (col[j] - 1);
+                }
+            }
+        }
+
+        return ans;
     }
 }
