@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 665. Non-decreasing Array
+ * URL: https://leetcode.com/problems/non-decreasing-array/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-22T06:20:37.946Z
+ */
+
+Input: nums = [4,2,3]
+Output: true
+Explanation: You could modify the first 4 to 1 to get a non-decreasing array.
