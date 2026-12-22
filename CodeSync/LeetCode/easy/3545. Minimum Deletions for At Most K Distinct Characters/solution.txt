@@ -7,11 +7,25 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T06:09:27.717Z
+ * Synced: 2026-12-22T06:09:50.434Z
  */
 
-class Solution {
-    public int minDeletion(String s, int k) {
-        
+Arrays.sort(freq);
+
+        int distinct = 0;
+        for (int f : freq) {
+            if (f > 0) distinct++;
+        }
+
+        int ans = 0;
+        for (int f : freq) {
+            if (distinct <= k) break;
+            if (f > 0) {
+                ans += f;
+                distinct--;
+            }
+        }
+
+        return ans;
     }
 }
