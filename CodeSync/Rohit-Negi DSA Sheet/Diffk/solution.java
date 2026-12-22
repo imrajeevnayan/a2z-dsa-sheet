@@ -7,10 +7,8 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, 36.4%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T17:36:33.140Z
+ * Synced: 2026-12-22T17:36:31.954Z
  */
 
-public class Solution {
-    public int diffPossible(ArrayList<Integer> A, int B) {
-    }
-}
+A : [1 3 5] 
+ B : 4
