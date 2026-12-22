@@ -7,11 +7,26 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T06:11:37.865Z
+ * Synced: 2026-12-22T06:12:14.183Z
  */
 
-class Solution {
-    public long minMergeCost(int[][] lists) {
-        
+for (int mask = 1; mask < size; mask++) {
+            if (Integer.bitCount(mask) == 1) continue;
+
+            for (int sub = (mask - 1) & mask;
+                 sub > 0;
+                 sub = (sub - 1) & mask) {
+
+                int other = mask ^ sub;
+
+                long cost = dp[sub] + dp[other]
+                        + len[mask]
+                        + Math.abs((long) median[sub] - median[other]);
+
+                dp[mask] = Math.min(dp[mask], cost);
+            }
+        }
+
+        return dp[size - 1];
     }
 }
