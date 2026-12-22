@@ -7,7 +7,12 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T06:18:01.891Z
+ * Synced: 2026-12-22T06:18:39.833Z
  */
 
-# Write your MySQL query statement below
+SELECT u.name, SUM(t.amount) AS balance
+FROM Users u
+JOIN Transactions t
+ON u.account = t.account
+GROUP BY u.account, u.name
+HAVING SUM(t.amount) > 10000;
