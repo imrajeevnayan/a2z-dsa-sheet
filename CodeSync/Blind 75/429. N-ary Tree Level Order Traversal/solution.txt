@@ -1,0 +1,28 @@
+/*
+ * Platform: LeetCode
+ * Problem: 429. N-ary Tree Level Order Traversal
+ * URL: https://leetcode.com/problems/n-ary-tree-level-order-traversal/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-22T06:16:41.681Z
+ */
+
+public Node(int _val) {
+        val = _val;
+    }
+
+    public Node(int _val, List<Node> _children) {
+        val = _val;
+        children = _children;
+    }
+};
+*/
+
+class Solution {
+    public List<List<Integer>> levelOrder(Node root) {
+        
+    }
+}
