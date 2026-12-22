@@ -595,3 +595,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 556 | [Original Array from Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | GeeksForGeeks | Easy | 21 Dec 2026 | 12:35 am |
 | 557 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | LeetCode | Hard | 21 Dec 2026 | 10:57 pm |
 | 558 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode | Easy | 22 Dec 2026 | 11:40 am |
+| 559 | [N-ary Tree Preorder Traversal](https://leetcode.com/problems/n-ary-tree-preorder-traversal/) | LeetCode | Easy | 22 Dec 2026 | 11:46 am |
