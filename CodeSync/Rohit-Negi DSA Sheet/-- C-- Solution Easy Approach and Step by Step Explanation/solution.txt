@@ -1,32 +1,24 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: 🌟 C++ Solution || Easy Approach and Step by Step Explanation
- * URL: https://www.geeksforgeeks.org/problems/longest-common-substring1452/1
- * Language: class Solution: def longCommSubstr(self, s1, s2): n, m = len(s1), len(s2) if n == 0 or m == 0: return 0 prev = [0] * (m + 1) best = 0 for i in range(1, n + 1): cur = [0] * (m + 1) c = s1[i - 1] for j in range(1, m + 1): if c == s2[j - 1]: cur[j] = prev[j - 1] + 1 if cur[j] > best: best = cur[j] prev = cur return best
+ * URL: https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1
+ * Language: class Solution { public: vector<int> largestPermutation(vector<int> &arr) { // code here int n=arr.size(); deque<int> dq; for(int i=0;i<n;i++){ if(dq.empty()){ dq.push_back(arr[i]); }else{ if( arr[i] >= dq.front() ){ dq.push_front( arr[i] ); }else { dq.push_back(arr[i]); } } } vector<int> ans; while(!dq.empty()){ ans.push_back( dq.front() ); dq.pop_front(); } return ans; } };
  * Difficulty: Unknown
- * Topics: Expected Complexities, Company Tags Morgan StanleyAmazonMicrosoft, Company Tags, Morgan Stanley, Amazon, Microsoft, Topic Tags, Strings
+ * Topics: Expected Complexities, Topic Tags, Greedy, Deque, Arrays, Algorithms, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-20T08:53:02.584Z
+ * Synced: 2026-12-23T16:40:40.150Z
  */
 
 class Solution {
-    public int longCommSubstr(String s1, String s2) {
-        int n = s1.length(), m = s2.length();
-        int[] dp = new int[m + 1];
-        int max = 0;
+    public ArrayList<Integer> largestPermutation(int[] arr) {
+        Deque<Integer> dq = new ArrayDeque<>();
 
-        for (int i = 1; i <= n; i++) {
-            for (int j = m; j >= 1; j--) {
-                if (s1.charAt(i - 1) == s2.charAt(j - 1)) {
-                    dp[j] = dp[j - 1] + 1;
-                    max = Math.max(max, dp[j]);
-                } else {
-                    dp[j] = 0;
-                }
-            }
+        for (int num : arr) {
+            if (dq.isEmpty() || num >= dq.peekFirst()) dq.addFirst(num);
+            else dq.addLast(num);
         }
 
-        return max;
+        return new ArrayList<>(dq);
     }
 }
