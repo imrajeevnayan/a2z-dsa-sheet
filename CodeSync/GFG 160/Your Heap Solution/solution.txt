@@ -1,0 +1,34 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Your Heap Solution
+ * URL: https://www.geeksforgeeks.org/problems/k-sorted-array1610/1
+ * Language: class Solution { public: bool isKSortedArray(vector<int>& arr, int k) { int n = arr.size(); unordered_map<int, int>mp; for (int i = 0; i < n; i++) { mp[arr[i]] = i; } sort(arr.begin(), arr.end()); for (int i = 0 ; i < n; i++) { int originalPos = mp[arr[i]]; if (abs(originalPos - i) > k) return false; } return true; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Arrays, Binary Search, Related Articles, Check Whether Given Array K Sorted Array Not
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-23T18:00:13.821Z
+ */
+
+class Solution {
+    public boolean isKSortedArray(int[] arr, int k) {
+        int n = arr.length;
+        int[] sorted = arr.clone();
+
+        Arrays.sort(sorted);
+
+        HashMap<Integer, Integer> map = new HashMap<>();
+
+        for (int i = 0; i < n; i++) {
+            map.put(sorted[i], i);
+        }
+
+        for (int i = 0; i < n; i++) {
+            if (Math.abs(i - map.get(arr[i])) > k) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+}
