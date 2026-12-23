@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2262. Total Appeal of A String
+ * URL: https://leetcode.com/problems/total-appeal-of-a-string/
+ * Language: Daily Question
+ * Difficulty: Hard
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-23T16:38:33.816Z
+ */
+
+class Solution {
+    public long appealSum(String s) {
+        
+    }
+}
