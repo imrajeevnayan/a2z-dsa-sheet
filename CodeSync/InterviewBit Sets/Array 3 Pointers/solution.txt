@@ -7,11 +7,8 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, 50.5%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-23T18:01:04.673Z
+ * Synced: 2026-12-23T18:01:03.314Z
  */
 
-public class Solution {
-    // DO NOT MODIFY THE LIST. IT IS READ ONLY
-    public int minimize(final List<Integer> A, final List<Integer> B, final List<Integer> C) {
-    }
-}
+if (x < 0) return -x;
+      else return x;
