@@ -1,11 +1,11 @@
 {
-  "totalSolved": 562,
+  "totalSolved": 563,
   "currentStreak": 26,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-23",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
-    "easy": 203,
+    "easy": 204,
     "medium": 302,
     "hard": 34,
     "basic": 23
@@ -572,7 +572,8 @@
     "LeetCode_Total_Appeal_of_A_String": true,
     "GeeksForGeeks_Largest_Permutation_with_Corner_Insertions": true,
     "GeeksForGeeks_Sum_of_Two_Represented_as_Arrays": true,
-    "GeeksForGeeks_Check_k_Sorted": true
+    "GeeksForGeeks_Check_k_Sorted": true,
+    "GeeksForGeeks_Make_Array_Elements_Equal": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -661,7 +662,7 @@
     "2026-12-20": 2,
     "2026-12-21": 2,
     "2026-12-22": 3,
-    "2026-12-23": 4
+    "2026-12-23": 5
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1222,6 +1223,7 @@
     "Total Appeal of A String",
     "Largest Permutation with Corner Insertions",
     "Sum of Two Represented as Arrays",
-    "Check k Sorted"
+    "Check k Sorted",
+    "Make Array Elements Equal"
   ]
 }

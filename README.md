@@ -601,3 +601,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 562 | [Largest Permutation with Corner Insertions](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | GeeksForGeeks | Easy | 23 Dec 2026 | 10:10 pm |
 | 563 | [Sum of Two Represented as Arrays](https://www.geeksforgeeks.org/problems/sum-of-two-numbers-represented-as-arrays3110/1?source=explore) | GeeksForGeeks | Easy | 23 Dec 2026 | 10:15 pm |
 | 564 | [Check k Sorted](https://www.geeksforgeeks.org/problems/k-sorted-array1610/1?source=explore) | GeeksForGeeks | Easy | 23 Dec 2026 | 11:30 pm |
+| 565 | [Make Array Elements Equal](https://www.geeksforgeeks.org/problems/make-array-elements-equal--170647/1?source=explore) | GeeksForGeeks | Easy | 23 Dec 2026 | 11:37 pm |
