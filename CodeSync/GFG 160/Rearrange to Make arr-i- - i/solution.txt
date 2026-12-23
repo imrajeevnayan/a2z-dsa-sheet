@@ -1,0 +1,26 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Rearrange to Make arr[i] = i
+ * URL: https://www.geeksforgeeks.org/problems/rearrange-an-array-such-that-arri-i3618/1
+ * Language: class Solution { public static void modifyArray(int[] arr) { int n = arr.length; HashSet<Integer> set = new HashSet<>(); for (int x : arr) { if (x != -1) { set.add(x); } } for (int i = 0; i < n; i++) { if (set.contains(i)) { arr[i] = i; } else { arr[i] = -1; } } } }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Arrays, Related Articles, Rearrange Array Arri
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-23T17:57:37.441Z
+ */
+
+class Solution {
+    public static void modifyArray(int[] arr) {
+        int n = arr.length;
+
+        for (int i = 0; i < n; i++) {
+            while (arr[i] != -1 && arr[i] != i) {
+                int index = arr[i];
+                int temp = arr[index];
+                arr[index] = arr[i];
+                arr[i] = temp;
+            }
+        }
+    }
+}
