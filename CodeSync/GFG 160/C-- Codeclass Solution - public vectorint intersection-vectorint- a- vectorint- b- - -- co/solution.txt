@@ -7,35 +7,28 @@
  * Topics: Expected Complexities, Topic Tags, Sorting, Arrays, Related Articles, Intersection Of Two Sorted Arrays
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-23T18:52:37.066Z
+ * Synced: 2026-12-23T18:52:48.908Z
  */
 
 import java.util.*;
 
 class Solution {
     ArrayList<Integer> intersection(int[] a, int[] b) {
+        HashMap<Integer, Integer> map = new HashMap<>();
         ArrayList<Integer> ans = new ArrayList<>();
-        int i = 0, j = 0;
 
-        while (i < a.length && j < b.length) {
+        // Pehle array ke elements map mein store karo
+        for (int num : a) {
+            map.put(num, 1);
+        }
 
-            if (a[i] < b[j]) {
-                // Chhota element skip karo
-                i++;
+        // Dusre array mein common elements check karo
+        for (int num : b) {
+            if (map.containsKey(num)) {
+                ans.add(num);
 
-            } else if (a[i] > b[j]) {
-                // Chhota element skip karo
-                j++;
-
-            } else {
-                // Common element mila, duplicate avoid karo
-                if (ans.isEmpty() || ans.get(ans.size() - 1) != a[i]) {
-                    ans.add(a[i]);
-                }
-
-                // Dono pointers aage badhao
-                i++;
-                j++;
+                // Duplicate avoid karne ke liye remove karo
+                map.remove(num);
             }
         }
 
