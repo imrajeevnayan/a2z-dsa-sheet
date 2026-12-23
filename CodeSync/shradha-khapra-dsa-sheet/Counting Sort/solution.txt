@@ -1,0 +1,46 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Counting Sort
+ * URL: https://www.geeksforgeeks.org/problems/counting-sort/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags MicrosoftGoldman SachsCisco, Company Tags, Microsoft, Goldman Sachs, Cisco, Topic Tags, Sorting
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-23T18:51:39.090Z
+ */
+
+class Solution {
+    public void countingSort(String[] names, int[] marks) {
+        int n = marks.length;
+        int[] count = new int[101];
+
+        // Har mark ki frequency count karo
+        for (int mark : marks) {
+            count[mark]++;
+        }
+
+        // Prefix sum se positions calculate karo
+        for (int i = 1; i <= 100; i++) {
+            count[i] += count[i - 1];
+        }
+
+        String[] tempNames = new String[n];
+        int[] tempMarks = new int[n];
+
+        // Right se left traverse karo taaki order same rahe
+        for (int i = n - 1; i >= 0; i--) {
+            int pos = --count[marks[i]];
+
+            // Name aur marks ko saath mein rakho
+            tempNames[pos] = names[i];
+            tempMarks[pos] = marks[i];
+        }
+
+        // Sorted data original arrays mein copy karo
+        for (int i = 0; i < n; i++) {
+            names[i] = tempNames[i];
+            marks[i] = tempMarks[i];
+        }
+    }
+}
