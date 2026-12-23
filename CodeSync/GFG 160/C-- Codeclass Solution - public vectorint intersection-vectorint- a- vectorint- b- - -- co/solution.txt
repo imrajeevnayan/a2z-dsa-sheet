@@ -1,0 +1,44 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: C++ Code:class Solution { public: vector<int> intersection(vector<int>& a, vector<int>& b) { // code here int i = 0, j = 0; vector<int> result;
+ * URL: https://www.geeksforgeeks.org/problems/intersection-of-two-sorted-arrays-with-duplicate-elements/1
+ * Language: class Solution { public: vector<int> intersection(vector<int>& a, vector<int>& b) { // code here int i=0; int j=0; vector<int> res; while(a[i] < b[j])i++; while(b[j] < a[i])j++; while(i<a.size() && j<b.size()){ if(a[i] == b[j]){ if(res.empty() || res.back() != a[i]){ res.push_back(a[i]); } i++; j++; } else if(a[i] < b[j]) i++; else j++; } return res; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Sorting, Arrays, Related Articles, Intersection Of Two Sorted Arrays
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-23T18:52:37.066Z
+ */
+
+import java.util.*;
+
+class Solution {
+    ArrayList<Integer> intersection(int[] a, int[] b) {
+        ArrayList<Integer> ans = new ArrayList<>();
+        int i = 0, j = 0;
+
+        while (i < a.length && j < b.length) {
+
+            if (a[i] < b[j]) {
+                // Chhota element skip karo
+                i++;
+
+            } else if (a[i] > b[j]) {
+                // Chhota element skip karo
+                j++;
+
+            } else {
+                // Common element mila, duplicate avoid karo
+                if (ans.isEmpty() || ans.get(ans.size() - 1) != a[i]) {
+                    ans.add(a[i]);
+                }
+
+                // Dono pointers aage badhao
+                i++;
+                j++;
+            }
+        }
+
+        return ans;
+    }
+}
