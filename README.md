@@ -604,3 +604,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 565 | [Make Array Elements Equal](https://www.geeksforgeeks.org/problems/make-array-elements-equal--170647/1?source=explore) | GeeksForGeeks | Easy | 23 Dec 2026 | 11:37 pm |
 | 566 | [Longest Equal Subarray with K Increments](https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1) | GeeksForGeeks | Medium | 24 Dec 2026 | 12:19 am |
 | 567 | [Three Way Partitioning](https://www.geeksforgeeks.org/problems/three-way-partitioning/1?source=explore) | GeeksForGeeks | Easy | 24 Dec 2026 | 12:20 am |
+| 568 | [Intersection of Two Sorted Arrays](https://www.geeksforgeeks.org/problems/intersection-of-two-sorted-arrays-with-duplicate-elements/1?source=explore) | GeeksForGeeks | Easy | 24 Dec 2026 | 12:22 am |
