@@ -1,0 +1,42 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Linear Time Complexity || No Extra Space 💀🚀
+ * URL: https://www.geeksforgeeks.org/problems/three-way-partitioning/1
+ * Language: // Method - 1 // Time complexity - O(N) // Space complexity- O(1) class Solution{ public: void threeWayPartition(vector<int>& array,int a, int b) { int n=array.size(); int i=0; int j=n-1; int ind=0; while(ind<n) { if(j<ind) break; if(array[ind]<a) { swap(array[ind],array[i]); ind++; i++; } else if(array[ind]>b) { swap(array[ind],array[j]); j--; } else ind++; } } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags Yahoo, Company Tags, Yahoo, Topic Tags, Arrays, Sorting, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-23T18:50:46.098Z
+ */
+
+class Solution {
+    public void threeWayPartition(int arr[], int a, int b) {
+        int low = 0, mid = 0, high = arr.length - 1;
+
+        while (mid <= high) {
+
+            if (arr[mid] < a) {
+                // Chhote elements ko starting mein bhejo
+                int temp = arr[low];
+                arr[low] = arr[mid];
+                arr[mid] = temp;
+
+                low++;
+                mid++;
+
+            } else if (arr[mid] > b) {
+                // Bade elements ko end mein bhejo
+                int temp = arr[mid];
+                arr[mid] = arr[high];
+                arr[high] = temp;
+
+                high--;
+
+            } else {
+                // Range [a, b] mein hai toh aage badho
+                mid++;
+            }
+        }
+    }
+}
