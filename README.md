@@ -597,3 +597,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 558 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode | Easy | 22 Dec 2026 | 11:40 am |
 | 559 | [N-ary Tree Preorder Traversal](https://leetcode.com/problems/n-ary-tree-preorder-traversal/) | LeetCode | Easy | 22 Dec 2026 | 11:46 am |
 | 560 | [Reformat Department Table](https://leetcode.com/problems/reformat-department-table/) | LeetCode | Easy | 22 Dec 2026 | 11:49 am |
+| 561 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | LeetCode | Hard | 23 Dec 2026 | 10:09 pm |

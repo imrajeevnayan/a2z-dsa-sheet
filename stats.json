@@ -1,13 +1,13 @@
 {
-  "totalSolved": 558,
-  "currentStreak": 25,
+  "totalSolved": 559,
+  "currentStreak": 26,
   "maxStreak": 36,
-  "lastSyncDate": "2026-12-22",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-23",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 200,
     "medium": 302,
-    "hard": 33,
+    "hard": 34,
     "basic": 23
   },
   "syncedProblems": {
@@ -568,7 +568,8 @@
     "LeetCode_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings": true,
     "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true,
     "LeetCode_N-ary_Tree_Preorder_Traversal": true,
-    "LeetCode_Reformat_Department_Table": true
+    "LeetCode_Reformat_Department_Table": true,
+    "LeetCode_Total_Appeal_of_A_String": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -656,7 +657,8 @@
     "2026-12-19": 5,
     "2026-12-20": 2,
     "2026-12-21": 2,
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-23": 1
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1213,6 +1215,7 @@
     "Check if an Original String Exists Given Two Encoded Strings",
     "Minimum Deletions for At Most K Distinct Characters",
     "N-ary Tree Preorder Traversal",
-    "Reformat Department Table"
+    "Reformat Department Table",
+    "Total Appeal of A String"
   ]
 }
