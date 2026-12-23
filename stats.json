@@ -1,11 +1,11 @@
 {
-  "totalSolved": 559,
+  "totalSolved": 560,
   "currentStreak": 26,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-23",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 200,
+    "easy": 201,
     "medium": 302,
     "hard": 34,
     "basic": 23
@@ -569,7 +569,8 @@
     "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true,
     "LeetCode_N-ary_Tree_Preorder_Traversal": true,
     "LeetCode_Reformat_Department_Table": true,
-    "LeetCode_Total_Appeal_of_A_String": true
+    "LeetCode_Total_Appeal_of_A_String": true,
+    "GeeksForGeeks_Largest_Permutation_with_Corner_Insertions": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -658,7 +659,7 @@
     "2026-12-20": 2,
     "2026-12-21": 2,
     "2026-12-22": 3,
-    "2026-12-23": 1
+    "2026-12-23": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1216,6 +1217,7 @@
     "Minimum Deletions for At Most K Distinct Characters",
     "N-ary Tree Preorder Traversal",
     "Reformat Department Table",
-    "Total Appeal of A String"
+    "Total Appeal of A String",
+    "Largest Permutation with Corner Insertions"
   ]
 }

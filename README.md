@@ -598,3 +598,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 559 | [N-ary Tree Preorder Traversal](https://leetcode.com/problems/n-ary-tree-preorder-traversal/) | LeetCode | Easy | 22 Dec 2026 | 11:46 am |
 | 560 | [Reformat Department Table](https://leetcode.com/problems/reformat-department-table/) | LeetCode | Easy | 22 Dec 2026 | 11:49 am |
 | 561 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | LeetCode | Hard | 23 Dec 2026 | 10:09 pm |
+| 562 | [Largest Permutation with Corner Insertions](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | GeeksForGeeks | Easy | 23 Dec 2026 | 10:10 pm |
