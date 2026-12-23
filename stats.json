@@ -572,7 +572,7 @@
     "LeetCode_Total_Appeal_of_A_String": true,
     "GeeksForGeeks_Largest_Permutation_with_Corner_Insertions": true,
     "GeeksForGeeks_Sum_of_Two_Represented_as_Arrays": true,
-    "GeeksForGeeks_K-th_Missing_in_Sorted": true
+    "GeeksForGeeks_Check_k_Sorted": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -1222,6 +1222,6 @@
     "Total Appeal of A String",
     "Largest Permutation with Corner Insertions",
     "Sum of Two Represented as Arrays",
-    "K-th Missing in Sorted"
+    "Check k Sorted"
   ]
 }

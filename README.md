@@ -600,4 +600,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 561 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | LeetCode | Hard | 23 Dec 2026 | 10:09 pm |
 | 562 | [Largest Permutation with Corner Insertions](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | GeeksForGeeks | Easy | 23 Dec 2026 | 10:10 pm |
 | 563 | [Sum of Two Represented as Arrays](https://www.geeksforgeeks.org/problems/sum-of-two-numbers-represented-as-arrays3110/1?source=explore) | GeeksForGeeks | Easy | 23 Dec 2026 | 10:15 pm |
-| 564 | [K-th Missing in Sorted](https://www.geeksforgeeks.org/problems/k-th-missing-element3635/1?source=explore) | GeeksForGeeks | Easy | 23 Dec 2026 | 11:29 pm |
+| 564 | [Check k Sorted](https://www.geeksforgeeks.org/problems/k-sorted-array1610/1?source=explore) | GeeksForGeeks | Easy | 23 Dec 2026 | 11:30 pm |
