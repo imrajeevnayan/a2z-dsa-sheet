@@ -1,0 +1,17 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: C++ Easy solution :
+ * URL: https://www.geeksforgeeks.org/problems/make-array-elements-equal--170647/1
+ * Language: class Solution { public: long long int minOperations(int N) { // Code here return ((long long)N*N)/4; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags Expedia, Company Tags, Expedia, Topic Tags, Arrays, Related Interview Experiences, Expedia Interview Experience For Internship 2020
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-23T18:07:08.253Z
+ */
+
+class Solution {
+    int minOperations(int n) {
+        return (n * n) / 4;
+    }
+}
