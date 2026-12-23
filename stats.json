@@ -1,11 +1,11 @@
 {
-  "totalSolved": 564,
+  "totalSolved": 565,
   "currentStreak": 27,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-24",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 204,
+    "easy": 205,
     "medium": 303,
     "hard": 34,
     "basic": 23
@@ -574,7 +574,8 @@
     "GeeksForGeeks_Sum_of_Two_Represented_as_Arrays": true,
     "GeeksForGeeks_Check_k_Sorted": true,
     "GeeksForGeeks_Make_Array_Elements_Equal": true,
-    "GeeksForGeeks_Longest_Equal_Subarray_with_K_Increments": true
+    "GeeksForGeeks_Longest_Equal_Subarray_with_K_Increments": true,
+    "GeeksForGeeks_Three_Way_Partitioning": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -664,7 +665,7 @@
     "2026-12-21": 2,
     "2026-12-22": 3,
     "2026-12-23": 5,
-    "2026-12-24": 1
+    "2026-12-24": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1227,6 +1228,7 @@
     "Sum of Two Represented as Arrays",
     "Check k Sorted",
     "Make Array Elements Equal",
-    "Longest Equal Subarray with K Increments"
+    "Longest Equal Subarray with K Increments",
+    "Three Way Partitioning"
   ]
 }
