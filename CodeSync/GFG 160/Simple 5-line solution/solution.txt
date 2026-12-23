@@ -1,0 +1,37 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Simple 5-line solution
+ * URL: https://www.geeksforgeeks.org/problems/k-th-missing-element3635/1
+ * Language: int KthMissingElement(vector<int> &arr, int &k) { int n = arr.size(); if (arr[n-1] - arr[0] <= k) return -1; int l = 0, r = n-1; while (l <= r) { int m = l + (r-l)/2; int miss = arr[m] - arr[0] - m; if (miss < k) l = m+1; else r = m-1; } int ans = arr[0] + k + r; return (ans < arr[n-1])? ans: -1; }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags AmazonFacebookAppleGoogle, Company Tags, Amazon, Facebook, Apple, Google, Topic Tags
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-23T17:59:15.246Z
+ */
+
+class Solution {
+    int KthMissingElement(int arr[], int k) {
+        if (k <= 0) return -1;
+
+        int n = arr.length;
+        int total = arr[n - 1] - arr[0] - (n - 1);
+
+        if (total < k) return -1;
+
+        int low = 0, high = n - 1;
+
+        while (low < high) {
+            int mid = low + (high - low) / 2;
+            int missing = arr[mid] - arr[0] - mid;
+
+            if (missing < k) {
+                low = mid + 1;
+            } else {
+                high = mid;
+            }
+        }
+
+        return arr[0] + low + k - 1;
+    }
+}
