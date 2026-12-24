@@ -1,0 +1,61 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: No DP | Please don't be Misguided | MEET IN THE MIDDLE
+ * URL: https://www.geeksforgeeks.org/problems/number-of-subsets-with-product-less-than-k/1
+ * Language: class Solution { public: int numOfSubsets(int arr[], int n, int k) { // Create left and right halfs int h = n / 2, cnt = 0; vector<int> left, right; for(int i = 0; i < h; i++) left.push_back(arr[i]); for(int i = h; i < n; i++) right.push_back(arr[i]); // Fill Subset product of left and right half int lsz = left.size(), rsz = right.size(); vector<int> sl, sr; for(int i = 0; i < (1 << lsz); i++){ int m = 1; for(int j = 0; j < lsz and m <= k; j++) if(i & (1 << j)) m *= left[j]; if(m <= k) sl.push_back(m); } for(int i = 0; i < (1 << rsz); i++){ int m = 1; for(int j = 0; j < rsz and m <= k; j++) if(i & (1 << j)) m *= right[j]; if(m <= k) sr.push_back(m); } // Sort Right Subset product vector for log(N) time to search for cut off point sort(sr.begin(), sr.end()); for(auto &x : sl) cnt += upper_bound(sr.begin(), sr.end(), k / x) - sr.begin(); return cnt - 1; } }; // Unsimplified TC : 2*A + A*log(A) where, A = 2^(N/2) // Simplified TC : N*(2^(N/2))
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags Morgan StanleyAmazon, Company Tags, Morgan Stanley, Amazon, Topic Tags, Arrays, subset
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-24T17:58:03.851Z
+ */
+
+int n = arr.length;
+        int mid = n / 2;
+
+        ArrayList<Long> left = new ArrayList<>();
+        ArrayList<Long> right = new ArrayList<>();
+
+        generate(arr, 0, mid, 1L, k, left);
+        generate(arr, mid, n, 1L, k, right);
+
+        Collections.sort(right);
+
+        long count = 0;
+
+        for (long x : left) {
+            long limit = k / x;
+
+            int low = 0, high = right.size();
+
+            while (low < high) {
+                int m = low + (high - low) / 2;
+
+                if (right.get(m) <= limit)
+                    low = m + 1;
+                else
+                    high = m;
+            }
+
+            count += low;
+        }
+
+        return (int) (count - 1);
+    }
+
+    void generate(int[] arr, int i, int end, long product,
+                  int k, ArrayList<Long> list) {
+        if (product > k) return;
+
+        if (i == end) {
+            list.add(product);
+            return;
+        }
+
+        generate(arr, i + 1, end, product, k, list);
+
+        if (product <= k / arr[i]) {
+            generate(arr, i + 1, end, product * arr[i], k, list);
+        }
+    }
+}
