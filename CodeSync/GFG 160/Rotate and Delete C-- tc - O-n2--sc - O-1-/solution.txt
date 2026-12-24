@@ -1,0 +1,27 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Rotate and Delete || C++ || tc - O(n2),sc - O(1)
+ * URL: https://www.geeksforgeeks.org/problems/rotate-and-delete-1587115621/1
+ * Language: class Solution { public: int rotateDelete(vector<int> &arr) { return arr[arr.size()-(arr.size()/2+arr.size()/4)]; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Arrays, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-24T17:53:17.982Z
+ */
+
+class Solution {
+    public static int rotateDelete(ArrayList<Integer> arr) {
+        int n = arr.size();
+
+        for (int k = 1; k <= n / 2; k++) {
+            int last = arr.remove(arr.size() - 1);
+            arr.add(0, last);
+
+            int index = arr.size() - k;
+            arr.remove(index);
+        }
+
+        return arr.get(0);
+    }
+}
