@@ -2,21 +2,32 @@
  * Platform: LeetCode
  * Problem: 23. Merge k Sorted Lists
  * URL: https://leetcode.com/problems/merge-k-sorted-lists/
- * Language: Text
+ * Language: Top Interview 150
  * Difficulty: Hard
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-24T17:59:42.903Z
+ * Synced: 2026-12-24T17:59:49.372Z
  */
 
-Input: lists = [[1,4,5],[1,3,4],[2,6]]
-Output: [1,1,2,3,4,4,5,6]
-Explanation: The linked-lists are:
-[
-  1->4->5,
-  1->3->4,
-  2->6
-]
-merging them into one sorted linked list:
-1->1->2->3->4->4->5->6
+class Solution {
+    public ListNode mergeKLists(ListNode[] lists) {
+        // Min-heap: sabse chhota val top pe
+        PriorityQueue<ListNode> pq = new PriorityQueue<>((a, b) -> a.val - b.val);
+        
+        // har list ka head daalo
+        for (ListNode node : lists) {
+            if (node != null) pq.offer(node);
+        }
+        
+        ListNode dummy = new ListNode(0);
+        ListNode tail = dummy;
+        
+        while (!pq.isEmpty()) {
+            ListNode min = pq.poll();   // globally smallest node
+            tail.next = min;
+            tail = tail.next;
+            
+            if (min.next != null) {     // us list ka next head daalo
+                pq.offer(min.next);
+            }
