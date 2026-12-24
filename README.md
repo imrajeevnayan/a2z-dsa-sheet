@@ -606,3 +606,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 567 | [Three Way Partitioning](https://www.geeksforgeeks.org/problems/three-way-partitioning/1?source=explore) | GeeksForGeeks | Easy | 24 Dec 2026 | 12:20 am |
 | 568 | [Intersection of Two Sorted Arrays](https://www.geeksforgeeks.org/problems/intersection-of-two-sorted-arrays-with-duplicate-elements/1?source=explore) | GeeksForGeeks | Easy | 24 Dec 2026 | 12:22 am |
 | 569 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | LeetCode | Medium | 24 Dec 2026 | 11:19 pm |
+| 570 | [Rotate and Delete](https://www.geeksforgeeks.org/problems/rotate-and-delete-1587115621/1?source=explore) | GeeksForGeeks | Medium | 24 Dec 2026 | 11:23 pm |
