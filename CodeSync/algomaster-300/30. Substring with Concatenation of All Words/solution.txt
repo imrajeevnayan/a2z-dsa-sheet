@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 30. Substring with Concatenation of All Words
+ * URL: https://leetcode.com/problems/substring-with-concatenation-of-all-words/
+ * Language: Top Interview 150
+ * Difficulty: Hard
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-24T17:59:26.236Z
+ */
+
+class Solution {
+    public List<Integer> findSubstring(String s, String[] words) {
+        
+    }
+}
