@@ -605,3 +605,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 566 | [Longest Equal Subarray with K Increments](https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1) | GeeksForGeeks | Medium | 24 Dec 2026 | 12:19 am |
 | 567 | [Three Way Partitioning](https://www.geeksforgeeks.org/problems/three-way-partitioning/1?source=explore) | GeeksForGeeks | Easy | 24 Dec 2026 | 12:20 am |
 | 568 | [Intersection of Two Sorted Arrays](https://www.geeksforgeeks.org/problems/intersection-of-two-sorted-arrays-with-duplicate-elements/1?source=explore) | GeeksForGeeks | Easy | 24 Dec 2026 | 12:22 am |
+| 569 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | LeetCode | Medium | 24 Dec 2026 | 11:19 pm |
