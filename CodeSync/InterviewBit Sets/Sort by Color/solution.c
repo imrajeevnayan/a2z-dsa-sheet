@@ -7,14 +7,7 @@
  * Topics: Programming, Two Pointers, Description, Discussion, Submissions, Hints, 58.8%
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-07-08T18:39:56.622Z
+ * Synced: 2026-12-24T18:37:09.094Z
  */
 
-/**
- * @input A : Integer array
- * @input n1 : Integer array's ( A ) length
- * 
- * @Output Void. Just modifies the args passed by reference 
- */
-void sortColors(int* A, int n1) {
-}
+A = [0 1 2 0 1 2]
