@@ -1,0 +1,19 @@
+/*
+ * Platform: LeetCode
+ * Problem: 319. Bulb Switcher
+ * URL: https://leetcode.com/problems/bulb-switcher/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-24T17:48:45.945Z
+ */
+
+Input: n = 3
+Output: 1
+Explanation: At first, the three bulbs are [off, off, off].
+After the first round, the three bulbs are [on, on, on].
+After the second round, the three bulbs are [on, off, on].
+After the third round, the three bulbs are [on, off, off]. 
+So you should return 1 because there is only one bulb is on.
