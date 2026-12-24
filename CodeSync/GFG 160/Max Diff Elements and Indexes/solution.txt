@@ -1,0 +1,28 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Max Diff Elements and Indexes
+ * URL: https://www.geeksforgeeks.org/problems/maximum-value-of-difference-of-a-pair-of-elements-and-their-index/1
+ * Language: class Solution: def maxValue(self, arr): min_add = float('inf') max_add = float('-inf') min_sub = float('inf') max_sub = float('-inf') for i in range(len(arr)): add = arr[i] + i sub = arr[i] - i min_add = min(min_add, add) max_add = max(max_add, add) min_sub = min(min_sub, sub) max_sub = max(max_sub, sub) return max(max_add - min_add, max_sub - min_sub)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags Microsoft, Company Tags, Microsoft, Topic Tags, Arrays, Mathematics, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-24T17:54:12.349Z
+ */
+
+class Solution {
+    public int maxValue(int arr[]) {
+        int max1 = Integer.MIN_VALUE, min1 = Integer.MAX_VALUE;
+        int max2 = Integer.MIN_VALUE, min2 = Integer.MAX_VALUE;
+
+        for (int i = 0; i < arr.length; i++) {
+            max1 = Math.max(max1, arr[i] + i);
+            min1 = Math.min(min1, arr[i] + i);
+
+            max2 = Math.max(max2, arr[i] - i);
+            min2 = Math.min(min2, arr[i] - i);
+        }
+
+        return Math.max(max1 - min1, max2 - min2);
+    }
+}
