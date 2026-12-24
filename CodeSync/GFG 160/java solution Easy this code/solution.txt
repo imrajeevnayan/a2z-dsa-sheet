@@ -7,24 +7,12 @@
  * Topics: Expected Complexities, Topic Tags, Arrays, STL, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-24T17:56:36.115Z
+ * Synced: 2026-12-24T17:57:08.532Z
  */
 
 class Solution {
     static int sameOccurrence(int arr[], int x, int y) {
-        HashMap<Integer, Integer> map = new HashMap<>();
-        map.put(0, 1);
-
-        int sum = 0, count = 0;
-
-        for (int num : arr) {
-            if (num == x) sum++;
-            if (num == y) sum--;
-
-            count += map.getOrDefault(sum, 0);
-            map.put(sum, map.getOrDefault(sum, 0) + 1);
-        }
-
-        return count;
+        // code here
+        
     }
 }
