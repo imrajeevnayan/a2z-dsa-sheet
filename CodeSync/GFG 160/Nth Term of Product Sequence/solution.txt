@@ -7,7 +7,7 @@
  * Topics: Expected Complexities, Topic Tags, Dynamic Programming, Deque, Modular Arithmetic, sliding-window, Arrays, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-24T18:31:34.184Z
+ * Synced: 2026-12-24T18:38:24.677Z
  */
 
 class Solution {
