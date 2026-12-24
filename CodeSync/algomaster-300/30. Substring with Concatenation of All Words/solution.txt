@@ -7,11 +7,25 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-24T17:59:26.236Z
+ * Synced: 2026-12-24T18:00:01.233Z
  */
 
-class Solution {
-    public List<Integer> findSubstring(String s, String[] words) {
-        
+seen.put(word, seen.getOrDefault(word, 0) + 1);
+                count++;
+
+                while (seen.get(word) > map.get(word)) {
+                    String remove = s.substring(left, left + len);
+                    seen.put(remove, seen.get(remove) - 1);
+                    left += len;
+                    count--;
+                }
+
+                if (count == n) {
+                    ans.add(left);
+                }
+            }
+        }
+
+        return ans;
     }
 }
