@@ -5,13 +5,27 @@
  * Language: Daily Question
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-24T17:48:48.793Z
+ * Runtime: 0 ms
+ * Memory: 41.62 MB
+ * Synced: 2026-12-24T17:49:51.784Z
  */
 
 class Solution {
     public int bulbSwitch(int n) {
-        
+        int low = 0, high = n;
+        int ans = 0;
+
+        while (low <= high) {
+            int mid = low + (high - low) / 2;
+
+            if ((long) mid * mid <= n) {
+                ans = mid;
+                low = mid + 1;
+            } else {
+                high = mid - 1;
+            }
+        }
+
+        return ans;
     }
 }
