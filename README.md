@@ -609,3 +609,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 570 | [Rotate and Delete](https://www.geeksforgeeks.org/problems/rotate-and-delete-1587115621/1?source=explore) | GeeksForGeeks | Medium | 24 Dec 2026 | 11:23 pm |
 | 571 | [Count Subarrays with Equal Occurrences of Two](https://www.geeksforgeeks.org/problems/sub-arrays-with-equal-number-of-occurences3901/1?source=explore) | GeeksForGeeks | Hard | 24 Dec 2026 | 11:26 pm |
 | 572 | [Subset Count with Product Less Than k](https://www.geeksforgeeks.org/problems/number-of-subsets-with-product-less-than-k/1?source=explore) | GeeksForGeeks | Hard | 24 Dec 2026 | 11:28 pm |
+| 573 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | LeetCode | Hard | 24 Dec 2026 | 11:30 pm |
