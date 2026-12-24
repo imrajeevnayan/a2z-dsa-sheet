@@ -608,3 +608,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 569 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | LeetCode | Medium | 24 Dec 2026 | 11:19 pm |
 | 570 | [Rotate and Delete](https://www.geeksforgeeks.org/problems/rotate-and-delete-1587115621/1?source=explore) | GeeksForGeeks | Medium | 24 Dec 2026 | 11:23 pm |
 | 571 | [Count Subarrays with Equal Occurrences of Two](https://www.geeksforgeeks.org/problems/sub-arrays-with-equal-number-of-occurences3901/1?source=explore) | GeeksForGeeks | Hard | 24 Dec 2026 | 11:26 pm |
+| 572 | [Subset Count with Product Less Than k](https://www.geeksforgeeks.org/problems/number-of-subsets-with-product-less-than-k/1?source=explore) | GeeksForGeeks | Hard | 24 Dec 2026 | 11:28 pm |
