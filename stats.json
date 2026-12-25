@@ -1,12 +1,12 @@
 {
-  "totalSolved": 572,
+  "totalSolved": 573,
   "currentStreak": 28,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-25",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 206,
-    "medium": 306,
+    "medium": 307,
     "hard": 37,
     "basic": 23
   },
@@ -582,7 +582,8 @@
     "GeeksForGeeks_Count_Subarrays_with_Equal_Occurrences_of_Two": true,
     "GeeksForGeeks_Subset_Count_with_Product_Less_Than_k": true,
     "LeetCode_Substring_with_Concatenation_of_All_Words": true,
-    "GeeksForGeeks_Nth_Term_of_Product_Sequence": true
+    "GeeksForGeeks_Nth_Term_of_Product_Sequence": true,
+    "LeetCode_Bulb_Switcher_II": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -673,7 +674,7 @@
     "2026-12-22": 3,
     "2026-12-23": 5,
     "2026-12-24": 8,
-    "2026-12-25": 1
+    "2026-12-25": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1244,6 +1245,7 @@
     "Count Subarrays with Equal Occurrences of Two",
     "Subset Count with Product Less Than k",
     "Substring with Concatenation of All Words",
-    "Nth Term of Product Sequence"
+    "Nth Term of Product Sequence",
+    "Bulb Switcher II"
   ]
 }

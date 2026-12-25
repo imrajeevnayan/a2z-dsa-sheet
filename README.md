@@ -611,3 +611,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 572 | [Subset Count with Product Less Than k](https://www.geeksforgeeks.org/problems/number-of-subsets-with-product-less-than-k/1?source=explore) | GeeksForGeeks | Hard | 24 Dec 2026 | 11:28 pm |
 | 573 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | LeetCode | Hard | 24 Dec 2026 | 11:30 pm |
 | 574 | [Nth Term of Product Sequence](https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1) | GeeksForGeeks | Medium | 25 Dec 2026 | 12:01 am |
+| 575 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | LeetCode | Medium | 25 Dec 2026 | 08:49 am |
