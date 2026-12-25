@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 33. Search in Rotated Sorted Array
+ * URL: https://leetcode.com/problems/search-in-rotated-sorted-array/
+ * Language: Binary Search
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-25T03:23:12.315Z
+ */
+
+class Solution {
+    public int search(int[] nums, int target) {
+        int low=0,high=nums.length-1,ans=-1;
+        while(low<=high){
+            int mid=low+(high-low)/2;
