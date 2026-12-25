@@ -5,9 +5,9 @@
  * Language: Binary Search
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-25T03:24:01.516Z
+ * Synced: 2026-12-25T03:24:13.301Z
  */
 
 break;
@@ -21,6 +21,9 @@ break;
                 }
             } else {
                 if (nums[mid] < target && target <= nums[high]) {
+                ans = mid;
+
+            if (nums[mid] == target) {
                     low = mid + 1;
                 } else {
                     high = mid - 1;
@@ -28,5 +31,3 @@ break;
             }
         }
         return ans;
-    }
-}
