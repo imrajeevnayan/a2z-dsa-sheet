@@ -2,14 +2,29 @@
  * Platform: LeetCode
  * Problem: 1624. Largest Substring Between Two Equal Characters
  * URL: https://leetcode.com/problems/largest-substring-between-two-equal-characters/
- * Language: Text
+ * Language: Strings (Copy-ehkbkaxt)
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-25T03:20:17.134Z
+ * Synced: 2026-12-25T03:20:35.144Z
  */
 
-Input: s = "aa"
-Output: 0
-Explanation: The optimal substring here is an empty substring between the two 'a's.
+class Solution {
+    public int maxLengthBetweenEqualCharacters(String s) {
+        int[] first = new int[26];
+        Arrays.fill(first, -1);
+        int max = -1;
+
+        for (int i = 0; i < s.length(); i++) {
+            int ch = s.charAt(i) - 'a';
+
+            if (first[ch] == -1) {
+                first[ch] = i;
+            } else {
+                max = Math.max(max, i - first[ch] - 1);
+            }
+        }
+        return max;
+    }
+}
