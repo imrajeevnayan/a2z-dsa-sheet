@@ -4,10 +4,10 @@
  * URL: https://leetcode.com/problems/longest-substring-without-repeating-characters/
  * Language: Problem List
  * Difficulty: Medium
- * Topics: Hash Table, String, Sliding Window
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-25T10:53:20.503Z
+ * Synced: 2026-12-25T06:18:35.742Z
  */
 
 class Solution {
@@ -16,14 +16,14 @@ class Solution {
         int left=0,ans=0;
         for(int right=0;right<s.length();right++){
             char ch=s.charAt(right);
-        }
-        
             while(set.contains(ch)){
                 set.remove(s.charAt(left));
-            }
-    }
                 left++;
+            }
             set.add(ch);
             ans=Math.max(ans,right-left+1);
-        return ans
+        }
+        return ans;
+        
+    }
 }
