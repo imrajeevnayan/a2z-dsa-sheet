@@ -615,3 +615,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 576 | [Largest Substring Between Two Equal Characters](https://leetcode.com/problems/largest-substring-between-two-equal-characters/) | LeetCode | Easy | 25 Dec 2026 | 08:50 am |
 | 577 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | LeetCode | Medium | 25 Dec 2026 | 08:54 am |
 | 578 | [Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | LeetCode | Medium | 25 Dec 2026 | 10:41 am |
+| 579 | [Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) | LeetCode | Medium | 25 Dec 2026 | 11:50 am |
