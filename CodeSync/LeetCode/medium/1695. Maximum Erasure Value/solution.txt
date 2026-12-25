@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1695. Maximum Erasure Value
+ * URL: https://leetcode.com/problems/maximum-erasure-value/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-25T06:19:27.532Z
+ */
+
+Input: nums = [4,2,4,5,6]
+Output: 17
+Explanation: The optimal subarray here is [2,4,5,6].
