@@ -614,3 +614,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 575 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | LeetCode | Medium | 25 Dec 2026 | 08:49 am |
 | 576 | [Largest Substring Between Two Equal Characters](https://leetcode.com/problems/largest-substring-between-two-equal-characters/) | LeetCode | Easy | 25 Dec 2026 | 08:50 am |
 | 577 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | LeetCode | Medium | 25 Dec 2026 | 08:54 am |
+| 578 | [Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | LeetCode | Medium | 25 Dec 2026 | 10:41 am |
