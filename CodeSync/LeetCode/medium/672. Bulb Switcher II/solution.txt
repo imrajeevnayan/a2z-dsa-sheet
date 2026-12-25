@@ -2,16 +2,16 @@
  * Platform: LeetCode
  * Problem: 672. Bulb Switcher II
  * URL: https://leetcode.com/problems/bulb-switcher-ii/
- * Language: Text
+ * Language: Daily Question
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-25T03:18:35.357Z
+ * Synced: 2026-12-25T03:18:37.263Z
  */
 
-Input: n = 1, presses = 1
-Output: 2
-Explanation: Status can be:
-- [off] by pressing button 1
-- [on] by pressing button 2
+class Solution {
+    public int flipLights(int n, int presses) {
+        
+    }
+}
