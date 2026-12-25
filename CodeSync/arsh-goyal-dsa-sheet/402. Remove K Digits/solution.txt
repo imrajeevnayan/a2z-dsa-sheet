@@ -2,14 +2,32 @@
  * Platform: LeetCode
  * Problem: 402. Remove K Digits
  * URL: https://leetcode.com/problems/remove-k-digits/
- * Language: Text
+ * Language: Strings (Copy-ehkbkaxt)
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-25T05:10:43.891Z
+ * Synced: 2026-12-25T05:11:39.559Z
  */
 
-Input: num = "1432219", k = 3
-Output: "1219"
-Explanation: Remove the three digits 4, 3, and 2 to form the new number 1219 which is the smallest.
+class Solution {
+    public String removeKdigits(String num, int k) {
+        StringBuilder sb = new StringBuilder();
+
+        for (char c : num.toCharArray()) {
+            while (k > 0 && sb.length() > 0 &&
+                   sb.charAt(sb.length() - 1) > c) {
+                sb.deleteCharAt(sb.length() - 1);
+                k--;
+            }
+            sb.append(c);
+        }
+
+        while (k > 0) {
+            sb.deleteCharAt(sb.length() - 1);
+            k--;
+        }
+
+        int i = 0;
+        while (i < sb.length() && sb.charAt(i) == '0') {
+            i++;
