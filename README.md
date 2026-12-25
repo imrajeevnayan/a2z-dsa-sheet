@@ -613,3 +613,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 574 | [Nth Term of Product Sequence](https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1) | GeeksForGeeks | Medium | 25 Dec 2026 | 12:01 am |
 | 575 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | LeetCode | Medium | 25 Dec 2026 | 08:49 am |
 | 576 | [Largest Substring Between Two Equal Characters](https://leetcode.com/problems/largest-substring-between-two-equal-characters/) | LeetCode | Easy | 25 Dec 2026 | 08:50 am |
+| 577 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | LeetCode | Medium | 25 Dec 2026 | 08:54 am |
