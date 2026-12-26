@@ -1,11 +1,11 @@
 {
-  "totalSolved": 577,
-  "currentStreak": 28,
+  "totalSolved": 578,
+  "currentStreak": 29,
   "maxStreak": 36,
-  "lastSyncDate": "2026-12-25",
-  "todayCount": 6,
+  "lastSyncDate": "2026-12-26",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 207,
+    "easy": 208,
     "medium": 310,
     "hard": 37,
     "basic": 23
@@ -587,7 +587,8 @@
     "LeetCode_Largest_Substring_Between_Two_Equal_Characters": true,
     "LeetCode_Search_in_Rotated_Sorted_Array": true,
     "LeetCode_Remove_K_Digits": true,
-    "LeetCode_Maximum_Erasure_Value": true
+    "LeetCode_Maximum_Erasure_Value": true,
+    "LeetCode_Toggle_Light_Bulbs": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -678,7 +679,8 @@
     "2026-12-22": 3,
     "2026-12-23": 5,
     "2026-12-24": 8,
-    "2026-12-25": 6
+    "2026-12-25": 6,
+    "2026-12-26": 1
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1254,6 +1256,7 @@
     "Largest Substring Between Two Equal Characters",
     "Search in Rotated Sorted Array",
     "Remove K Digits",
-    "Maximum Erasure Value"
+    "Maximum Erasure Value",
+    "Toggle Light Bulbs"
   ]
 }
