@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2423. Remove Letter To Equalize Frequency
+ * URL: https://leetcode.com/problems/remove-letter-to-equalize-frequency/
+ * Language: Problem List
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-26T18:04:37.251Z
+ */
+
+Input: word = "abcc"
+Output: true
+Explanation: Select index 3 and delete it: word becomes "abc" and each character has a frequency of 1.
