@@ -5,28 +5,29 @@
  * Language: Problem List
  * Difficulty: Hard
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 2 ms
  * Memory: N/A
- * Synced: 2026-12-26T18:03:44.770Z
+ * Synced: 2026-12-26T18:04:35.998Z
  */
 
-}
-
-                int swaps = low;
-
-                long gain = outside.smallestSum(n - len)
-                          - outside.smallestSum(n - len - swaps)
-                          - inside.smallestSum(swaps);
-
-                ans = Math.max(ans, sum + gain);
+int next = pos + bit;
+                if (next < count.length && count[next] < k) {
+                    k -= count[next];
+                    pos = next;
+                }
+                bit >>= 1;
             }
-
-            for (int right = left; right < n; right++) {
-                outside.add(idx[right], nums[right], 1);
-                inside.add(idx[right], nums[right], -1);
-            }
+            return pos + 1;
         }
 
-        return ans;
-    }
-}
+        long smallestSum(int k) {
+            if (k == 0) return 0;
+
+            int pos = kth(k);
+            long res = 0;
+            int remaining = k;
+
+            for (int i = pos - 1; i > 0; i -= i & -i) {
+                res += sum[i];
+                remaining -= count[i];
+            }
