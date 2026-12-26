@@ -1,0 +1,25 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Exception Handling
+ * URL: https://www.geeksforgeeks.org/problems/c-exception-handling3103/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Tutorial-Problems, programming-language, CPP, Java, CSharp, python
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-26T18:49:55.333Z
+ */
+
+class Solution {
+    public int findMin(int a, int b) {
+        int min = Math.min(a + b, Math.min(a - b, a * b));
+
+        try {
+            min = Math.min(min, Math.floorDiv(a, b));
+        } catch (ArithmeticException e) {
+            // Ignore division by zero
+        }
+
+        return min;
+    }
+}
