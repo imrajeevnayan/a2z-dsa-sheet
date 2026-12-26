@@ -1,0 +1,32 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Lexicographically Largest Bitonic Sequence
+ * URL: https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Greedy, Mathematics, Arrays, Algorithms, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-26T18:49:00.425Z
+ */
+
+class Solution {
+    public int[] bitonicArray(int n, int l, int r) {
+        long diff = (long) r - l;
+
+        if (diff < (n / 2)) return new int[]{-1};
+
+        int peak = (int) Math.max(1L, n - 1L - diff);
+        int[] ans = new int[n];
+
+        for (int i = 0; i <= peak; i++) {
+            ans[i] = r - peak + i;
+        }
+
+        for (int i = peak + 1; i < n; i++) {
+            ans[i] = r - (i - peak);
+        }
+
+        return ans;
+    }
+}
