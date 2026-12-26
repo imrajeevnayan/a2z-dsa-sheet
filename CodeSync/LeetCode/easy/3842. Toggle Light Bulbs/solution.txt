@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3842. Toggle Light Bulbs
+ * URL: https://leetcode.com/problems/toggle-light-bulbs/
+ * Language: Daily Question
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-26T17:55:25.897Z
+ */
+
+class Solution {
+    public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
+        
+    }
+}
