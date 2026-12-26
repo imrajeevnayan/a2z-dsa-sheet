@@ -1,11 +1,11 @@
 {
-  "totalSolved": 580,
-  "currentStreak": 29,
+  "totalSolved": 581,
+  "currentStreak": 30,
   "maxStreak": 36,
-  "lastSyncDate": "2026-12-26",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-27",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 209,
+    "easy": 210,
     "medium": 311,
     "hard": 37,
     "basic": 23
@@ -590,7 +590,8 @@
     "LeetCode_Maximum_Erasure_Value": true,
     "LeetCode_Toggle_Light_Bulbs": true,
     "GeeksForGeeks_Minimum_Deques_to_Sort_Array": true,
-    "LeetCode_Remove_Letter_To_Equalize_Frequency": true
+    "LeetCode_Remove_Letter_To_Equalize_Frequency": true,
+    "GeeksForGeeks_Lexicographically_Largest_Bitonic_Sequence": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -682,7 +683,8 @@
     "2026-12-23": 5,
     "2026-12-24": 8,
     "2026-12-25": 6,
-    "2026-12-26": 3
+    "2026-12-26": 3,
+    "2026-12-27": 1
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1261,6 +1263,7 @@
     "Maximum Erasure Value",
     "Toggle Light Bulbs",
     "Minimum Deques to Sort Array",
-    "Remove Letter To Equalize Frequency"
+    "Remove Letter To Equalize Frequency",
+    "Lexicographically Largest Bitonic Sequence"
   ]
 }
