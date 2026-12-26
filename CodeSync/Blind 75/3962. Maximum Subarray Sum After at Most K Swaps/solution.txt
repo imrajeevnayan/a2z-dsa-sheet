@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3962. Maximum Subarray Sum After at Most K Swaps
+ * URL: https://leetcode.com/problems/maximum-subarray-sum-after-at-most-k-swaps/
+ * Language: Problem List
+ * Difficulty: Hard
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-26T18:02:17.570Z
+ */
+
+class Solution {
+    public long maxSum(int[] nums, int k) {
+        
+    }
+}
