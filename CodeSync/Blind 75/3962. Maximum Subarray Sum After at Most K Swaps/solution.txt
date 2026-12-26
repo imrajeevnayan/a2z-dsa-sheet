@@ -7,11 +7,26 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-26T18:02:17.570Z
+ * Synced: 2026-12-26T18:03:44.770Z
  */
 
-class Solution {
-    public long maxSum(int[] nums, int k) {
-        
+}
+
+                int swaps = low;
+
+                long gain = outside.smallestSum(n - len)
+                          - outside.smallestSum(n - len - swaps)
+                          - inside.smallestSum(swaps);
+
+                ans = Math.max(ans, sum + gain);
+            }
+
+            for (int right = left; right < n; right++) {
+                outside.add(idx[right], nums[right], 1);
+                inside.add(idx[right], nums[right], -1);
+            }
+        }
+
+        return ans;
     }
 }
