@@ -7,23 +7,27 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-26T18:04:37.559Z
+ * Synced: 2026-12-26T18:04:46.516Z
  */
 
-return false;
-    }
-    
-    private boolean allEqual(int[] freq) {
-        int target = -1;
-        for (int count : freq) {
-            if (count == 0) continue; // Ignore characters that are completely removed
-            
-            if (target == -1) {
-                target = count; // Set the expected frequency
-            } else if (count != target) {
-                return false; // Mismatch found
-            }
-        }
-        return true;
-    }
 }
+        
+            
+            // Backtrack
+            freq[i]++;
+                return true;
+            }
+            if (allEqual(freq)) {
+            // Check if all remaining non-zero frequencies are equal
+            
+                        freq[i]--;
+            if (freq[i] == 0) continue;
+        for (int i = 0; i < 26; i++) {
+        
+        }
+            freq[c - 'a']++;
+        for (char c : word.toCharArray()) {
+        
+        int[] freq = new int[26];
+    public boolean equalFrequency(String word) {
+class Solution {
