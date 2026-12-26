@@ -4,10 +4,10 @@
  * URL: https://takeuforward.org/dashboard
  * Language: Java
  * Difficulty: Medium
- * Topics: Prep, Additionals, My Spaces, Dashboard, Prep Hub, DSA, SQL, Quantitative
+ * Topics: PREP, ADDITIONAL, MY SPACE, Dashboard, Prephub, DSA, SQL, Quantitative
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-12T17:39:32.197Z
+ * Synced: 2026-12-26T18:30:15.217Z
  */
 
 class Solution {
