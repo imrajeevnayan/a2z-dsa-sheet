@@ -617,3 +617,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 578 | [Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | LeetCode | Medium | 25 Dec 2026 | 10:41 am |
 | 579 | [Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) | LeetCode | Medium | 25 Dec 2026 | 11:50 am |
 | 580 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | LeetCode | Easy | 26 Dec 2026 | 11:26 pm |
+| 581 | [Minimum Deques to Sort Array](https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1) | GeeksForGeeks | Medium | 26 Dec 2026 | 11:27 pm |
