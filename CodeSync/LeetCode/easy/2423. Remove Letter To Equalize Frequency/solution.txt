@@ -7,9 +7,23 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-26T18:04:37.251Z
+ * Synced: 2026-12-26T18:04:37.559Z
  */
 
-Input: word = "abcc"
-Output: true
-Explanation: Select index 3 and delete it: word becomes "abc" and each character has a frequency of 1.
+return false;
+    }
+    
+    private boolean allEqual(int[] freq) {
+        int target = -1;
+        for (int count : freq) {
+            if (count == 0) continue; // Ignore characters that are completely removed
+            
+            if (target == -1) {
+                target = count; // Set the expected frequency
+            } else if (count != target) {
+                return false; // Mismatch found
+            }
+        }
+        return true;
+    }
+}
