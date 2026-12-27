@@ -1,0 +1,18 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Check if the number is balanced
+ * URL: https://www.geeksforgeeks.org/problems/check-if-the-number-is-balanced3014/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Topic Tags Related Articles, Topic Tags, Strings, Related Articles, Check If The Number Is Balanced
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-27T17:38:18.903Z
+ */
+
+class Sol {
+    Boolean balancedNumber(String N) {
+        // your code here
+        
+    }
+}
