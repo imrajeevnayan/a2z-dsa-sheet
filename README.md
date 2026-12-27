@@ -629,3 +629,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 590 | [Count Words in String](https://www.geeksforgeeks.org/problems/count-number-of-words1500/1?source=explore) | GeeksForGeeks | Easy | 27 Dec 2026 | 11:03 pm |
 | 591 | [Count Strings](https://www.geeksforgeeks.org/problems/count-of-strings-that-can-be-formed-using-a-b-and-c-under-given-constraints1135/1?source=explore) | GeeksForGeeks | Easy | 27 Dec 2026 | 11:05 pm |
 | 592 | [Sum of Digits in a String](https://www.geeksforgeeks.org/problems/rearrange-a-string4100/1?source=explore) | GeeksForGeeks | Easy | 27 Dec 2026 | 11:06 pm |
+| 593 | [Check for Rotation of a Palindrome](https://www.geeksforgeeks.org/problems/check-if-a-given-string-is-a-rotation-of-a-palindrome0317/1?source=explore) | GeeksForGeeks | Easy | 27 Dec 2026 | 11:11 pm |
