@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3894. Traffic Signal Color
+ * URL: https://leetcode.com/problems/traffic-signal-color/
+ * Language: Daily Question
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-27T05:37:40.579Z
+ */
+
+class Solution {
+    public String trafficSignal(int timer) {
+        
+    }
+}
