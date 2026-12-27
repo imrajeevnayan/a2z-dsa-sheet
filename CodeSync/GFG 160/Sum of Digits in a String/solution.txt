@@ -1,0 +1,40 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Sum of Digits in a String
+ * URL: https://www.geeksforgeeks.org/problems/rearrange-a-string4100/1
+ * Language: class Solution: def arrangeString(self, s): digits = [] alpha = [] for ch in s: if ch.isdigit(): digits += ch else: alpha += ch alpha.sort() if len(digits) == 0: return "".join(alpha) return "".join(alpha + [str(sum(map(int,digits)))])
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags Facebook, Company Tags, Facebook, Topic Tags, Strings, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-27T17:36:51.238Z
+ */
+
+class Solution {
+    public String arrangeString(String s) {
+        int[] freq = new int[26];
+        int sum = 0;
+
+        for (char ch : s.toCharArray()) {
+            if (ch >= 'A' && ch <= 'Z') {
+                freq[ch - 'A']++;
+            } else {
+                sum += ch - '0';
+            }
+        }
+
+        StringBuilder sb = new StringBuilder();
+
+        for (int i = 0; i < 26; i++) {
+            while (freq[i]-- > 0) {
+                sb.append((char) (i + 'A'));
+            }
+        }
+
+        if (sum > 0) {
+            sb.append(sum);
+        }
+
+        return sb.toString();
+    }
+}
