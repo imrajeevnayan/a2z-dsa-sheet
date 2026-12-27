@@ -7,10 +7,17 @@
  * Topics: Uncategorized
  * Runtime: 2 ms
  * Memory: N/A
- * Synced: 2026-12-27T17:03:55.761Z
+ * Synced: 2026-12-27T17:14:49.645Z
  */
 
-// 2. Max-Heap banao (Zyada frequency wala upar rahega)
+class Solution {
+    public int[] topKFrequent(int[] nums, int k) {
+        // 1. Frequency Map banao 
+        HashMap<Integer, Integer> map = new HashMap<>();
+
+        for (int num : nums) map.put(num, map.getOrDefault(num, 0) + 1);
+        
+        // 2. Max-Heap banao (Zyada frequency wala upar rahega)
 
         PriorityQueue<Integer> pq = new PriorityQueue<>((a, b) -> map.get(b) - map.get(a));
         
@@ -23,10 +30,4 @@
         }
         
         return ans;
-
-        for (int num : nums) map.put(num, map.getOrDefault(num, 0) + 1);
-        // 1. Frequency Map banao 
-        HashMap<Integer, Integer> map = new HashMap<>();
-class Solution {
-    public int[] topKFrequent(int[] nums, int k) {
     }
