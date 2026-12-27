@@ -1,20 +1,18 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: Count Words in String
- * URL: https://www.geeksforgeeks.org/problems/count-words-in-string/1
+ * URL: https://www.geeksforgeeks.org/problems/count-number-of-words1500/1
  * Language: Java (21)
  * Difficulty: Unknown
- * Topics: Expected Complexities Topic Tags, Expected Complexities, Topic Tags, Strings
+ * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Strings, Related Articles, Count Words In A Given String
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-08-02T11:11:14.625Z
+ * Synced: 2026-12-27T17:32:31.564Z
  */
 
 class Solution {
-    public static int countWords(String s) {
-        if (s == null || s.trim().length() == 0)  return 0;
-        String[] words = s.trim().split("\\s+");
-        return words.length;
+    public int countWords(String s) {
+        // code here
         
     }
 }
