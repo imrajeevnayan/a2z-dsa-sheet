@@ -2,13 +2,32 @@
  * Platform: LeetCode
  * Problem: 349. Intersection of Two Arrays
  * URL: https://leetcode.com/problems/intersection-of-two-arrays/
- * Language: Text
+ * Language: Hash Table
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-27T16:59:05.245Z
+ * Synced: 2026-12-27T17:00:17.001Z
  */
 
-Input: nums1 = [1,2,2,1], nums2 = [2,2]
-Output: [2]
+for (int num : nums1) {
+            set.add(num);
+        }
+
+        for (int num : nums2) {
+            if (set.contains(num)) {
+                ans.add(num);
+            }
+        }
+
+        int[] result = new int[ans.size()];
+        int i = 0;
+
+        for (int num : ans) {
+
+        HashSet<Integer> set = new HashSet<>();
+        HashSet<Integer> ans = new HashSet<>();
+class Solution {
+    public int[] intersection(int[] nums1, int[] nums2) {
+
+            result[i++] = num;
