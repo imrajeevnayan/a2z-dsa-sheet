@@ -2,33 +2,32 @@
  * Platform: GeeksforGeeks
  * Problem: Easy cpp/c++ solution using set
  * URL: https://www.geeksforgeeks.org/problems/remove-character3815/1
- * Language: class Solution { public: string removeChars(string str1, string str2) { unordered_set<char> h2; for(auto x : str2){ h2.insert(x); } string ans = ""; for(auto x : str1){ if(h2.find(x) == h2.end()){ ans += x; } else{ continue; } } return ans; } };
+ * Language: class Solution { public: string removeChars(string &s1, string &s2) { // code here vector<int> freq(26,0); string res=""; int j=0; for(int i=0; i<s2.length(); i++){ int dg = s2[i]-'a'; freq[dg]++; } for(int i=0; i<s1.length(); i++){ if(!freq[s1[i] -'a']){ res.push_back(s1[i]); } } return res; } };
  * Difficulty: Unknown
- * Topics: Company Tags ZohoAmazon, Company Tags, Zoho, Amazon, Topic Tags, Strings, Data Structures, Related Articles
+ * Topics: Expected Complexities, Company Tags ZohoAmazon, Company Tags, Zoho, Amazon, Topic Tags, Strings, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-07-12T11:14:10.504Z
+ * Synced: 2026-12-27T17:31:37.159Z
  */
 
-class Solution {
-    static String removeChars(String str1, String str2) {
-        boolean[] present = new boolean[256];
+import java.util.*;
 
-        // Mark characters present in str2
-        for (int i = 0; i < str2.length(); i++) {
-            present[str2.charAt(i)] = true;
+class Solution {
+    public String removeChars(String s1, String s2) {
+        HashSet<Character> set = new HashSet<>();
+
+        for (char ch : s2.toCharArray()) {
+            set.add(ch);
         }
 
-        StringBuilder ans = new StringBuilder();
+        StringBuilder sb = new StringBuilder();
 
-        // Build the result
-        for (int i = 0; i < str1.length(); i++) {
-            char ch = str1.charAt(i);
-            if (!present[ch]) {
-                ans.append(ch);
+        for (char ch : s1.toCharArray()) {
+            if (!set.contains(ch)) {
+                sb.append(ch);
             }
         }
 
-        return ans.toString();
+        return sb.toString();
     }
 }
