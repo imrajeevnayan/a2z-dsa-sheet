@@ -1,12 +1,12 @@
 {
-  "totalSolved": 582,
+  "totalSolved": 583,
   "currentStreak": 30,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-27",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 211,
-    "medium": 311,
+    "medium": 312,
     "hard": 37,
     "basic": 23
   },
@@ -592,7 +592,8 @@
     "GeeksForGeeks_Minimum_Deques_to_Sort_Array": true,
     "LeetCode_Remove_Letter_To_Equalize_Frequency": true,
     "GeeksForGeeks_Lexicographically_Largest_Bitonic_Sequence": true,
-    "LeetCode_Traffic_Signal_Color": true
+    "LeetCode_Traffic_Signal_Color": true,
+    "LeetCode_Find_and_Replace_Pattern": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -685,7 +686,7 @@
     "2026-12-24": 8,
     "2026-12-25": 6,
     "2026-12-26": 3,
-    "2026-12-27": 2
+    "2026-12-27": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1266,6 +1267,7 @@
     "Minimum Deques to Sort Array",
     "Remove Letter To Equalize Frequency",
     "Lexicographically Largest Bitonic Sequence",
-    "Traffic Signal Color"
+    "Traffic Signal Color",
+    "Find and Replace Pattern"
   ]
 }
