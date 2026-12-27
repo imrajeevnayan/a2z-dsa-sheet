@@ -1,0 +1,18 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Remove Characters Present in Other
+ * URL: https://www.geeksforgeeks.org/problems/remove-character3815/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags ZohoAmazon, Company Tags, Zoho, Amazon, Topic Tags, Strings, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-27T17:31:15.025Z
+ */
+
+class Solution {
+    public String removeChars(String s1, String s2) {
+        // code here
+        
+    }
+}
