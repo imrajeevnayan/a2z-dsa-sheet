@@ -7,16 +7,15 @@
  * Topics: Uncategorized
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-27T17:00:43.234Z
+ * Synced: 2026-12-27T17:01:05.760Z
  */
 
 for (int num : nums1) set.add(num);
         
 
         for (int num : nums2) {
-            if (set.contains(num)) {
-                ans.add(num);
-            }
+            if (set.contains(num)) { ans.add(num);
+            
         }
 
         int[] result = new int[ans.size()];
@@ -30,3 +29,5 @@ for (int num : nums1) set.add(num);
 class Solution {
             result[i++] = num;
         }
+
+        return result;
