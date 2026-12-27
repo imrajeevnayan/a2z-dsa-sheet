@@ -2,32 +2,25 @@
  * Platform: LeetCode
  * Problem: 208. Implement Trie (Prefix Tree)
  * URL: https://leetcode.com/problems/implement-trie-prefix-tree/
- * Language: Hash Table
+ * Language: Text
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-27T16:56:52.785Z
+ * Synced: 2026-12-27T16:56:50.448Z
  */
 
-class Trie {
+Input
+["Trie", "insert", "search", "search", "startsWith", "insert", "search"]
+[[], ["apple"], ["apple"], ["app"], ["app"], ["app"], ["app"]]
+Output
+[null, null, true, false, true, null, true]
 
-    public Trie() {
-        
-    }
-    
-    public void insert(String word) {
-        
-    }
-    
-    public boolean search(String word) {
-        
-    }
-    
-    public boolean startsWith(String prefix) {
-        
-    }
-}
-
-/**
- * Your Trie object will be instantiated and called as such:
+Explanation
+Trie trie = new Trie();
+trie.insert("apple");
+trie.search("apple");   // return True
+trie.search("app");     // return False
+trie.startsWith("app"); // return True
+trie.insert("app");
+trie.search("app");     // return True
