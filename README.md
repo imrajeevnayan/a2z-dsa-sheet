@@ -626,3 +626,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 587 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | LeetCode | Medium | 27 Dec 2026 | 10:28 pm |
 | 588 | [Remaining String](https://www.geeksforgeeks.org/problems/remaining-string3515/1?source=explore) | GeeksForGeeks | Easy | 27 Dec 2026 | 11:00 pm |
 | 589 | [Remove Characters Present in Other](https://www.geeksforgeeks.org/problems/remove-character3815/1?source=explore) | GeeksForGeeks | Easy | 27 Dec 2026 | 11:02 pm |
+| 590 | [Count Words in String](https://www.geeksforgeeks.org/problems/count-number-of-words1500/1?source=explore) | GeeksForGeeks | Easy | 27 Dec 2026 | 11:03 pm |
