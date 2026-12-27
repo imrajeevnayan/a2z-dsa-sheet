@@ -7,28 +7,26 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-27T16:58:01.703Z
+ * Synced: 2026-12-27T16:58:23.839Z
  */
 
-class Trie {
+if (curr.children[idx] == null) return false;
 
-    public Trie() {
-        
+            curr = curr.children[idx];
+        }
+        return curr.isEnd;
     }
-    
-    public void insert(String word) {
-        
-    }
-    
-    public boolean search(String word) {
-        
-    }
-    
+
     public boolean startsWith(String prefix) {
-        
+        Node curr = root;
+
+        for (char ch : prefix.toCharArray()) {
+            int idx = ch - 'a';
+
+            if (curr.children[idx] == null) return false;
+
+            curr = curr.children[idx];
+        }
+        return true;
     }
 }
-
-/**
- * Your Trie object will be instantiated and called as such:
- * Trie obj = new Trie();
