@@ -1,11 +1,11 @@
 {
-  "totalSolved": 589,
+  "totalSolved": 590,
   "currentStreak": 30,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-27",
-  "todayCount": 9,
+  "todayCount": 10,
   "difficultyCounts": {
-    "easy": 216,
+    "easy": 217,
     "medium": 313,
     "hard": 37,
     "basic": 23
@@ -599,7 +599,8 @@
     "GeeksForGeeks_Remaining_String": true,
     "GeeksForGeeks_Remove_Characters_Present_in_Other": true,
     "GeeksForGeeks_Count_Words_in_String": true,
-    "GeeksForGeeks_Count_Strings": true
+    "GeeksForGeeks_Count_Strings": true,
+    "GeeksForGeeks_Sum_of_Digits_in_a_String": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -692,7 +693,7 @@
     "2026-12-24": 8,
     "2026-12-25": 6,
     "2026-12-26": 3,
-    "2026-12-27": 9
+    "2026-12-27": 10
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1280,6 +1281,7 @@
     "Remaining String",
     "Remove Characters Present in Other",
     "Count Words in String",
-    "Count Strings"
+    "Count Strings",
+    "Sum of Digits in a String"
   ]
 }
