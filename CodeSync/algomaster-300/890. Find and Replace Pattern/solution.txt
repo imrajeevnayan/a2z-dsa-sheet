@@ -1,0 +1,16 @@
+/*
+ * Platform: LeetCode
+ * Problem: 890. Find and Replace Pattern
+ * URL: https://leetcode.com/problems/find-and-replace-pattern/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-27T16:41:53.037Z
+ */
+
+Input: words = ["abc","deq","mee","aqq","dkd","ccc"], pattern = "abb"
+Output: ["mee","aqq"]
+Explanation: "mee" matches the pattern because there is a permutation {a -> m, b -> e, ...}. 
+"ccc" does not match the pattern because {a -> c, b -> c, ...} is not a permutation, since a and b map to the same letter.
