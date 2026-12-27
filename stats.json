@@ -1,11 +1,11 @@
 {
-  "totalSolved": 585,
+  "totalSolved": 586,
   "currentStreak": 30,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-27",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
-    "easy": 212,
+    "easy": 213,
     "medium": 313,
     "hard": 37,
     "basic": 23
@@ -595,7 +595,8 @@
     "LeetCode_Traffic_Signal_Color": true,
     "LeetCode_Find_and_Replace_Pattern": true,
     "LeetCode_Happy_Number": true,
-    "LeetCode_Implement_Trie_(Prefix_Tree)": true
+    "LeetCode_Implement_Trie_(Prefix_Tree)": true,
+    "GeeksForGeeks_Remaining_String": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -688,7 +689,7 @@
     "2026-12-24": 8,
     "2026-12-25": 6,
     "2026-12-26": 3,
-    "2026-12-27": 5
+    "2026-12-27": 6
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1272,6 +1273,7 @@
     "Traffic Signal Color",
     "Find and Replace Pattern",
     "Happy Number",
-    "Implement Trie (Prefix Tree)"
+    "Implement Trie (Prefix Tree)",
+    "Remaining String"
   ]
 }
