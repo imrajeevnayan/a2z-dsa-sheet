@@ -7,11 +7,12 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-27T05:37:40.579Z
+ * Synced: 2026-12-27T05:37:56.585Z
  */
 
 class Solution {
-    public String trafficSignal(int timer) {
+    public Shttps://leetcode.com/problems/traffic-signal-color/$0tring trafficSignal(int 
         
     }
+    timer) {
 }
