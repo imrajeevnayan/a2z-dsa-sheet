@@ -1,11 +1,11 @@
 {
-  "totalSolved": 588,
+  "totalSolved": 589,
   "currentStreak": 30,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-27",
-  "todayCount": 8,
+  "todayCount": 9,
   "difficultyCounts": {
-    "easy": 215,
+    "easy": 216,
     "medium": 313,
     "hard": 37,
     "basic": 23
@@ -598,7 +598,8 @@
     "LeetCode_Implement_Trie_(Prefix_Tree)": true,
     "GeeksForGeeks_Remaining_String": true,
     "GeeksForGeeks_Remove_Characters_Present_in_Other": true,
-    "GeeksForGeeks_Count_Words_in_String": true
+    "GeeksForGeeks_Count_Words_in_String": true,
+    "GeeksForGeeks_Count_Strings": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -691,7 +692,7 @@
     "2026-12-24": 8,
     "2026-12-25": 6,
     "2026-12-26": 3,
-    "2026-12-27": 8
+    "2026-12-27": 9
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1278,6 +1279,7 @@
     "Implement Trie (Prefix Tree)",
     "Remaining String",
     "Remove Characters Present in Other",
-    "Count Words in String"
+    "Count Words in String",
+    "Count Strings"
   ]
 }
