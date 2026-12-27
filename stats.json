@@ -1,11 +1,11 @@
 {
-  "totalSolved": 583,
+  "totalSolved": 584,
   "currentStreak": 30,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-27",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
-    "easy": 211,
+    "easy": 212,
     "medium": 312,
     "hard": 37,
     "basic": 23
@@ -593,7 +593,8 @@
     "LeetCode_Remove_Letter_To_Equalize_Frequency": true,
     "GeeksForGeeks_Lexicographically_Largest_Bitonic_Sequence": true,
     "LeetCode_Traffic_Signal_Color": true,
-    "LeetCode_Find_and_Replace_Pattern": true
+    "LeetCode_Find_and_Replace_Pattern": true,
+    "LeetCode_Happy_Number": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -686,7 +687,7 @@
     "2026-12-24": 8,
     "2026-12-25": 6,
     "2026-12-26": 3,
-    "2026-12-27": 3
+    "2026-12-27": 4
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1268,6 +1269,7 @@
     "Remove Letter To Equalize Frequency",
     "Lexicographically Largest Bitonic Sequence",
     "Traffic Signal Color",
-    "Find and Replace Pattern"
+    "Find and Replace Pattern",
+    "Happy Number"
   ]
 }

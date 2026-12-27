@@ -622,3 +622,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 583 | [Lexicographically Largest Bitonic Sequence](https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1) | GeeksForGeeks | Easy | 27 Dec 2026 | 12:19 am |
 | 584 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode | Easy | 27 Dec 2026 | 11:08 am |
 | 585 | [Find and Replace Pattern](https://leetcode.com/problems/find-and-replace-pattern/) | LeetCode | Medium | 27 Dec 2026 | 10:12 pm |
+| 586 | [Happy Number](https://leetcode.com/problems/happy-number/) | LeetCode | Easy | 27 Dec 2026 | 10:19 pm |
