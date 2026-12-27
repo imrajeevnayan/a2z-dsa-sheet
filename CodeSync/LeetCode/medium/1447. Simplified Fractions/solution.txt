@@ -7,9 +7,11 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-27T05:38:49.048Z
+ * Synced: 2026-12-27T05:38:51.820Z
  */
 
-Input: n = 2
-Output: ["1/2"]
-Explanation: "1/2" is the only unique fraction with a denominator less-than-or-equal-to 2.
+class Solution {
+    public List<String> simplifiedFractions(int n) {
+        
+    }
+}
