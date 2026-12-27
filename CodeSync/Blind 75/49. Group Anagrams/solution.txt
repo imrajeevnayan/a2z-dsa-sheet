@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 49. Group Anagrams
- * URL: https://leetcode.com/problems/group-anagrams/description/?envType=study-plan-v2&envId=top-interview-150
- * Language: Top Interview 150
+ * URL: https://leetcode.com/problems/group-anagrams/
+ * Language: Hash Table
  * Difficulty: Medium
- * Topics: Array, Hash Table, String, Sorting
- * Runtime: N/A
+ * Topics: Uncategorized
+ * Runtime: 1 ms
  * Memory: N/A
- * Synced: 2026-11-28T18:45:44.176Z
+ * Synced: 2026-12-27T16:40:33.459Z
  */
 
 class Solution {
