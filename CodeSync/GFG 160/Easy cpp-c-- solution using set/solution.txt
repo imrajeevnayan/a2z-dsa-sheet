@@ -7,18 +7,16 @@
  * Topics: Expected Complexities, Company Tags ZohoAmazon, Company Tags, Zoho, Amazon, Topic Tags, Strings, Related Articles
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-27T17:31:37.159Z
+ * Synced: 2026-12-27T17:31:48.752Z
  */
-
-import java.util.*;
 
 class Solution {
     public String removeChars(String s1, String s2) {
         HashSet<Character> set = new HashSet<>();
 
         for (char ch : s2.toCharArray()) {
-            set.add(ch);
-        }
+     set.add(ch);
+        
 
         StringBuilder sb = new StringBuilder();
 
