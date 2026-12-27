@@ -620,3 +620,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 581 | [Minimum Deques to Sort Array](https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1) | GeeksForGeeks | Medium | 26 Dec 2026 | 11:27 pm |
 | 582 | [Remove Letter To Equalize Frequency](https://leetcode.com/problems/remove-letter-to-equalize-frequency/) | LeetCode | Easy | 26 Dec 2026 | 11:35 pm |
 | 583 | [Lexicographically Largest Bitonic Sequence](https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1) | GeeksForGeeks | Easy | 27 Dec 2026 | 12:19 am |
+| 584 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode | Easy | 27 Dec 2026 | 11:08 am |
