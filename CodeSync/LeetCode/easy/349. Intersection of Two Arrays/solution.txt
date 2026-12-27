@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-27T17:01:28.473Z
+ * Synced: 2026-12-27T17:01:57.671Z
  */
 
 for (int num : nums1) set.add(num);
@@ -21,11 +21,11 @@ for (int num : nums1) set.add(num);
         int[] result = new int[ans.size()];
         int i = 0;
 
-        for (int num : ans) {
+        for (int num : ans) result[i++] = num;
 
-    result[i++] = num;
         
 
         return result;
     }
+        HashSet<Integer> ans = new HashSet<>();
 }
