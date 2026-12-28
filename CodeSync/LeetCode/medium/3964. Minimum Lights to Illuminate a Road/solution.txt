@@ -5,13 +5,28 @@
  * Language: Daily Question
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-28T07:00:13.099Z
+ * Synced: 2026-12-28T07:01:23.521Z
  */
 
-class Solution {
-    public int minLights(int[] lights) {
-        
+}
+
+        int count = 0, len = 0, ans = 0;
+
+        for (int i = 0; i < n; i++) {
+            count += diff[i];
+
+            if (count == 0) {
+                len++;
+            } else {
+                ans += (len + 2) / 3;
+                len = 0;
+            }
+        }
+
+        ans += (len + 2) / 3;
+
+        return ans;
     }
 }
