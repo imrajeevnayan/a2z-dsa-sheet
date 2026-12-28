@@ -2,15 +2,29 @@
  * Platform: LeetCode
  * Problem: 133. Clone Graph
  * URL: https://leetcode.com/problems/clone-graph/
- * Language: Text
+ * Language: Blind 75 (Copy-oizxjoit)
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 10 ms
  * Memory: N/A
- * Synced: 2026-12-28T07:04:30.188Z
+ * Synced: 2026-12-28T07:04:58.690Z
  */
 
-class Node {
-    public int val;
-    public List<Node> neighbors;
+class Solution {
+    HashMap<Node, Node> map = new HashMap<>();
+
+    public Node cloneGraph(Node node) {
+        if (node == null) return null;
+
+        if (map.containsKey(node)) return map.get(node);
+
+        Node copy = new Node(node.val);
+        map.put(node, copy);
+
+        for (Node neighbor : node.neighbors) {
+            copy.neighbors.add(cloneGraph(neighbor));
+        }
+
+        return copy;
+    }
 }
