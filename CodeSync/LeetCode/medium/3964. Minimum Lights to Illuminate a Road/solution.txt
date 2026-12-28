@@ -2,12 +2,16 @@
  * Platform: LeetCode
  * Problem: 3964. Minimum Lights to Illuminate a Road
  * URL: https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/
- * Language: Text
+ * Language: Daily Question
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-28T07:00:10.819Z
+ * Synced: 2026-12-28T07:00:13.099Z
  */
 
-lights
+class Solution {
+    public int minLights(int[] lights) {
+        
+    }
+}
