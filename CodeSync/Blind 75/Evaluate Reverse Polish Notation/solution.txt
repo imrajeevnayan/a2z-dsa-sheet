@@ -7,7 +7,7 @@
  * Topics: Medium Topics Company Tags Hints, Array Math Stack, Array, Math, Stack, Company Tags
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-28T07:23:48.695Z
+ * Synced: 2026-12-28T07:23:48.963Z
  */
 
 class Solution {
@@ -16,22 +16,3 @@ class Solution {
 
         for (String s : tokens) {
             if (s.equals("+") || s.equals("-") ||
-                s.equals("*") || s.equals("/")) {
-
-                int b = st.pop();
-                int a = st.pop();
-
-                switch (s) {
-                    case "+": st.push(a + b); break;
-                    case "-": st.push(a - b); break;
-                    case "*": st.push(a * b); break;
-                    case "/": st.push(a / b); break;
-                }
-            } else {
-                st.push(Integer.parseInt(s));
-            }
-        }
-
-        return st.pop();
-    }
-}
