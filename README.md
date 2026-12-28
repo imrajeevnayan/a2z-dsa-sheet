@@ -631,3 +631,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 592 | [Sum of Digits in a String](https://www.geeksforgeeks.org/problems/rearrange-a-string4100/1?source=explore) | GeeksForGeeks | Easy | 27 Dec 2026 | 11:06 pm |
 | 593 | [Check for Rotation of a Palindrome](https://www.geeksforgeeks.org/problems/check-if-a-given-string-is-a-rotation-of-a-palindrome0317/1?source=explore) | GeeksForGeeks | Easy | 27 Dec 2026 | 11:11 pm |
 | 594 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | LeetCode | Medium | 28 Dec 2026 | 12:35 pm |
+| 595 | [All Elements in Two Binary Search Trees](https://leetcode.com/problems/all-elements-in-two-binary-search-trees/) | LeetCode | Medium | 28 Dec 2026 | 12:40 pm |
