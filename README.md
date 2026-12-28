@@ -633,3 +633,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 594 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | LeetCode | Medium | 28 Dec 2026 | 12:35 pm |
 | 595 | [All Elements in Two Binary Search Trees](https://leetcode.com/problems/all-elements-in-two-binary-search-trees/) | LeetCode | Medium | 28 Dec 2026 | 12:40 pm |
 | 596 | [Sum of Subarray Ranges](https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1) | GeeksForGeeks | Medium | 28 Dec 2026 | 12:51 pm |
+| 597 | [Count Pair Sum in 2 Arrays](https://www.geeksforgeeks.org/problems/count-pair-sum5956/1?source=explore) | GeeksForGeeks | Easy | 28 Dec 2026 | 12:52 pm |

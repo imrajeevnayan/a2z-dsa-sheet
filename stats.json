@@ -1,11 +1,11 @@
 {
-  "totalSolved": 594,
+  "totalSolved": 595,
   "currentStreak": 31,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
-    "easy": 218,
+    "easy": 219,
     "medium": 316,
     "hard": 37,
     "basic": 23
@@ -604,7 +604,8 @@
     "GeeksForGeeks_Check_for_Rotation_of_a_Palindrome": true,
     "LeetCode_Clone_Graph": true,
     "LeetCode_All_Elements_in_Two_Binary_Search_Trees": true,
-    "GeeksForGeeks_Sum_of_Subarray_Ranges": true
+    "GeeksForGeeks_Sum_of_Subarray_Ranges": true,
+    "GeeksForGeeks_Count_Pair_Sum_in_2_Arrays": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -698,7 +699,7 @@
     "2026-12-25": 6,
     "2026-12-26": 3,
     "2026-12-27": 11,
-    "2026-12-28": 3
+    "2026-12-28": 4
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1291,6 +1292,7 @@
     "Check for Rotation of a Palindrome",
     "Clone Graph",
     "All Elements in Two Binary Search Trees",
-    "Sum of Subarray Ranges"
+    "Sum of Subarray Ranges",
+    "Count Pair Sum in 2 Arrays"
   ]
 }
