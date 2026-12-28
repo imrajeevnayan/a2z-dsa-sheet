@@ -1,0 +1,16 @@
+/*
+ * Platform: LeetCode
+ * Problem: 133. Clone Graph
+ * URL: https://leetcode.com/problems/clone-graph/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-28T07:04:30.188Z
+ */
+
+class Node {
+    public int val;
+    public List<Node> neighbors;
+}
