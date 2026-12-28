@@ -1,12 +1,12 @@
 {
-  "totalSolved": 593,
+  "totalSolved": 594,
   "currentStreak": 31,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 218,
-    "medium": 315,
+    "medium": 316,
     "hard": 37,
     "basic": 23
   },
@@ -603,7 +603,8 @@
     "GeeksForGeeks_Sum_of_Digits_in_a_String": true,
     "GeeksForGeeks_Check_for_Rotation_of_a_Palindrome": true,
     "LeetCode_Clone_Graph": true,
-    "LeetCode_All_Elements_in_Two_Binary_Search_Trees": true
+    "LeetCode_All_Elements_in_Two_Binary_Search_Trees": true,
+    "GeeksForGeeks_Sum_of_Subarray_Ranges": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -697,7 +698,7 @@
     "2026-12-25": 6,
     "2026-12-26": 3,
     "2026-12-27": 11,
-    "2026-12-28": 2
+    "2026-12-28": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1289,6 +1290,7 @@
     "Sum of Digits in a String",
     "Check for Rotation of a Palindrome",
     "Clone Graph",
-    "All Elements in Two Binary Search Trees"
+    "All Elements in Two Binary Search Trees",
+    "Sum of Subarray Ranges"
   ]
 }
