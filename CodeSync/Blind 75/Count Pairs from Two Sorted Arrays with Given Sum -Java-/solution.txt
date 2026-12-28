@@ -1,0 +1,34 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Count Pairs from Two Sorted Arrays with Given Sum (Java)
+ * URL: https://www.geeksforgeeks.org/problems/count-pair-sum5956/1
+ * Language: # Sweet and simple using two-pointer technique class Solution: def countPairs(self,arr1, arr2, x): #code here. a= arr1+arr2 start = 0 end = len(a)-1 p= 0 while start <= end: if a[start]+a[end]==x: p=p+1 start=start+1 end= end-1 elif a[start]+a[end] < x: start=start+1 elif a[start]+a[end] > x: end=end-1 return p
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Arrays, Hash, Sorting, STL, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-28T07:22:39.192Z
+ */
+
+class Solution {
+    static int countPairs(int a[], int b[], int x) {
+        int i = 0, j = b.length - 1;
+        int count = 0;
+
+        while (i < a.length && j >= 0) {
+            int sum = a[i] + b[j];
+
+            if (sum == x) {
+                count++;
+                i++;
+                j--;
+            } else if (sum < x) {
+                i++;
+            } else {
+                j--;
+            }
+        }
+
+        return count;
+    }
+}
