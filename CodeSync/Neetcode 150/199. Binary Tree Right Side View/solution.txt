@@ -5,9 +5,9 @@
  * Language: Top 100 Liked
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-29T18:24:52.979Z
+ * Synced: 2026-12-29T18:25:02.407Z
  */
 
 Queue<TreeNode> queue = new LinkedList<>();
@@ -25,9 +25,8 @@ Queue<TreeNode> queue = new LinkedList<>();
                 // Current level ka last node
                 if (i == size - 1) {
                     ans.add(node.val);
+        if (root == null) return ans;
+        // Empty tree
+        List<Integer> ans = new ArrayList<>();
+    public List<Integer> rightSideView(TreeNode root) {
                 }
-
-                // Left child
-                if (node.left != null)  queue.offer(node.left);
-            
-                // Right child
