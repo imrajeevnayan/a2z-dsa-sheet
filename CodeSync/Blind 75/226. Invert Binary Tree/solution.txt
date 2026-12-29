@@ -1,30 +1,14 @@
 /*
  * Platform: LeetCode
  * Problem: 226. Invert Binary Tree
- * URL: https://leetcode.com/problems/invert-binary-tree/?spm=a2ty_o01.29997173.0.0.2292c921fXSBHT
- * Language: Problem List
+ * URL: https://leetcode.com/problems/invert-binary-tree/
+ * Language: Text
  * Difficulty: Easy
- * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-14T17:50:44.948Z
+ * Synced: 2026-12-29T18:32:48.170Z
  */
 
-public TreeNode invertTree(TreeNode root) {
-        // Base case: Agar node null hai, toh kuch nahi karna
-        if (root == null) {
-return null;
-        
-        
-        // Left aur Right subtree ko recursively invert karo
-        TreeNode left = invertTree(root.left);
-        TreeNode right = invertTree(root.right);
-class Solution {
-        
-        // Swap karo: Left mein right daalo, Right mein left daalo
-        root.left = right;
-        root.right = left;
-        
-        return root;
-    }
-}
+Input: root = [4,2,7,1,3,6,9]
+Output: [4,7,2,9,6,3,1]
