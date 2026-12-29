@@ -7,16 +7,10 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-29T18:24:50.091Z
+ * Synced: 2026-12-29T18:24:52.979Z
  */
 
-class Solution {
-    public List<Integer> rightSideView(TreeNode root) {
-        List<Integer> ans = new ArrayList<>();
-        // Empty tree
-        if (root == null) return ans;
-        
-        Queue<TreeNode> queue = new LinkedList<>();
+Queue<TreeNode> queue = new LinkedList<>();
         queue.offer(root);
 
         while (!queue.isEmpty()) {
@@ -31,3 +25,9 @@ class Solution {
                 // Current level ka last node
                 if (i == size - 1) {
                     ans.add(node.val);
+                }
+
+                // Left child
+                if (node.left != null)  queue.offer(node.left);
+            
+                // Right child
