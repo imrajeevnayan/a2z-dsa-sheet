@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 279. Perfect Squares
+ * URL: https://leetcode.com/problems/perfect-squares/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-29T18:34:02.381Z
+ */
+
+Input: n = 12
+Output: 3
+Explanation: 12 = 4 + 4 + 4.
