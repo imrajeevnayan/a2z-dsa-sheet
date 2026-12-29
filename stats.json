@@ -1,12 +1,12 @@
 {
-  "totalSolved": 595,
-  "currentStreak": 31,
+  "totalSolved": 596,
+  "currentStreak": 1,
   "maxStreak": 36,
-  "lastSyncDate": "2026-12-28",
-  "todayCount": 4,
+  "lastSyncDate": "2026-12-30",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 219,
-    "medium": 316,
+    "medium": 317,
     "hard": 37,
     "basic": 23
   },
@@ -605,7 +605,8 @@
     "LeetCode_Clone_Graph": true,
     "LeetCode_All_Elements_in_Two_Binary_Search_Trees": true,
     "GeeksForGeeks_Sum_of_Subarray_Ranges": true,
-    "GeeksForGeeks_Count_Pair_Sum_in_2_Arrays": true
+    "GeeksForGeeks_Count_Pair_Sum_in_2_Arrays": true,
+    "LeetCode_Perfect_Squares": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -699,7 +700,8 @@
     "2026-12-25": 6,
     "2026-12-26": 3,
     "2026-12-27": 11,
-    "2026-12-28": 4
+    "2026-12-28": 4,
+    "2026-12-30": 1
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1293,6 +1295,7 @@
     "Clone Graph",
     "All Elements in Two Binary Search Trees",
     "Sum of Subarray Ranges",
-    "Count Pair Sum in 2 Arrays"
+    "Count Pair Sum in 2 Arrays",
+    "Perfect Squares"
   ]
 }
