@@ -2,14 +2,25 @@
  * Platform: LeetCode
  * Problem: 279. Perfect Squares
  * URL: https://leetcode.com/problems/perfect-squares/
- * Language: Text
+ * Language: Top 100 Liked
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-29T18:34:02.381Z
+ * Synced: 2026-12-29T18:35:46.528Z
  */
 
-Input: n = 12
-Output: 3
-Explanation: 12 = 4 + 4 + 4.
+class Solution {
+    public int numSquares(int n) {
+        int[] dp = new int[n + 1];
+        Arrays.fill(dp, Integer.MAX_VALUE);
+        dp[0] = 0;
+        
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j * j <= i; j++) {
+                dp[i] = Math.min(dp[i], dp[i - j * j] + 1);
+            }
+        }
+        return dp[n];
+    }
+}
