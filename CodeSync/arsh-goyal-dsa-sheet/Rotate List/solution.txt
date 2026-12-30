@@ -1,0 +1,28 @@
+/*
+ * Platform: LeetCode
+ * Problem: Rotate List
+ * URL: https://leetcode.com/problems/valid-number/
+ * Language: Problem List
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-30T19:08:10.309Z
+ */
+
+class Solution {
+    public ListNode rotateRight(ListNode head, int k) {
+        // 1. Edge Cases Handle Karo (Safety First!)
+        if (head == null || head.next == null || k == 0) return head;
+        
+        // 2. Length Find Karo aur Tail Node Pakdo
+        ListNode tail = head;
+        int length = 1;
+        while (tail.next != null) {
+            tail = tail.next;
+            length++;
+        }
+
+        // 3. Effective K Calculate Karo (Optimization)
+        k = k % length;
+        if
