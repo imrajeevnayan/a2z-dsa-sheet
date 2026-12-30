@@ -7,16 +7,9 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-30T18:31:05.518Z
+ * Synced: 2026-12-30T18:31:02.932Z
  */
 
-class Solution {
-    public int lengthOfLastWord(String s) {
-        int count=0;
-        for(int i=s.length()-1;i>=0;i--){
-            if(s.charAt(i)!=' ')count++;
-            else if (count > 0) break;
-            }
-        return count;
-    }
-}
+Input: s = "Hello World"
+Output: 5
+Explanation: The last word is "World" with length 5.
