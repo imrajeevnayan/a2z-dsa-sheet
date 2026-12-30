@@ -1,14 +1,14 @@
 {
-  "totalSolved": 602,
+  "totalSolved": 603,
   "currentStreak": 2,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 220,
     "medium": 321,
     "hard": 38,
-    "basic": 23
+    "basic": 24
   },
   "syncedProblems": {
     "GeeksForGeeks_Check_Level_Anagrams_in_Binary_Trees": true,
@@ -612,7 +612,8 @@
     "LeetCode_Subarray_Sum_Equals_K": true,
     "GeeksForGeeks_Bridge_and_Torch": true,
     "LeetCode_Longest_Consecutive_Sequence": true,
-    "GeeksForGeeks_Count_Digits_in_Number": true
+    "GeeksForGeeks_Count_Digits_in_Number": true,
+    "GeeksForGeeks_Power_of_2": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -708,7 +709,7 @@
     "2026-12-27": 11,
     "2026-12-28": 4,
     "2026-12-30": 6,
-    "2026-12-31": 1
+    "2026-12-31": 2
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1309,6 +1310,7 @@
     "Subarray Sum Equals K",
     "Bridge and Torch",
     "Longest Consecutive Sequence",
-    "Count Digits in Number"
+    "Count Digits in Number",
+    "Power of 2"
   ]
 }
