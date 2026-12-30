@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 128. Longest Consecutive Sequence
+ * URL: https://leetcode.com/problems/longest-consecutive-sequence/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-30T11:38:27.845Z
+ */
+
+Input: nums = [100,4,200,1,3,2]
+Output: 4
+Explanation: The longest consecutive elements sequence is [1, 2, 3, 4]. Therefore its length is 4.
