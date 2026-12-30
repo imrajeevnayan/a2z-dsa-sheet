@@ -1,0 +1,23 @@
+/*
+ * Platform: Coding Ninjas (Code360)
+ * Problem: Similar Strings
+ * URL: https://www.naukri.com/code360/problems/similar-strings_1821877
+ * Language: Java (17)
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-30T12:31:35.366Z
+ */
+
+import java.util.* ;
+import java.io.*; 
+ 
+public class Solution {
+    
+    public static int[] similarStrings(int n, String a, String b, String c) {
+        // Write your code here
+ 
+    }
+    
+}
