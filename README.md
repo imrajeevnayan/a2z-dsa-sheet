@@ -635,3 +635,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 596 | [Sum of Subarray Ranges](https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1) | GeeksForGeeks | Medium | 28 Dec 2026 | 12:51 pm |
 | 597 | [Count Pair Sum in 2 Arrays](https://www.geeksforgeeks.org/problems/count-pair-sum5956/1?source=explore) | GeeksForGeeks | Easy | 28 Dec 2026 | 12:52 pm |
 | 598 | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | LeetCode | Medium | 30 Dec 2026 | 12:06 am |
+| 599 | [Coin Change](https://leetcode.com/problems/coin-change/) | LeetCode | Medium | 30 Dec 2026 | 12:44 pm |
