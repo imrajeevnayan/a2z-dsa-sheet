@@ -7,17 +7,48 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-30T12:31:35.366Z
+ * Synced: 2026-12-30T12:32:23.353Z
  */
 
-import java.util.* ;
-import java.io.*; 
+temp = im[i];
+                im[i] = im[j];
+                im[j] = temp;
+            }
+        }
  
-public class Solution {
-    
-    public static int[] similarStrings(int n, String a, String b, String c) {
-        // Write your code here
+        for (int len = 2; len <= n; len <<= 1) {
+            double angle = 2 * Math.PI / len * (invert ? -1 : 1);
+            double wr = Math.cos(angle);
+            double wi = Math.sin(angle);
  
+            for (int i = 0; i < n; i += len) {
+                double ur = 1, ui = 0;
+ 
+                for (int j = 0; j < len / 2; j++) {
+                    int x = i + j;
+                    int y = x + len / 2;
+ 
+                    double vr = re[y] * ur - im[y] * ui;
+                    double vi = re[y] * ui + im[y] * ur;
+ 
+                    re[y] = re[x] - vr;
+                    im[y] = im[x] - vi;
+ 
+                    re[x] += vr;
+                    im[x] += vi;
+ 
+                    double nextR = ur * wr - ui * wi;
+                    ui = ur * wi + ui * wr;
+                    ur = nextR;
+                }
+            }
+        }
+ 
+        if (invert) {
+            for (int i = 0; i < n; i++) {
+                re[i] /= n;
+                im[i] /= n;
+            }
+        }
     }
-    
 }
