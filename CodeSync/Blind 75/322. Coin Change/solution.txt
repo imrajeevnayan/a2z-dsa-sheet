@@ -5,29 +5,22 @@
  * Language: Top 100 Liked
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-30T07:13:12.563Z
+ * Synced: 2026-12-30T07:14:35.848Z
  */
 
 class Solution {
-    static int solve(int[] coins, int amount, int[] dp) {
-    if (amount == 0) return 0;
-    if (amount < 0) return Integer.MAX_VALUE - 1;
-    if (dp[amount] != -1) return dp[amount];
-
-    int minCoins = Integer.MAX_VALUE - 1;
-
-    // LOOP: This explores every possible "branch" in your tree
-    for (int coin : coins) {
-        int result = solve(coins, amount - coin, dp);
-        
-        // Only consider the result if it's a valid path
-        if (result != Integer.MAX_VALUE - 1) {
-            minCoins = Math.min(minCoins, 1 + result);
-        }
-    }
-
-    return dp[amount] = minCoins;
-}
     public int coinChange(int[] coins, int amount) {
+        int[] dp = new int[amount + 1];
+        Arrays.fill(dp, amount + 1);
+        dp[0] = 0;
+
+        for (int i = 1; i <= amount; i++) {
+            for (int coin : coins) {
+                if (coin <= i) dp[i] = Math.min(dp[i], dp[i - coin] + 1);
+            }
+        }
+        return dp[amount] > amount ? -1 : dp[amount];
+    }
+}
