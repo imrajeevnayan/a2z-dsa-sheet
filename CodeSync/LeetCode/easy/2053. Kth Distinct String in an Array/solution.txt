@@ -7,20 +7,24 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-30T07:16:04.647Z
+ * Synced: 2026-12-30T07:16:21.625Z
  */
 
 class Solution {
     public String kthDistinct(String[] arr, int k) {
-        Map<String, Integer> map = new HashMap<>();
-     for (String str : arr) map.put(str, map.getOrDefault(str, 0) + 1);
+        HashMap<String, Integer> map = new HashMap<>();
+
+        for (String s : arr) {
+            map.put(s, map.getOrDefault(s, 0) + 1);
         
-        for (String str : arr) {
-            if (map.get(str) == 1) {
+
+        for (String s : arr) {
+            if (map.get(s) == 1) {
                 k--;
-           if (k == 0)  return str;     
-             }
-        } 
+                if (k == 0) return s;
+            }
+        }
+
         return "";
     }
 }
