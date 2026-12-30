@@ -7,18 +7,19 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-30T19:11:04.560Z
+ * Synced: 2026-12-30T19:11:04.847Z
  */
 
 class Solution {
-    public int[] plusOne(int[] digits) {
-        int n = digits.length;
-
-        // Last digit se start karenge
-        for (int i = n - 1; i >= 0; i--) {
-
-            // Agar digit 9 se chhota hai, toh 1 add karke return
-            if (digits[i] < 9) {
-                digits[i]++;
-                return digits;
+    public boolean search(int[] nums, int target) {
+        int low = 0,high = nums.length - 1,ans = -1;
+        while (low <= high) {
+            int mid = low + (high - low) / 2;
+            // Target found
+            if (nums[mid] == target) {
+                ans = mid;
+                break;
             }
+            // Duplicate ambiguity
+            if (nums[low] == nums[mid] && nums[mid] == nums[high]) {
+                low++;
