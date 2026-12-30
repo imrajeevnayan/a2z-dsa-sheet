@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 66. Plus One
+ * URL: https://leetcode.com/problems/plus-one/
+ * Language: Problem List
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-30T19:08:18.348Z
+ */
+
+class Solution {
+    public int[] plusOne(int[] digits) {
+        
+    }
+}
