@@ -4,10 +4,10 @@
  * URL: https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1
  * Language: class Solution: def checkKthBit(self, n, k): return (n & (1 << k))
  * Difficulty: Unknown
- * Topics: Uncategorized
+ * Topics: Expected Complexities, Company Tags Microsoft, Company Tags, Microsoft, Topic Tags, Bit Magic, Related Articles, Check Whether K Th Bit Set Not
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-07-07T19:26:41.211Z
+ * Synced: 2026-12-30T19:06:40.213Z
  */
 
 class CheckBit {
