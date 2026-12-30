@@ -5,9 +5,9 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-30T19:08:50.384Z
+ * Synced: 2026-12-30T19:09:49.588Z
  */
 
 class Solution {
@@ -23,7 +23,3 @@ class Solution {
         }
 
         int[] ans = new int[n + 1];
-        ans[0] = 1;
-        return ans;
-    }
-}
