@@ -641,4 +641,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 602 | [Bridge and Torch](https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1) | GeeksForGeeks | Medium | 30 Dec 2026 | 12:49 pm |
 | 603 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | LeetCode | Medium | 30 Dec 2026 | 05:08 pm |
 | 604 | [Count Digits in Number](https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1?source=explore) | GeeksForGeeks | Easy | 31 Dec 2026 | 12:34 am |
-| 605 | [Power of 2](https://www.geeksforgeeks.org/problems/power-of-2-1587115620/1?source=explore) | GeeksForGeeks | Basic | 31 Dec 2026 | 12:35 am |
+| 605 | [Check K-th Bit](https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1?source=explore) | GeeksForGeeks | Basic | 31 Dec 2026 | 12:36 am |

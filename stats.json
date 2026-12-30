@@ -613,7 +613,7 @@
     "GeeksForGeeks_Bridge_and_Torch": true,
     "LeetCode_Longest_Consecutive_Sequence": true,
     "GeeksForGeeks_Count_Digits_in_Number": true,
-    "GeeksForGeeks_Power_of_2": true
+    "GeeksForGeeks_Check_K-th_Bit": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -1311,6 +1311,6 @@
     "Bridge and Torch",
     "Longest Consecutive Sequence",
     "Count Digits in Number",
-    "Power of 2"
+    "Check K-th Bit"
   ]
 }
