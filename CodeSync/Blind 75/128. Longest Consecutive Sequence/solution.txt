@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: 1 ms
  * Memory: N/A
- * Synced: 2026-12-30T11:39:19.639Z
+ * Synced: 2026-12-30T11:39:56.491Z
  */
 
 int maxLen = 0;
@@ -22,10 +22,12 @@ int maxLen = 0;
                     count++;
                 }
 
+
+        Set<Integer> set = new HashSet<>();
+        for (int num : nums) set.add(num);
                 maxLen = Math.max(maxLen, count);
             }
         }
 
         return maxLen;
     }
-}
