@@ -1,0 +1,21 @@
+/*
+ * Platform: LeetCode
+ * Problem: Plus One
+ * URL: https://leetcode.com/problems/search-in-rotated-sorted-array-ii/
+ * Language: Problem List
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-30T19:11:03.727Z
+ */
+
+banao
+        int[] ans = new int[n + 1];
+
+        // Pehla digit 1 hoga, baaki automatically 0 honge
+        ans[0] = 1;
+
+        return ans;
+    }
+}
