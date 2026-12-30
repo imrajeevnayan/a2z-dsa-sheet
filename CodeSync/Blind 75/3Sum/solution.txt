@@ -1,38 +1,27 @@
 /*
- * Platform: LeetCode
+ * Platform: NeetCode
  * Problem: 3Sum
- * URL: https://leetcode.com/problems/3sum/
- * Language: Problem List
+ * URL: https://neetcode.io/problems/three-integer-sum/question
+ * Language: nums
  * Difficulty: Medium
- * Topics: Array, Two Pointers, Sorting
- * Runtime: 1 ms
- * Memory: 59.18 MB
- * Synced: 2026-09-18T12:43:31.786Z
+ * Topics: Medium Topics Company Tags Hints, Array Two Pointers Sorting, Array, Two Pointers, Sorting, Company Tags
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-30T12:20:56.520Z
  */
 
-}
-                    
-                        left++;
-                    // Left ke duplicates skip karo
-                    while (left < right && nums[left] == nums[left + 1]) {
-                    result.add(Arrays.asList(nums[i], nums[left], nums[right]));
-                    
-                if (sum == 0) {
-                    // Triplet mil gaya
-                int sum = nums[i] + nums[left] + nums[right];
-                
-            int left = i + 1, right = nums.length - 1;
-            while (left < right) {
-            if (nums[i] > 0) break;
-            // Agar current number positive ho gaya to aage kuch nahi milega
-            
-            }
-                continue;
-            if (i > 0 && nums[i] == nums[i - 1]) {
-            // Duplicate skip karo (same number dobara mat lo)
-        for (int i = 0; i < nums.length - 2; i++) {
-        
-        Arrays.sort(nums);
-        List<List<Integer>> result = new ArrayList<>();
-    public List<List<Integer>> threeSum(int[] nums) {
 class Solution {
+    public List<List<Integer>> threeSum(int[] nums) {
+        Set<List<Integer>>res=new HashSet<>();
+        Arrays.sort(nums);
+        for(int i=0;i<nums.length-2;i++){
+            Set<Integer>set=new HashSet<>();
+            for(int j=i+1;j<nums.length;j++){
+                int third=-(nums[i]+nums[j]);
+                if(set.contains(third))res.add(Arrays.asList(nums[i],nums[j],third));
+                set.add(nums[j]);
+            }
+        }
+        return new ArrayList<>(res);
+    }
+}
