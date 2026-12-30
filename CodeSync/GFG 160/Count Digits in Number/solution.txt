@@ -1,0 +1,18 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Count Digits in Number
+ * URL: https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Recursion, Related Articles, Program Count Digits Integer 3 Different Methods
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-30T19:03:48.014Z
+ */
+
+class Solution {
+    public int countDigits(int n) {
+        // Code here
+        
+    }
+}
