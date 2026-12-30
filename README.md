@@ -638,3 +638,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 599 | [Coin Change](https://leetcode.com/problems/coin-change/) | LeetCode | Medium | 30 Dec 2026 | 12:44 pm |
 | 600 | [Minimum Cost to Split an Array](https://leetcode.com/problems/minimum-cost-to-split-an-array/) | LeetCode | Hard | 30 Dec 2026 | 12:45 pm |
 | 601 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | LeetCode | Medium | 30 Dec 2026 | 12:47 pm |
+| 602 | [Bridge and Torch](https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1) | GeeksForGeeks | Medium | 30 Dec 2026 | 12:49 pm |
