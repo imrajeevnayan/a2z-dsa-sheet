@@ -1,0 +1,18 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Check K-th Bit
+ * URL: https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags Microsoft, Company Tags, Microsoft, Topic Tags, Bit Magic, Related Articles, Check Whether K Th Bit Set Not
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-30T19:06:09.539Z
+ */
+
+class CheckBit {
+    static boolean checkKthBit(int n, int k) {
+        // code here
+        
+    }
+}
