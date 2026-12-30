@@ -1,13 +1,13 @@
 /*
  * Platform: NeetCode
  * Problem: Edit Profile
- * URL: https://neetcode.io/user/DormantEnt354/edit
+ * URL: https://neetcode.io/problems/sliding-window-maximum/question
  * Language: Accepted Only
  * Difficulty: Unknown
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-30T12:19:54.861Z
+ * Synced: 2026-12-30T12:35:39.188Z
  */
 
 model/attention.py
