@@ -5,8 +5,8 @@
   "lastSyncDate": "2026-12-31",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 219,
-    "medium": 322,
+    "easy": 220,
+    "medium": 321,
     "hard": 38,
     "basic": 23
   },
@@ -612,7 +612,7 @@
     "LeetCode_Subarray_Sum_Equals_K": true,
     "GeeksForGeeks_Bridge_and_Torch": true,
     "LeetCode_Longest_Consecutive_Sequence": true,
-    "GeeksForGeeks_Initial_Arrangement_of_Cards": true
+    "GeeksForGeeks_Count_Digits_in_Number": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -1309,6 +1309,6 @@
     "Subarray Sum Equals K",
     "Bridge and Torch",
     "Longest Consecutive Sequence",
-    "Initial Arrangement of Cards"
+    "Count Digits in Number"
   ]
 }
