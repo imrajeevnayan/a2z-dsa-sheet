@@ -7,13 +7,13 @@
  * Topics: Expected Complexities, Company Tags, VMWare, Zoho, Flipkart, Morgan Stanley, Amazon, Microsoft
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-30T07:32:15.954Z
+ * Synced: 2026-12-30T07:32:20.045Z
  */
 
 class Solution {
     int getMiddle(Node head) {
         Node fast=slow=head;
-        while(fast.next)
+        while(fast.next!=null &)
         
     }
 }
