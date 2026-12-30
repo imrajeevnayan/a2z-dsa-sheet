@@ -1,12 +1,12 @@
 {
-  "totalSolved": 600,
+  "totalSolved": 601,
   "currentStreak": 1,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-30",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 219,
-    "medium": 320,
+    "medium": 321,
     "hard": 38,
     "basic": 23
   },
@@ -610,7 +610,8 @@
     "LeetCode_Coin_Change": true,
     "LeetCode_Minimum_Cost_to_Split_an_Array": true,
     "LeetCode_Subarray_Sum_Equals_K": true,
-    "GeeksForGeeks_Bridge_and_Torch": true
+    "GeeksForGeeks_Bridge_and_Torch": true,
+    "LeetCode_Longest_Consecutive_Sequence": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -705,7 +706,7 @@
     "2026-12-26": 3,
     "2026-12-27": 11,
     "2026-12-28": 4,
-    "2026-12-30": 5
+    "2026-12-30": 6
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1304,6 +1305,7 @@
     "Coin Change",
     "Minimum Cost to Split an Array",
     "Subarray Sum Equals K",
-    "Bridge and Torch"
+    "Bridge and Torch",
+    "Longest Consecutive Sequence"
   ]
 }

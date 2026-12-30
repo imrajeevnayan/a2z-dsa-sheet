@@ -639,3 +639,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 600 | [Minimum Cost to Split an Array](https://leetcode.com/problems/minimum-cost-to-split-an-array/) | LeetCode | Hard | 30 Dec 2026 | 12:45 pm |
 | 601 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | LeetCode | Medium | 30 Dec 2026 | 12:47 pm |
 | 602 | [Bridge and Torch](https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1) | GeeksForGeeks | Medium | 30 Dec 2026 | 12:49 pm |
+| 603 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | LeetCode | Medium | 30 Dec 2026 | 05:08 pm |
