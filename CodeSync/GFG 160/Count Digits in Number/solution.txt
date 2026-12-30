@@ -7,12 +7,9 @@
  * Topics: Expected Complexities, Topic Tags, Recursion, Related Articles, Program Count Digits Integer 3 Different Methods
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-30T19:03:48.014Z
+ * Synced: 2026-12-30T19:03:50.540Z
  */
 
-class Solution {
-    public int countDigits(int n) {
-        // Code here
-        
-    }
-}
+Input: n = 1567
+Output: 4
+Explanation: There are 4 digits in 1567, which are 1, 5, 6 and 7.
