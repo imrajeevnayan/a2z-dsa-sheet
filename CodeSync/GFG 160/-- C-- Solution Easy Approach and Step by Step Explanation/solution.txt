@@ -1,55 +1,35 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: 🌟 C++ Solution || Easy Approach and Step by Step Explanation
- * URL: https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1
- * Language: vector<int> shortestPath(int n, int m, vector<vector<int>>& edges) { vector<vector<pair<int,int>>> adj(n+1); for(auto &it:edges){ adj[it[0]].push_back({it[1],it[2]}); adj[it[1]].push_back({it[0],it[2]}); } priority_queue<pair<int,int>, vector<pair<int,int>>, greater<pair<int,int>>> pq; vector<int> dist(n+1,1e9), parent(n+1); for(int i=1;i<=n;i++) parent[i] = i; vector<int>vis(n+1,0); dist[1] = 0; pq.push({0,1}); while(!pq.empty()){ auto it = pq.top(); int dis = it.first; int node = it.second; pq.pop(); if(vis[node]) continue; vis[node]=1; for(auto &it:adj[node]){ int adjNode = it.first; int edW = it.second; if(dis + edW < dist[adjNode]){ dist[adjNode] = dis + edW; pq.push({dist[adjNode],adjNode}); parent[adjNode] = node; } } } if(dist[n]==1e9) return {-1}; vector<int> path; int node = n; while(parent[node] != node){ path.push_back(node); node = parent[node]; } path.push_back(1); path.push_back(dist[n]); reverse(path.begin(),path.end()); return path; }
+ * URL: https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1
+ * Language: class Solution { public: int findMin(int n, vector<int>& times) { if(n == 1) return times[0]; if(n == 2) return max(times[0], times[1]); if(n == 3) return times[0]+times[1]+times[2]; int choice1 = 2*times[0]+times[n-1]+times[n-2]; int choice2 = times[0]+2*times[1]+times[n-1]; return min(choice1, choice2)+findMin(n-2, times); } int minTime(vector<int>& times) { sort(times.begin(), times.end()); return findMin(times.size(), times); } };
  * Difficulty: Unknown
- * Topics: Expected Complexities, Topic Tags, Graph, Related Articles, Shortest Path In An Undirected Graph
+ * Topics: Expected Complexities, Topic Tags, Dynamic Programming, Related Articles, Program Bridge Torch Problem
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-18T10:31:42.540Z
+ * Synced: 2026-12-30T07:19:57.432Z
  */
 
-import java.util.*;
-
 class Solution {
-    public ArrayList<Integer> shortestPath(
-            ArrayList<ArrayList<ArrayList<Integer>>> adj,
-            int src, int dest) {
+    public int minTime(int[] times) {
+        Arrays.sort(times);
+        int n = times.length;
+        int ans = 0;
 
-        int n = adj.size();
-        long[] dist = new long[n + 1];
-        Arrays.fill(dist, Long.MAX_VALUE);
+        while (n > 3) {
+            int a = times[0];
+            int b = times[1];
+            int y = times[n - 2];
+            int z = times[n - 1];
 
-        PriorityQueue<long[]> pq =
-            new PriorityQueue<>((a, b) -> Long.compare(a[0], b[0]));
-
-        dist[dest] = 0;
-        pq.offer(new long[]{0, dest});
-
-        while (!pq.isEmpty()) {
-            long[] curr = pq.poll();
-            long d = curr[0];
-            int u = (int) curr[1];
-
-            if (d > dist[u]) continue;
-
-            for (ArrayList<Integer> edge : adj.get(u - 1)) {
-                int v = edge.get(0);
-                int w = edge.get(1);
-
-                if (dist[u] + w < dist[v]) {
-                    dist[v] = dist[u] + w;
-                    pq.offer(new long[]{dist[v], v});
-                }
-            }
+            ans += Math.min(a + 2 * b + z, 2 * a + y + z);
+            n -= 2;
         }
 
-        ArrayList<Integer> path = new ArrayList<>();
+        if (n == 3) ans += times[0] + times[1] + times[2];
+        else if (n == 2) ans += times[1];
+        else if (n == 1) ans += times[0];
 
-        if (dist[src] == Long.MAX_VALUE) {
-            path.add(-1);
-            return path;
-        }
-
-        int u = src;
+        return ans;
+    }
+}
