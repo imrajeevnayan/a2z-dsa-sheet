@@ -5,9 +5,9 @@
  * Language: Top Interview 150
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-30T19:38:51.711Z
+ * Synced: 2026-12-30T19:42:51.236Z
  */
 
 class Solution {
