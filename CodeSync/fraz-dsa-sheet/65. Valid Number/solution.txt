@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 65. Valid Number
+ * URL: https://leetcode.com/problems/valid-number/
+ * Language: Problem List
+ * Difficulty: Hard
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-30T19:08:17.099Z
+ */
+
+class Solution {
+    public boolean isNumber(String s) {
+        
+    }
+}
