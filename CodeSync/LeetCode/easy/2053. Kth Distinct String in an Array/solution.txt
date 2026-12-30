@@ -2,12 +2,12 @@
  * Platform: LeetCode
  * Problem: 2053. Kth Distinct String in an Array
  * URL: https://leetcode.com/problems/kth-distinct-string-in-an-array/
- * Language: Problem List
+ * Language: Daily Question
  * Difficulty: Easy
- * Topics: Array, Hash Table, String, Counting
- * Runtime: 0 ms
- * Memory: 45.46 MB
- * Synced: 2026-12-03T14:56:10.631Z
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-30T07:16:04.647Z
  */
 
 class Solution {
