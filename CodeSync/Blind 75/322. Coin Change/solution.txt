@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 322. Coin Change
+ * URL: https://leetcode.com/problems/coin-change/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-30T07:13:09.858Z
+ */
+
+Input: coins = [1,2,5], amount = 11
+Output: 3
+Explanation: 11 = 5 + 5 + 1
