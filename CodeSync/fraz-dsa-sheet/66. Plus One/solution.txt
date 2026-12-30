@@ -7,19 +7,20 @@
  * Topics: Uncategorized
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-30T19:10:29.992Z
+ * Synced: 2026-12-30T19:10:40.556Z
  */
 
-}
-            // Agar digit 9 hai, toh 0 karo aur carry aage jayega
+// Agar digit 9 hai, toh 0 karo aur carry aage jayega
             digits[i] = 0;
-        }
+            }
 
-        // Agar saare digits 9 the, toh ek extra size ka array banao
-        int[] ans = new int[n + 1];
+                return digits;
+                digits[i]++;
+            if (digits[i] < 9) {
+            // Agar digit 9 se chhota hai, toh 1 add karke return
 
-        // Pehla digit 1 hoga, baaki automatically 0 honge
-        ans[0] = 1;
+        for (int i = n - 1; i >= 0; i--) {
+        int n = digits.length;
 
-        return ans;
-    }
+        // Last digit se start karenge
+    public int[] plusOne(int[] digits) {
