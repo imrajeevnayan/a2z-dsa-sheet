@@ -636,3 +636,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 597 | [Count Pair Sum in 2 Arrays](https://www.geeksforgeeks.org/problems/count-pair-sum5956/1?source=explore) | GeeksForGeeks | Easy | 28 Dec 2026 | 12:52 pm |
 | 598 | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | LeetCode | Medium | 30 Dec 2026 | 12:06 am |
 | 599 | [Coin Change](https://leetcode.com/problems/coin-change/) | LeetCode | Medium | 30 Dec 2026 | 12:44 pm |
+| 600 | [Minimum Cost to Split an Array](https://leetcode.com/problems/minimum-cost-to-split-an-array/) | LeetCode | Hard | 30 Dec 2026 | 12:45 pm |

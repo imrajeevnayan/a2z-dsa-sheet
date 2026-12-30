@@ -1,13 +1,13 @@
 {
-  "totalSolved": 597,
+  "totalSolved": 598,
   "currentStreak": 1,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-30",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 219,
     "medium": 318,
-    "hard": 37,
+    "hard": 38,
     "basic": 23
   },
   "syncedProblems": {
@@ -607,7 +607,8 @@
     "GeeksForGeeks_Sum_of_Subarray_Ranges": true,
     "GeeksForGeeks_Count_Pair_Sum_in_2_Arrays": true,
     "LeetCode_Perfect_Squares": true,
-    "LeetCode_Coin_Change": true
+    "LeetCode_Coin_Change": true,
+    "LeetCode_Minimum_Cost_to_Split_an_Array": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -702,7 +703,7 @@
     "2026-12-26": 3,
     "2026-12-27": 11,
     "2026-12-28": 4,
-    "2026-12-30": 2
+    "2026-12-30": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1298,6 +1299,7 @@
     "Sum of Subarray Ranges",
     "Count Pair Sum in 2 Arrays",
     "Perfect Squares",
-    "Coin Change"
+    "Coin Change",
+    "Minimum Cost to Split an Array"
   ]
 }
