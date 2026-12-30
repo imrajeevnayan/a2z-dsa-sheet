@@ -7,14 +7,10 @@
  * Topics: Uncategorized
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-30T19:10:27.995Z
+ * Synced: 2026-12-30T19:10:29.992Z
  */
 
-return digits;
-            }
-            if (digits[i] < 9) {
-                digits[i]++;
-            // Agar digit 9 se chhota hai, toh 1 add karke return
+}
             // Agar digit 9 hai, toh 0 karo aur carry aage jayega
             digits[i] = 0;
         }
@@ -23,3 +19,7 @@ return digits;
         int[] ans = new int[n + 1];
 
         // Pehla digit 1 hoga, baaki automatically 0 honge
+        ans[0] = 1;
+
+        return ans;
+    }
