@@ -7,25 +7,25 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:41:21.365Z
+ * Synced: 2026-12-31T10:42:11.709Z
  */
 
-/**
- * Definition for a binary tree node.
- * public class TreeNode {
- *     int val;
- *     TreeNode left;
- *     TreeNode right;
- *     TreeNode() {}
- *     TreeNode(int val) { this.val = val; }
- *     TreeNode(int val, TreeNode left, TreeNode right) {
- *         this.val = val;
- *         this.left = left;
- *         this.right = right;
- *     }
- * }
- */
-class Solution {
+}
+        }
+
+            if (map.get(sum) == maxFreq) {
+                ans.add(sum);
+        for (int sum : map.keySet()) {
+
+        List<Integer> ans = new ArrayList<>();
+
+        dfs(root);
+        if (root == null) return new int[0];
+
     public int[] findFrequentTreeSum(TreeNode root) {
-        
-    }
+
+    int maxFreq = 0;
+    Map<Integer, Integer> map = new HashMap<>();
+class Solution {
+
+        int[] res = new int[ans.size()];
