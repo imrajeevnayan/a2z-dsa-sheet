@@ -1,14 +1,14 @@
 {
-  "totalSolved": 620,
+  "totalSolved": 621,
   "currentStreak": 2,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 19,
+  "todayCount": 20,
   "difficultyCounts": {
     "easy": 231,
     "medium": 327,
     "hard": 38,
-    "basic": 24
+    "basic": 25
   },
   "syncedProblems": {
     "GeeksForGeeks_Check_Level_Anagrams_in_Binary_Trees": true,
@@ -630,7 +630,8 @@
     "GeeksForGeeks_Sorting_All_Except_One": true,
     "GeeksForGeeks_Max_Sum_of_Products_from_Two_Arrays": true,
     "LeetCode_Market_Analysis_I": true,
-    "LeetCode_Sales_Analysis_III": true
+    "LeetCode_Sales_Analysis_III": true,
+    "GeeksForGeeks_Palindrome_String": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -726,7 +727,7 @@
     "2026-12-27": 11,
     "2026-12-28": 4,
     "2026-12-30": 6,
-    "2026-12-31": 19
+    "2026-12-31": 20
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1345,6 +1346,7 @@
     "Sorting All Except One",
     "Max Sum of Products from Two Arrays",
     "Market Analysis I",
-    "Sales Analysis III"
+    "Sales Analysis III",
+    "Palindrome String"
   ]
 }
