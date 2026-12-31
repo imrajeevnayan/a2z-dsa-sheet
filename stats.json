@@ -1,11 +1,11 @@
 {
-  "totalSolved": 616,
+  "totalSolved": 617,
   "currentStreak": 2,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 15,
+  "todayCount": 16,
   "difficultyCounts": {
-    "easy": 228,
+    "easy": 229,
     "medium": 326,
     "hard": 38,
     "basic": 24
@@ -626,7 +626,8 @@
     "LeetCode_Compare_Version_Numbers": true,
     "GeeksForGeeks_Row_with_Minimum_1s": true,
     "GeeksForGeeks_Minimum_Difference_in_an_Array": true,
-    "GeeksForGeeks_Merge_two_Unsorted_Arrays": true
+    "GeeksForGeeks_Merge_two_Unsorted_Arrays": true,
+    "GeeksForGeeks_Sorting_All_Except_One": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -722,7 +723,7 @@
     "2026-12-27": 11,
     "2026-12-28": 4,
     "2026-12-30": 6,
-    "2026-12-31": 15
+    "2026-12-31": 16
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1337,6 +1338,7 @@
     "Compare Version Numbers",
     "Row with Minimum 1s",
     "Minimum Difference in an Array",
-    "Merge two Unsorted Arrays"
+    "Merge two Unsorted Arrays",
+    "Sorting All Except One"
   ]
 }

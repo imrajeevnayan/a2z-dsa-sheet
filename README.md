@@ -655,3 +655,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 616 | [Row with Minimum 1s](https://www.geeksforgeeks.org/problems/row-with-minimum-number-of-1s5430/1?source=explore) | GeeksForGeeks | Easy | 31 Dec 2026 | 09:57 pm |
 | 617 | [Minimum Difference in an Array](https://www.geeksforgeeks.org/problems/minimum-difference-in-an-array/1?source=explore) | GeeksForGeeks | Easy | 31 Dec 2026 | 10:00 pm |
 | 618 | [Merge two Unsorted Arrays](https://www.geeksforgeeks.org/problems/merging-two-unsorted-arrays-in-sorted-order1020/1?source=explore) | GeeksForGeeks | Easy | 31 Dec 2026 | 10:01 pm |
+| 619 | [Sorting All Except One](https://www.geeksforgeeks.org/problems/sorting-all-array-elements-except-one4653/1?source=explore) | GeeksForGeeks | Easy | 31 Dec 2026 | 10:02 pm |
