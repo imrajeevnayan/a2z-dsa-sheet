@@ -1,0 +1,27 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Merge two Unsorted Arrays
+ * URL: https://www.geeksforgeeks.org/problems/merging-two-unsorted-arrays-in-sorted-order1020/1
+ * Language: Java (21)
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags FlipkartAmazonAmdocs, Company Tags, Flipkart, Amazon, Amdocs, Topic Tags, Arrays
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T16:31:48.004Z
+ */
+
+class Solution {
+    public int[] sortedMerge(int[] a, int[] b) {
+        int n = a.length, m = b.length;
+        int[] ans = new int[n + m];
+
+        for (int i = 0; i < n; i++)
+            ans[i] = a[i];
+
+        for (int i = 0; i < m; i++)
+            ans[n + i] = b[i];
+
+        Arrays.sort(ans);
+        return ans;
+    }
+}
