@@ -4,10 +4,10 @@
  * URL: https://leetcode.com/problems/even-odd-tree/
  * Language: Go
  * Difficulty: Medium
- * Topics: Tree, Breadth-First Search, Binary Tree
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T18:54:22.214Z
+ * Synced: 2026-12-31T10:39:13.644Z
  */
 
 Input: root = [1,10,4,3,null,7,9,12,8,6,null,null,2]
