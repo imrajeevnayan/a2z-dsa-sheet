@@ -1,12 +1,12 @@
 {
-  "totalSolved": 608,
+  "totalSolved": 609,
   "currentStreak": 2,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 7,
+  "todayCount": 8,
   "difficultyCounts": {
     "easy": 225,
-    "medium": 321,
+    "medium": 322,
     "hard": 38,
     "basic": 24
   },
@@ -618,7 +618,8 @@
     "LeetCode_Remove_Element": true,
     "LeetCode_Find_Center_of_Star_Graph": true,
     "LeetCode_Minimum_Absolute_Difference_in_BST": true,
-    "LeetCode_Increasing_Order_Search_Tree": true
+    "LeetCode_Increasing_Order_Search_Tree": true,
+    "LeetCode_Construct_Binary_Tree_from_Preorder_and_Postorder_Traversal": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -714,7 +715,7 @@
     "2026-12-27": 11,
     "2026-12-28": 4,
     "2026-12-30": 6,
-    "2026-12-31": 7
+    "2026-12-31": 8
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1321,6 +1322,7 @@
     "Remove Element",
     "Find Center of Star Graph",
     "Minimum Absolute Difference in BST",
-    "Increasing Order Search Tree"
+    "Increasing Order Search Tree",
+    "Construct Binary Tree from Preorder and Postorder Traversal"
   ]
 }
