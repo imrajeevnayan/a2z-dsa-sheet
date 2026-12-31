@@ -7,11 +7,9 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:59:19.865Z
+ * Synced: 2026-12-31T10:59:16.904Z
  */
 
-class Solution {
-    public String[] findRestaurant(String[] list1, String[] list2) {
-        
-    }
-}
+Input: list1 = ["Shogun","Tapioca Express","Burger King","KFC"], list2 = ["Piatti","The Grill at Torrey Pines","Hungry Hunter Steakhouse","Shogun"]
+Output: ["Shogun"]
+Explanation: The only common string is "Shogun".
