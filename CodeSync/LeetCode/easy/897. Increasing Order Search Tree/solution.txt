@@ -6,11 +6,17 @@
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: 0 ms
- * Memory: N/A
- * Synced: 2026-12-31T10:29:40.391Z
+ * Memory: 43.02 MB
+ * Synced: 2026-12-31T10:31:50.873Z
  */
 
-return dummy.right;
+class Solution {
+    TreeNode dummy = new TreeNode(0);
+    TreeNode curr = dummy;
+
+    public TreeNode increasingBST(TreeNode root) {
+        inorder(root);
+        return dummy.right;
     }
 
     void inorder(TreeNode root) {
@@ -23,9 +29,3 @@ return dummy.right;
         curr = root;
 
         inorder(root.right);
-    public TreeNode increasingBST(TreeNode root) {
-        inorder(root);
-    TreeNode curr = dummy;
-
-    }
-}
