@@ -5,27 +5,26 @@
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-31T10:42:40.851Z
+ * Runtime: 0 ms
+ * Memory: 47.39 MB
+ * Synced: 2026-12-31T10:42:59.361Z
  */
 
-int[] res = new int[ans.size()];
+int dfs(TreeNode root) {
+        if (root == null) return 0;
 
-            }
+        int left = dfs(root.left);
+        int right = dfs(root.right);
+
+        int sum = root.val + left + right;
+
+        map.put(sum, map.getOrDefault(sum, 0) + 1);
+        maxFreq = Math.max(maxFreq, map.get(sum));
+
+        return sum;
+    }
+}
+    }
+        return res;
         }
-
-            if (map.get(sum) == maxFreq) {
-                ans.add(sum);
-        for (int sum : map.keySet()) {
-
-        List<Integer> ans = new ArrayList<>();
-
-        dfs(root);
-
-        if (root == null) return new int[0];
-
-    public int[] findFrequentTreeSum(TreeNode root) {
-    Map<Integer, Integer> map = new HashMap<>();
-    int maxFreq = 0;
-class Solution {
+            res[i] = ans.get(i);
