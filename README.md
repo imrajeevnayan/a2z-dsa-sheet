@@ -650,3 +650,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 611 | [Construct Binary Tree from Preorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/) | LeetCode | Medium | 31 Dec 2026 | 04:03 pm |
 | 612 | [Validate Binary Tree Nodes](https://leetcode.com/problems/validate-binary-tree-nodes/) | LeetCode | Medium | 31 Dec 2026 | 04:05 pm |
 | 613 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | LeetCode | Medium | 31 Dec 2026 | 04:08 pm |
+| 614 | [Most Frequent Subtree Sum](https://leetcode.com/problems/most-frequent-subtree-sum/) | LeetCode | Medium | 31 Dec 2026 | 04:12 pm |
