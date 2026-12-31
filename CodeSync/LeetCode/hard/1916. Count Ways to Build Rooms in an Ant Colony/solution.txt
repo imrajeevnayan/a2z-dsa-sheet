@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1916. Count Ways to Build Rooms in an Ant Colony
+ * URL: https://leetcode.com/problems/count-ways-to-build-rooms-in-an-ant-colony/
+ * Language: Problem List
+ * Difficulty: Hard
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T04:30:52.097Z
+ */
+
+Input: prevRoom = [-1,0,1]
+Output: 1
+Explanation: There is only one way to build the additional rooms: 0 → 1 → 2
