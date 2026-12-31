@@ -1,0 +1,32 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Sorting All Except One
+ * URL: https://www.geeksforgeeks.org/problems/sorting-all-array-elements-except-one4653/1
+ * Language: class Solution { public: void sortExceptK(vector<int>& arr, int k) { int x = arr[k]; // Store the fixed element arr.erase(arr.begin() + k); sort(arr.begin(), arr.end()); arr.insert(arr.begin() + k, x); } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Arrays, Sorting, Related Articles, Sorting Array Elements Except One
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T16:32:43.252Z
+ */
+
+class Solution {
+    public void sortExceptK(int[] arr, int k) {
+        int n = arr.length;
+        int fixed = arr[k];
+
+        int[] temp = new int[n - 1];
+        int j = 0;
+
+        for (int i = 0; i < n; i++) {
+            if (i != k) temp[j++] = arr[i];
+        }
+
+        Arrays.sort(temp);
+        j = 0;
+
+        for (int i = 0; i < n; i++) {
+            if (i != k) arr[i] = temp[j++];
+        }
+    }
+}
