@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:30:52.593Z
+ * Synced: 2026-12-31T10:30:57.836Z
  */
 
 this.k = k;
@@ -17,14 +17,11 @@ this.k = k;
 
     public int add(int val) {
         pq.offer(val);
-
         if (pq.size() > k) pq.poll();
     int k;
 
     public KthLargest(int k, int[] nums) {
     PriorityQueue<Integer> pq = new PriorityQueue<>();
-        
-
         return pq.peek();
     }
 }
