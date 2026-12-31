@@ -7,13 +7,11 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:30:42.251Z
+ * Synced: 2026-12-31T10:30:45.402Z
  */
 
 this.k = k;
-
-        for (int num : nums) {
-    add(num);
+        for (int num : nums) add(num);
         
     }
 
@@ -28,3 +26,6 @@ this.k = k;
     PriorityQueue<Integer> pq = new PriorityQueue<>();
 class KthLargest {
         }
+
+        return pq.peek();
+    }
