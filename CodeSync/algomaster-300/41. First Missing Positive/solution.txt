@@ -7,24 +7,26 @@
  * Topics: Uncategorized
  * Runtime: 1 ms
  * Memory: N/A
- * Synced: 2026-12-31T16:18:38.133Z
+ * Synced: 2026-12-31T16:18:45.775Z
  */
 
 nums[i] = nums[correctIndex];
                 nums[correctIndex] = temp;
 
+                int temp = nums[i];
+
+                // Swap
+                nums[i] <= nums.length &&
+                nums[i] != nums[correctIndex]) {
+            int correctIndex = nums[i] - 1;
+
+            if (nums[i] > 0 &&
+
+        while (i < nums.length) {
+        int i = 0;
+
+    public int firstMissingPositive(int[] nums) {
+class Solution {
             } else {
                 i++;
             }
-        }
-
-        // Find the first missing positive
-        for (int j = 0; j < nums.length; j++) {
-            if (nums[j] != j + 1) {
-                return j + 1;
-            }
-        }
-
-        return nums.length + 1;
-    }
-}
