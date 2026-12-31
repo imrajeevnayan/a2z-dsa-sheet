@@ -5,9 +5,9 @@
  * Language: Tree For Placement (Copy-5chyqxsi)
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-31T10:33:27.318Z
+ * Synced: 2026-12-31T10:33:38.907Z
  */
 
 public TreeNode constructFromPrePost(int[] preorder, int[] postorder) {
@@ -25,3 +25,6 @@ public TreeNode constructFromPrePost(int[] preorder, int[] postorder) {
         return root;
     }
 }
+
+    int preIndex = 0; postIndex = 0;
+class Solution {
