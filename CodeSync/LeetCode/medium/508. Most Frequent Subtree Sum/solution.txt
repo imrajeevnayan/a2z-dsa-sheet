@@ -7,25 +7,25 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:42:38.070Z
+ * Synced: 2026-12-31T10:42:40.851Z
  */
 
-res[i] = ans.get(i);
+int[] res = new int[ans.size()];
+
+            }
         }
-        return res;
-    }
 
-    int dfs(TreeNode root) {
-        if (root == null) return 0;
+            if (map.get(sum) == maxFreq) {
+                ans.add(sum);
+        for (int sum : map.keySet()) {
 
-        int left = dfs(root.left);
-        int right = dfs(root.right);
+        List<Integer> ans = new ArrayList<>();
 
-        int sum = root.val + left + right;
+        dfs(root);
 
-        map.put(sum, map.getOrDefault(sum, 0) + 1);
-        maxFreq = Math.max(maxFreq, map.get(sum));
+        if (root == null) return new int[0];
 
-        return sum;
-    }
-}
+    public int[] findFrequentTreeSum(TreeNode root) {
+    Map<Integer, Integer> map = new HashMap<>();
+    int maxFreq = 0;
+class Solution {
