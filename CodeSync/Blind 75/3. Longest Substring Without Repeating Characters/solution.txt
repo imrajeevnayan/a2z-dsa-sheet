@@ -2,12 +2,12 @@
  * Platform: LeetCode
  * Problem: 3. Longest Substring Without Repeating Characters
  * URL: https://leetcode.com/problems/longest-substring-without-repeating-characters/
- * Language: Problem List
+ * Language: Algorithms
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-25T06:18:35.742Z
+ * Synced: 2026-12-31T03:22:33.528Z
  */
 
 class Solution {
