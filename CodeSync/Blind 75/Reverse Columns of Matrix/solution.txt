@@ -1,0 +1,28 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Reverse Columns of Matrix
+ * URL: https://www.geeksforgeeks.org/problems/reversing-the-columns-of-a-matrix-1587115621/1
+ * Language: class Solution: def reverseCol(self,mat): r = len(mat) c = len(mat[0]) for j in range(c//2): for i in range(r): mat[i][j],mat[i][(c-1)-j]=mat[i][(c-1)-j],mat[i][j] return mat
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Matrix, Related Articles
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T16:28:22.243Z
+ */
+
+class Solution {
+    static void reverseCol(int mat[][]) {
+        for (int i = 0; i < mat.length; i++) {
+            int left = 0, right = mat[i].length - 1;
+
+            while (left < right) {
+                int temp = mat[i][left];
+                mat[i][left] = mat[i][right];
+                mat[i][right] = temp;
+
+                left++;
+                right--;
+            }
+        }
+    }
+}
