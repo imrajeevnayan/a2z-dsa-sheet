@@ -4,30 +4,27 @@
  * URL: https://leetcode.com/problems/even-odd-tree/
  * Language: Tree For Placement (Copy-5chyqxsi)
  * Difficulty: Medium
- * Topics: Tree, Breadth-First Search, Binary Tree
- * Runtime: 0 ms
+ * Topics: Uncategorized
+ * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T18:55:14.802Z
+ * Synced: 2026-12-31T10:39:16.390Z
  */
 
-if (level % 2 == 0) { // even level
-                TreeNode node = q.poll();
-
-            for (int i = 0; i < size; i++) {
-
-            int prev = (level % 2 == 0) ? Integer.MIN_VALUE : Integer.MAX_VALUE;
-
-            int size = q.size();
-
-        while (!q.isEmpty()) {
+class Solution {
+    public boolean isEvenOddTree(TreeNode root) {
+        
+        Queue<TreeNode> q = new LinkedList<>();
+        q.offer(root);
 
         int level = 0;
 
-        q.offer(root);
-        
-        Queue<TreeNode> q = new LinkedList<>();
-class Solution {
-    public boolean isEvenOddTree(TreeNode root) {
+        while (!q.isEmpty()) {
 
-                    if (node.val % 2 == 0 || node.val <= prev) {
-                        return false;
+            int size = q.size();
+
+            int prev = (level % 2 == 0) ? Integer.MIN_VALUE : Integer.MAX_VALUE;
+
+            for (int i = 0; i < size; i++) {
+                TreeNode node = q.poll();
+
+                if (level % 2 == 0) { // even level
