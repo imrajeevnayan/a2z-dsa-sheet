@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1361. Validate Binary Tree Nodes
+ * URL: https://leetcode.com/problems/validate-binary-tree-nodes/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T10:34:28.783Z
+ */
+
+Input: n = 4, leftChild = [1,-1,3,-1], rightChild = [2,-1,-1,-1]
+Output: true
