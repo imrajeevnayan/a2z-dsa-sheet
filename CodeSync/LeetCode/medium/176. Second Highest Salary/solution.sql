@@ -1,12 +1,12 @@
 -- Platform: LeetCode
 -- Problem: 176. Second Highest Salary
--- URL: https://leetcode.com/problems/second-highest-salary/description/
+-- URL: https://leetcode.com/problems/second-highest-salary/
 -- Language: SQL
 -- Difficulty: Medium
--- Topics: Database
+-- Topics: Uncategorized
 -- Runtime: N/A
 -- Memory: N/A
--- Synced: 2026-10-25T06:50:24.494Z
+-- Synced: 2026-12-31T11:01:06.659Z
 
 +-------------+------+
 | Column Name | Type |
