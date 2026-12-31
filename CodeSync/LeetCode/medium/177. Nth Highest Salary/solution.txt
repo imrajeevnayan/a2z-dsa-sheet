@@ -2,19 +2,23 @@
  * Platform: LeetCode
  * Problem: 177. Nth Highest Salary
  * URL: https://leetcode.com/problems/nth-highest-salary/
- * Language: Problem List
+ * Language: Free SQL questions (Copy-m8baczxh)
  * Difficulty: Medium
- * Topics: Database
- * Runtime: 116 ms
+ * Topics: Uncategorized
+ * Runtime: 91 ms
  * Memory: N/A
- * Synced: 2026-10-25T06:53:59.166Z
+ * Synced: 2026-12-31T15:45:09.681Z
  */
 
 CREATE FUNCTION getNthHighestSalary(N INT) RETURNS INT
 BEGIN
-  SET N = N-1;
- RETURN(
-  SELECT DISTINCT Salary FROM Employee ORDER BY Salary DESC
-  LIMIT 1 OFFSET N 
-   );
+    RETURN (
+        SELECT MAX(salary)
+        FROM (
+            SELECT salary,
+                   DENSE_RANK() OVER (ORDER BY salary DESC) AS rnk
+            FROM Employee
+        ) AS t
+        WHERE rnk = N
+    );
 END
