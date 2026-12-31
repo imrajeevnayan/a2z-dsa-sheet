@@ -652,3 +652,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 613 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | LeetCode | Medium | 31 Dec 2026 | 04:08 pm |
 | 614 | [Most Frequent Subtree Sum](https://leetcode.com/problems/most-frequent-subtree-sum/) | LeetCode | Medium | 31 Dec 2026 | 04:12 pm |
 | 615 | [Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/) | LeetCode | Medium | 31 Dec 2026 | 04:19 pm |
+| 616 | [Row with Minimum 1s](https://www.geeksforgeeks.org/problems/row-with-minimum-number-of-1s5430/1?source=explore) | GeeksForGeeks | Easy | 31 Dec 2026 | 09:57 pm |
