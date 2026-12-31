@@ -1,33 +1,14 @@
 /*
  * Platform: LeetCode
  * Problem: 169. Majority Element
- * URL: https://leetcode.com/problems/majority-element/description/
+ * URL: https://leetcode.com/problems/majority-element/
  * Language: Problem List
  * Difficulty: Easy
- * Topics: Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-12T06:24:28.422Z
+ * Synced: 2026-12-31T17:18:15.310Z
  */
 
-class Solution {
-    public int majorityElement(int[] nums) {
-          int candidate = 0;
-          int count = 0;
-    
-        for (int num : nums) {
-        if (count == 0) {
-            candidate = num; // Naya candidate choose karo
-        }
-        
-        if (num == candidate) {
-            count++;   // Same element → vote badhao
-        } else {
-            count--;   // Different element → vote cancel karo
-        }
-    }
-    
-    return candidate;
-        
-    }
-}
+Input: nums = [3,2,3]
+Output: 3
