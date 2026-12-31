@@ -645,3 +645,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 606 | [Plus One](https://leetcode.com/problems/plus-one/) | LeetCode | Easy | 31 Dec 2026 | 12:40 am |
 | 607 | [Remove Element](https://leetcode.com/problems/remove-element/) | LeetCode | Easy | 31 Dec 2026 | 01:12 am |
 | 608 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | LeetCode | Easy | 31 Dec 2026 | 08:49 am |
+| 609 | [Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | LeetCode | Easy | 31 Dec 2026 | 03:58 pm |
