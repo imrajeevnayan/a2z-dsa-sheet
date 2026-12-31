@@ -7,14 +7,14 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:30:33.744Z
+ * Synced: 2026-12-31T10:30:42.251Z
  */
 
 this.k = k;
 
         for (int num : nums) {
-            add(num);
-        }
+    add(num);
+        
     }
 
     public int add(int val) {
@@ -25,6 +25,6 @@ this.k = k;
     int k;
 
     public KthLargest(int k, int[] nums) {
-class KthLargest {
     PriorityQueue<Integer> pq = new PriorityQueue<>();
-import java.util.PriorityQueue;
+class KthLargest {
+        }
