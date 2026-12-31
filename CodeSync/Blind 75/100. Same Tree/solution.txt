@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 100. Same Tree
- * URL: https://leetcode.com/problems/same-tree/description/?spm=a2ty_o01.29997173.0.0.2292c921fXSBHT
+ * URL: https://leetcode.com/problems/same-tree/
  * Language: Text
  * Difficulty: Easy
- * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-14T17:07:23.267Z
+ * Synced: 2026-12-31T03:39:37.070Z
  */
 
 Input: p = [1,2,3], q = [1,2,3]
