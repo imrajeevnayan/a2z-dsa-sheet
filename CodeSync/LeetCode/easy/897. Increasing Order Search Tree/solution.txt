@@ -5,13 +5,27 @@
  * Language: Tree For Placement (Copy-5chyqxsi)
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-31T10:29:11.958Z
+ * Synced: 2026-12-31T10:29:40.391Z
  */
 
-class Solution {
+return dummy.right;
+    }
+
+    void inorder(TreeNode root) {
+        if (root == null) return;
+
+        inorder(root.left);
+
+        root.left = null;
+        curr.right = root;
+        curr = root;
+
+        inorder(root.right);
     public TreeNode increasingBST(TreeNode root) {
-        
+        inorder(root);
+    TreeNode curr = dummy;
+
     }
 }
