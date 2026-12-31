@@ -5,27 +5,27 @@
  * Language: Tree For Placement (Copy-5chyqxsi)
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-31T10:35:20.750Z
+ * Synced: 2026-12-31T10:35:31.673Z
  */
 
-if (visited[left]) return false;
-                visited[left] = true;
-                q.offer(left);
-            }
+root = i;
+                if (root != -1) return false;
+        for (int i = 0; i < n; i++) {
+            if (indegree[i] == 0) {
 
-            if (right != -1) {
-                if (visited[right]) return false;
-                visited[right] = true;
-                q.offer(right);
-            }
+
+        int root = -1;
         }
-        return count == n;
-    }
-            if (left != -1) {
-            int right = rightChild[node];
+                if (++indegree[rightChild[i]] > 1) return false;
+            }
+            if (rightChild[i] != -1) {
 
-            int left = leftChild[node];
+            }
+                if (++indegree[leftChild[i]] > 1) return false;
+            if (leftChild[i] != -1) {
+        for (int i = 0; i < n; i++) {
 
-            count++;
+        int[] indegree = new int[n];
+    public boolean validateBinaryTreeNodes(int n, int[] leftChild, int[] rightChild) {
