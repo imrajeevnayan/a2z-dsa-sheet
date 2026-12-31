@@ -5,12 +5,19 @@
  * Language: Tree For Placement (Copy-5chyqxsi)
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-31T10:37:53.781Z
+ * Runtime: 0 ms
+ * Memory: 46.49 MB
+ * Synced: 2026-12-31T10:38:22.081Z
  */
 
-TreeNode root = new TreeNode(slow.val);
+prev = slow;
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+
+        prev.next = null;
+
+        TreeNode root = new TreeNode(slow.val);
 
         root.left = sortedListToBST(head);
         root.right = sortedListToBST(slow.next);
@@ -18,9 +25,4 @@ TreeNode root = new TreeNode(slow.val);
         return root;
     }
 }
-            prev = slow;
-            slow = slow.next;
-            fast = fast.next.next;
-        }
-
-        prev.next = null;
+        while (fast != null && fast.next != null) {
