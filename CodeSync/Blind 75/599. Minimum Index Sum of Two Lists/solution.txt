@@ -5,11 +5,24 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-31T10:59:16.904Z
+ * Runtime: 0 ms
+ * Memory: 46.34 MB
+ * Synced: 2026-12-31T11:00:15.018Z
  */
 
-Input: list1 = ["Shogun","Tapioca Express","Burger King","KFC"], list2 = ["Piatti","The Grill at Torrey Pines","Hungry Hunter Steakhouse","Shogun"]
-Output: ["Shogun"]
-Explanation: The only common string is "Shogun".
+int sum = map.get(list2[j]) + j;
+
+                if (sum < minSum) {
+                    minSum = sum;
+                    ans.clear();
+                    ans.add(list2[j]);
+                } else if (sum == minSum) {
+                    ans.add(list2[j]);
+                }
+            }
+        }
+        return ans.toArray(new String[0]);
+    }
+}
+            if (map.containsKey(list2[j])) {
+        for (int j = 0; j < list2.length; j++) {
