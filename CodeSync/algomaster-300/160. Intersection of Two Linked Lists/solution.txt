@@ -7,12 +7,10 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:57:27.759Z
+ * Synced: 2026-12-31T10:57:34.497Z
  */
 
-HashSet<ListNode> set = new HashSet<>();
-
-        // List A ke saare nodes Set mein daalo
+// List A ke saare nodes Set mein daalo
         while (headA != null) {
             set.add(headA);
             headA = headA.next;
@@ -26,3 +24,8 @@ HashSet<ListNode> set = new HashSet<>();
         return null;
     }
 }
+
+
+        HashSet<ListNode> set = new HashSet<>();
+    public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
+public class Solution {
