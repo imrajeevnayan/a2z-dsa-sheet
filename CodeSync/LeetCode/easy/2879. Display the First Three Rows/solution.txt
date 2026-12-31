@@ -7,15 +7,9 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T03:20:37.272Z
+ * Synced: 2026-12-31T03:20:39.407Z
  */
 
-DataFrame: employees
-+-------------+--------+
-| Column Name | Type   |
-+-------------+--------+
-| employee_id | int    |
-| name        | object |
-| department  | object |
-| salary      | int    |
-+-------------+--------+
+import pandas as pd
+
+def selectFirstRows(employees: pd.DataFrame) -> pd.DataFrame:
