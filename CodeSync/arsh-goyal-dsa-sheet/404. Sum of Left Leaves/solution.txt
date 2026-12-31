@@ -4,10 +4,10 @@
  * URL: https://leetcode.com/problems/sum-of-left-leaves/
  * Language: Text
  * Difficulty: Easy
- * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T18:53:17.170Z
+ * Synced: 2026-12-31T04:29:26.870Z
  */
 
 Input: root = [3,9,20,null,null,15,7]
