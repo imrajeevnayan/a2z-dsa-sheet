@@ -7,24 +7,26 @@
  * Topics: Uncategorized
  * Runtime: 0 ms
  * Memory: 47.39 MB
- * Synced: 2026-12-31T10:42:59.361Z
+ * Synced: 2026-12-31T10:46:04.643Z
  */
 
-int dfs(TreeNode root) {
-        if (root == null) return 0;
+int[] res = new int[ans.size()];
 
-        int left = dfs(root.left);
-        int right = dfs(root.right);
 
-        int sum = root.val + left + right;
-
-        map.put(sum, map.getOrDefault(sum, 0) + 1);
-        maxFreq = Math.max(maxFreq, map.get(sum));
-
-        return sum;
-    }
-}
-    }
-        return res;
+            }
         }
+                ans.add(sum);
+            if (map.get(sum) == maxFreq) {
+        for (int sum : map.keySet()) {
+
+        List<Integer> ans = new ArrayList<>();
+
+        dfs(root);
+        for (int i = 0; i < ans.size(); i++) {
             res[i] = ans.get(i);
+        }
+        return res;
+    }
+
+    int dfs(TreeNode root) {
+        if (root == null) return 0;
