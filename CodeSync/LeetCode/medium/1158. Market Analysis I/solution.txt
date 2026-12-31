@@ -1,0 +1,21 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1158. Market Analysis I
+ * URL: https://leetcode.com/problems/market-analysis-i/
+ * Language: Free SQL questions (Copy-m8baczxh)
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T16:55:07.149Z
+ */
+
+SELECT
+    u.user_id AS buyer_id,
+    u.join_date,
+    COUNT(o.order_id) AS orders_in_2019
+FROM Users u
+LEFT JOIN Orders o
+    ON u.user_id = o.buyer_id
+    AND YEAR(o.order_date) = 2019
+GROUP BY u.user_id, u.join_date;
