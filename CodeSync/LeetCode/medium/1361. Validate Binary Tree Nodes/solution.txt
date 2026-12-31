@@ -7,23 +7,23 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:35:00.881Z
+ * Synced: 2026-12-31T10:35:13.462Z
  */
 
 int root = -1;
 
-                if (++indegree[rightChild[i]] > 1) return false;
+        for (int i = 0; i < n; i++) {
+            if (indegree[i] == 0) {
+                if (root != -1) return false;
+                root = i;
             }
         }
 
-            if (rightChild[i] != -1) {
-            }
-            if (leftChild[i] != -1) {
-                if (++indegree[leftChild[i]] > 1) return false;
-        for (int i = 0; i < n; i++) {
+        if (root == -1) return false;
 
-        int[] indegree = new int[n];
-    {
-    public boolean validateBinaryTreeNodes(int n, int[] leftChild, int[] rightChild) 
-class Solution {
-import java.util.*;
+        Queue<Integer> q = new LinkedList<>();
+        boolean[] visited = new boolean[n];
+
+        q.offer(root);
+        visited[root] = true;
+        int count = 0;
