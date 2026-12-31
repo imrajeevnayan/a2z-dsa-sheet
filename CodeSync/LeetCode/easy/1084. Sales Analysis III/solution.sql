@@ -6,14 +6,6 @@
 -- Topics: Uncategorized
 -- Runtime: N/A
 -- Memory: N/A
--- Synced: 2026-12-31T16:55:31.033Z
+-- Synced: 2026-12-31T16:55:33.627Z
 
-+--------------+---------+
-| Column Name  | Type    |
-+--------------+---------+
-| product_id   | int     |
-| product_name | varchar |
-| unit_price   | int     |
-+--------------+---------+
-product_id is the primary key (column with unique values) of this table.
-Each row of this table indicates the name and the price of each product.
+# Write your MySQL query statement below
