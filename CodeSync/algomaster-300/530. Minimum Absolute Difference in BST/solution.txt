@@ -2,13 +2,16 @@
  * Platform: LeetCode
  * Problem: 530. Minimum Absolute Difference in BST
  * URL: https://leetcode.com/problems/minimum-absolute-difference-in-bst/
- * Language: Text
+ * Language: Tree For Placement (Copy-5chyqxsi)
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:26:40.461Z
+ * Synced: 2026-12-31T10:26:49.550Z
  */
 
-Input: root = [4,2,6,1,3]
-Output: 1
+/**
+class Solution {
+    public int getMinimumDifference(TreeNode root) {
+        
+    }
