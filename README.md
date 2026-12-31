@@ -644,3 +644,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 605 | [Check K-th Bit](https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1?source=explore) | GeeksForGeeks | Basic | 31 Dec 2026 | 12:36 am |
 | 606 | [Plus One](https://leetcode.com/problems/plus-one/) | LeetCode | Easy | 31 Dec 2026 | 12:40 am |
 | 607 | [Remove Element](https://leetcode.com/problems/remove-element/) | LeetCode | Easy | 31 Dec 2026 | 01:12 am |
+| 608 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | LeetCode | Easy | 31 Dec 2026 | 08:49 am |

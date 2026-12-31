@@ -1,11 +1,11 @@
 {
-  "totalSolved": 605,
+  "totalSolved": 606,
   "currentStreak": 2,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
-    "easy": 222,
+    "easy": 223,
     "medium": 321,
     "hard": 38,
     "basic": 24
@@ -615,7 +615,8 @@
     "GeeksForGeeks_Count_Digits_in_Number": true,
     "GeeksForGeeks_Check_K-th_Bit": true,
     "LeetCode_Plus_One": true,
-    "LeetCode_Remove_Element": true
+    "LeetCode_Remove_Element": true,
+    "LeetCode_Find_Center_of_Star_Graph": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -711,7 +712,7 @@
     "2026-12-27": 11,
     "2026-12-28": 4,
     "2026-12-30": 6,
-    "2026-12-31": 4
+    "2026-12-31": 5
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1315,6 +1316,7 @@
     "Count Digits in Number",
     "Check K-th Bit",
     "Plus One",
-    "Remove Element"
+    "Remove Element",
+    "Find Center of Star Graph"
   ]
 }
