@@ -1,0 +1,33 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Row with Minimum 1s
+ * URL: https://www.geeksforgeeks.org/problems/row-with-minimum-number-of-1s5430/1
+ * Language: class Solution { public: int minRow(vector<vector<int>> &mat) { // code here int idx=0; int maxi=INT_MAX; for(int i=0; i<mat.size(); i++){ int count1=0; for(int j=0; j<mat[i].size(); j++){ if(mat[i][j] == 1){ count1++; } } if(count1 < maxi){ idx=i; maxi=count1; } } return idx+1; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags Amazon, Company Tags, Amazon, Topic Tags, Matrix, Related Interview Experiences, Amazon Interview Experience Set 369 Campus
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T16:27:38.775Z
+ */
+
+class Solution {
+    int minRow(int mat[][]) {
+        int min = Integer.MAX_VALUE;
+        int ans = 1;
+
+        for (int i = 0; i < mat.length; i++) {
+            int count = 0;
+
+            for (int j = 0; j < mat[i].length; j++) {
+                if (mat[i][j] == 1) count++;
+            }
+
+            if (count < min) {
+                min = count;
+                ans = i + 1;
+            }
+        }
+
+        return ans;
+    }
+}
