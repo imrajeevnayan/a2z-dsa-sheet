@@ -5,11 +5,26 @@
  * Language: Problem List
  * Difficulty: Hard
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 1 ms
  * Memory: N/A
- * Synced: 2026-12-31T16:04:51.230Z
+ * Synced: 2026-12-31T16:18:38.133Z
  */
 
-Input: nums = [1,2,0]
-Output: 3
-Explanation: The numbers in the range [1,2] are all in the array.
+nums[i] = nums[correctIndex];
+                nums[correctIndex] = temp;
+
+            } else {
+                i++;
+            }
+        }
+
+        // Find the first missing positive
+        for (int j = 0; j < nums.length; j++) {
+            if (nums[j] != j + 1) {
+                return j + 1;
+            }
+        }
+
+        return nums.length + 1;
+    }
+}
