@@ -648,3 +648,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 609 | [Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | LeetCode | Easy | 31 Dec 2026 | 03:58 pm |
 | 610 | [Increasing Order Search Tree](https://leetcode.com/problems/increasing-order-search-tree/) | LeetCode | Easy | 31 Dec 2026 | 03:59 pm |
 | 611 | [Construct Binary Tree from Preorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/) | LeetCode | Medium | 31 Dec 2026 | 04:03 pm |
+| 612 | [Validate Binary Tree Nodes](https://leetcode.com/problems/validate-binary-tree-nodes/) | LeetCode | Medium | 31 Dec 2026 | 04:05 pm |
