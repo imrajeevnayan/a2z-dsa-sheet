@@ -7,23 +7,25 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:35:13.462Z
+ * Synced: 2026-12-31T10:35:20.750Z
  */
 
-int root = -1;
+if (visited[left]) return false;
+                visited[left] = true;
+                q.offer(left);
+            }
 
-        for (int i = 0; i < n; i++) {
-            if (indegree[i] == 0) {
-                if (root != -1) return false;
-                root = i;
+            if (right != -1) {
+                if (visited[right]) return false;
+                visited[right] = true;
+                q.offer(right);
             }
         }
+        return count == n;
+    }
+            if (left != -1) {
+            int right = rightChild[node];
 
-        if (root == -1) return false;
+            int left = leftChild[node];
 
-        Queue<Integer> q = new LinkedList<>();
-        boolean[] visited = new boolean[n];
-
-        q.offer(root);
-        visited[root] = true;
-        int count = 0;
+            count++;
