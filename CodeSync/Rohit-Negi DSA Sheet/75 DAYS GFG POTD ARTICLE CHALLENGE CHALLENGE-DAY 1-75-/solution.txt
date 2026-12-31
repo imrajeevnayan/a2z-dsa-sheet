@@ -7,19 +7,21 @@
  * Topics: Expected Complexities, Company Tags, Paytm, Zoho, Morgan Stanley, Amazon, D-E-Shaw, FactSet
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-09-17T04:26:47.186Z
+ * Synced: 2026-12-31T17:19:44.459Z
  */
 
 class Solution {
     boolean isPalindrome(String s) {
-        String s1=s.replaceAll("[^a-zA-Z0-9]","").toLowerCase();
-        int left=0,right=s1.length()-1;
-        while(left<right){
-            if(s1.charAt(left)!=s1.charAt(right))return false;
+        int left = 0, right = s.length() - 1;
+
+        while (left < right) {
+            if (s.charAt(left) != s.charAt(right))
+                return false;
+
             left++;
             right--;
         }
+
         return true;
-        
     }
 }
