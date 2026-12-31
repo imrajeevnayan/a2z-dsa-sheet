@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: 0 ms
  * Memory: 42.94 MB
- * Synced: 2026-12-31T04:30:36.348Z
+ * Synced: 2026-12-31T04:30:41.448Z
  */
 
 while (!stack.isEmpty()) {
@@ -18,12 +18,7 @@ while (!stack.isEmpty()) {
                     sum += node.left.val;
                 else
                     stack.push(node.left);
+        int sum = 0;
+
+        stack.push(root);
             }
-
-            if (node.right != null)
-                stack.push(node.right);
-        }
-
-        return sum;
-    }
-}
