@@ -5,13 +5,26 @@
  * Language: Two Pointers
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-31T10:48:53.750Z
+ * Runtime: 0 ms
+ * Memory: 42.10 MB
+ * Synced: 2026-12-31T10:49:58.165Z
  */
 
-class Solution {
-    public int compareVersion(String version1, String version2) {
-        
+i++;
+            }
+
+            while (j < m && version2.charAt(j) != '.') {
+                num2 = num2 * 10 + (version2.charAt(j) - '0');
+                j++;
+            }
+
+            if (num1 < num2) return -1;
+            if (num1 > num2) return 1;
+
+            i++;
+            j++;
+        }
+
+        return 0;
     }
 }
