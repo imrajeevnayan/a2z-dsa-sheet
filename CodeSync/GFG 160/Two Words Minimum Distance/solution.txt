@@ -1,0 +1,28 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Two Words Minimum Distance
+ * URL: https://www.geeksforgeeks.org/problems/closest-strings0611/1
+ * Language: int shortestDistance(ArrayList<String> s, String word1, String word2) { // code here Integer w1=null; Integer w2=null; int ans=Integer.MAX_VALUE; for(int i=0;i<s.size();i++){ if(word1.equals(s.get(i))){ w1=i; if(w2!=null) ans=Math.min(Math.abs(w2-w1),ans); } if(word2.equals(s.get(i))){ w2=i; if(w1!=null)ans=Math.min(Math.abs(w2-w1),ans); } } return ans; }
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Company Tags AmazonLinkedin, Company Tags, Amazon, Linkedin, Topic Tags, Strings, Sorting
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T16:29:50.054Z
+ */
+
+class Solution {
+    public int shortestDistance(String[] s, String word1, String word2) {
+        int i1 = -1, i2 = -1;
+        int ans = Integer.MAX_VALUE;
+
+        for (int i = 0; i < s.length; i++) {
+            if (s[i].equals(word1)) i1 = i;
+            if (s[i].equals(word2)) i2 = i;
+
+            if (i1 != -1 && i2 != -1)
+                ans = Math.min(ans, Math.abs(i1 - i2));
+        }
+
+        return ans == Integer.MAX_VALUE ? -1 : ans;
+    }
+}
