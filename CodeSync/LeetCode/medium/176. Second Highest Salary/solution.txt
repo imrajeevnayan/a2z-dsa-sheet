@@ -1,15 +1,18 @@
 /*
  * Platform: LeetCode
  * Problem: 176. Second Highest Salary
- * URL: https://leetcode.com/problems/second-highest-salary/description/
- * Language: Problem List
+ * URL: https://leetcode.com/problems/second-highest-salary/
+ * Language: Free SQL questions (Copy-m8baczxh)
  * Difficulty: Medium
- * Topics: Database
- * Runtime: N/A
+ * Topics: Uncategorized
+ * Runtime: 88 ms
  * Memory: N/A
- * Synced: 2026-10-25T06:50:26.359Z
+ * Synced: 2026-12-31T11:07:23.350Z
  */
 
 SELECT MAX(salary) AS SecondHighestSalary
 FROM Employee
-WHERE salary < (SELECT MAX(salary) FROM Employee);
+WHERE salary < (
+    SELECT MAX(salary)
+    FROM Employee
+);
