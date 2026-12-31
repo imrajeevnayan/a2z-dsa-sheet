@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 889. Construct Binary Tree from Preorder and Postorder Traversal
+ * URL: https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T10:32:42.252Z
+ */
+
+Input: preorder = [1,2,4,5,3,6,7], postorder = [4,5,2,6,7,3,1]
+Output: [1,2,3,4,5,6,7]
