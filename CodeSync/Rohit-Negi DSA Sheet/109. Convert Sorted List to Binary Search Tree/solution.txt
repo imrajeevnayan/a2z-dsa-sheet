@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: 0 ms
  * Memory: 46.49 MB
- * Synced: 2026-12-31T10:38:22.081Z
+ * Synced: 2026-12-31T10:38:28.223Z
  */
 
 prev = slow;
@@ -21,8 +21,10 @@ prev = slow;
 
         root.left = sortedListToBST(head);
         root.right = sortedListToBST(slow.next);
+        while (fast != null && fast.next != null) {
+        ListNode slow = head, fast = head, prev = null;
+
 
         return root;
     }
 }
-        while (fast != null && fast.next != null) {
