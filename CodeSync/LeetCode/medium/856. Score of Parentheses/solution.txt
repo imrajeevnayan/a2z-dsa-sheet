@@ -1,13 +1,14 @@
 /*
  * Platform: LeetCode
  * Problem: 856. Score of Parentheses
- * URL: https://leetcode.com/problems/score-of-parentheses/?envType=daily-question&envId=2026-10-05
- * Language: Daily Question
+ * URL: https://leetcode.com/problems/score-of-parentheses/
+ * Language: Problem List
  * Difficulty: Medium
- * Topics: String, Stack, Bracket Sequences
- * Runtime: 0 ms
- * Memory: 42.92 MB
- * Synced: 2026-10-05T16:08:39.618Z
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T17:18:49.569Z
  */
 
-class Solution {
+Input: s = "()"
+Output: 1
