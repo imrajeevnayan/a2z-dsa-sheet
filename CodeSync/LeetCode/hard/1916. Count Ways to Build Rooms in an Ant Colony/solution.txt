@@ -7,9 +7,11 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T04:30:52.097Z
+ * Synced: 2026-12-31T04:30:54.869Z
  */
 
-Input: prevRoom = [-1,0,1]
-Output: 1
-Explanation: There is only one way to build the additional rooms: 0 → 1 → 2
+class Solution {
+    public int waysToBuildRooms(int[] prevRoom) {
+        
+    }
+}
