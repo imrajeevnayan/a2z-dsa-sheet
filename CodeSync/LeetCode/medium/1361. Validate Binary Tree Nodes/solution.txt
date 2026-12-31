@@ -7,11 +7,23 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:34:31.527Z
+ * Synced: 2026-12-31T10:35:00.881Z
  */
 
+int root = -1;
+
+                if (++indegree[rightChild[i]] > 1) return false;
+            }
+        }
+
+            if (rightChild[i] != -1) {
+            }
+            if (leftChild[i] != -1) {
+                if (++indegree[leftChild[i]] > 1) return false;
+        for (int i = 0; i < n; i++) {
+
+        int[] indegree = new int[n];
+    {
+    public boolean validateBinaryTreeNodes(int n, int[] leftChild, int[] rightChild) 
 class Solution {
-    public boolean validateBinaryTreeNodes(int n, int[] leftChild, int[] rightChild) {
-        
-    }
-}
+import java.util.*;
