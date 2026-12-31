@@ -1,11 +1,11 @@
 {
-  "totalSolved": 617,
+  "totalSolved": 618,
   "currentStreak": 2,
   "maxStreak": 36,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 16,
+  "todayCount": 17,
   "difficultyCounts": {
-    "easy": 229,
+    "easy": 230,
     "medium": 326,
     "hard": 38,
     "basic": 24
@@ -627,7 +627,8 @@
     "GeeksForGeeks_Row_with_Minimum_1s": true,
     "GeeksForGeeks_Minimum_Difference_in_an_Array": true,
     "GeeksForGeeks_Merge_two_Unsorted_Arrays": true,
-    "GeeksForGeeks_Sorting_All_Except_One": true
+    "GeeksForGeeks_Sorting_All_Except_One": true,
+    "GeeksForGeeks_Max_Sum_of_Products_from_Two_Arrays": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -723,7 +724,7 @@
     "2026-12-27": 11,
     "2026-12-28": 4,
     "2026-12-30": 6,
-    "2026-12-31": 16
+    "2026-12-31": 17
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1339,6 +1340,7 @@
     "Row with Minimum 1s",
     "Minimum Difference in an Array",
     "Merge two Unsorted Arrays",
-    "Sorting All Except One"
+    "Sorting All Except One",
+    "Max Sum of Products from Two Arrays"
   ]
 }
