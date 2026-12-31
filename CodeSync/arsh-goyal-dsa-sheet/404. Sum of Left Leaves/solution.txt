@@ -1,24 +1,31 @@
 /*
  * Platform: LeetCode
  * Problem: 404. Sum of Left Leaves
- * URL: https://leetcode.com/problems/sum-of-left-leaves/
+ * URL: https://leetcode.com/problems/sum-of-left-leaves/description/?envType=problem-list-v2&envId=djtxhcwd
  * Language: Tree For Placement (Copy-5chyqxsi)
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: 0 ms
- * Memory: 42.94 MB
- * Synced: 2026-12-31T04:30:41.448Z
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T10:24:56.724Z
  */
 
-while (!stack.isEmpty()) {
-            TreeNode node = stack.pop();
-
-            if (node.left != null) {
-                if (node.left.left == null && node.left.right == null)
-                    sum += node.left.val;
-                else
-                    stack.push(node.left);
-        int sum = 0;
-
-        stack.push(root);
-            }
+/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
+class Solution {
+    public int sumOfLeftLeaves(TreeNode root) {
+        
+    }
