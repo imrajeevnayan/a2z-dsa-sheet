@@ -1,0 +1,24 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: int MinimumDifference(int arr[], int n){
+ * URL: https://www.geeksforgeeks.org/problems/minimum-difference-in-an-array/1
+ * Language: class Solution{ public: int MinimumDifference(int arr[], int n) { int ans=INT_MAX; sort(arr,arr+n); for(int i=1;i<n;i++) { ans=min(arr[i]-arr[i-1],ans); } return ans; } };
+ * Difficulty: Unknown
+ * Topics: Expected Complexities, Topic Tags, Sorting, Related Articles, Find Minimum Difference Pair
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T16:30:40.261Z
+ */
+
+class Solution {
+    public int minimumDifference(int[] arr) {
+        Arrays.sort(arr);
+        int ans = Integer.MAX_VALUE;
+
+        for (int i = 1; i < arr.length; i++) {
+            ans = Math.min(ans, arr[i] - arr[i - 1]);
+        }
+
+        return ans;
+    }
+}
