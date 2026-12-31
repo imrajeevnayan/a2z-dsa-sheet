@@ -7,25 +7,24 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:30:09.110Z
+ * Synced: 2026-12-31T10:30:33.744Z
  */
 
-minHeap = new PriorityQueue<>();
+this.k = k;
 
         for (int num : nums) {
-            minHeap.offer(num);
-
-            if (minHeap.size() > k) {
-                minHeap.poll();
-            }
+            add(num);
         }
     }
 
     public int add(int val) {
-        minHeap.offer(val);
+        pq.offer(val);
 
-        if (minHeap.size() > k) {
-            minHeap.poll();
-        }
+        if (pq.size() > k) {
+            pq.poll();
+    int k;
 
-        return minHeap.peek();
+    public KthLargest(int k, int[] nums) {
+class KthLargest {
+    PriorityQueue<Integer> pq = new PriorityQueue<>();
+import java.util.PriorityQueue;
