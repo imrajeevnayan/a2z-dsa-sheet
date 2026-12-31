@@ -2,12 +2,16 @@
  * Platform: LeetCode
  * Problem: 165. Compare Version Numbers
  * URL: https://leetcode.com/problems/compare-version-numbers/
- * Language: Text
+ * Language: Two Pointers
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:48:51.152Z
+ * Synced: 2026-12-31T10:48:53.750Z
  */
 
-version1
+class Solution {
+    public int compareVersion(String version1, String version2) {
+        
+    }
+}
