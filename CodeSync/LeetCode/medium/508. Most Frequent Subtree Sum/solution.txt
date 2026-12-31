@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 508. Most Frequent Subtree Sum
+ * URL: https://leetcode.com/problems/most-frequent-subtree-sum/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T10:41:18.802Z
+ */
+
+Input: root = [5,2,-3]
+Output: [2,-3,4]
