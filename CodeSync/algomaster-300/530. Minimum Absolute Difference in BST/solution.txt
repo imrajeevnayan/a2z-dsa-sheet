@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T10:27:40.487Z
+ * Synced: 2026-12-31T10:27:50.910Z
  */
 
 inorder(root);
@@ -19,14 +19,12 @@ inorder(root);
 
         inorder(root.left);
 
-        if (prev != -1) {
-            min = Math.min(min, root.val - prev);
-        }
+        if (prev != -1)  min = Math.min(min, root.val - prev);
+        
 
         prev = root.val;
     public int getMinimumDifference(TreeNode root) {
-    int min = Integer.MAX_VALUE;
-
 
         inorder(root.right);
     }
+}
