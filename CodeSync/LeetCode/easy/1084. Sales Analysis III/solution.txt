@@ -5,13 +5,12 @@
  * Language: Free SQL questions (Copy-m8baczxh)
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 98 ms
  * Memory: N/A
- * Synced: 2026-12-31T16:55:49.589Z
+ * Synced: 2026-12-31T16:55:54.462Z
  */
 
-SELECT
-    p.product_id,
+SELECTp.product_id,
     p.product_name
 FROM Product p
 JOIN Sales s
