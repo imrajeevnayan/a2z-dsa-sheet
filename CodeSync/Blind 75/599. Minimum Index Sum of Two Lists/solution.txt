@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 599. Minimum Index Sum of Two Lists
+ * URL: https://leetcode.com/problems/minimum-index-sum-of-two-lists/
+ * Language: Problem List
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-31T10:59:19.865Z
+ */
+
+class Solution {
+    public String[] findRestaurant(String[] list1, String[] list2) {
+        
+    }
+}
