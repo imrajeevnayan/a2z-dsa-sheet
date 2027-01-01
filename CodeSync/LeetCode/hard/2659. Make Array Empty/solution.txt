@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2659. Make Array Empty
+ * URL: https://leetcode.com/problems/make-array-empty/
+ * Language: Problem List
+ * Difficulty: Hard
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2027-01-01T04:42:53.201Z
+ */
+
+Input: nums = [3,4,-1]
+Output: 5
