@@ -7,29 +7,26 @@
  * Topics: Programming, Strings, Upcoming Masterclass: Master Claude Code, Cursor & AI Agents Register Now ->, Description, Discussion, Submissions, Hints
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-01T08:10:26.862Z
+ * Synced: 2027-01-01T08:14:53.778Z
  */
 
 public class Solution {
     public String solve(String A, int B) {
-        StringBuilder sb = new StringBuilder();
-        int count = 1;
-        for (int i = 1; i < A.length(); i++) {
-            if (A.charAt(i) == A.charAt(i - 1))count++;
-            else {
-                if (count != B) {
-                    while (count-- > 0) {
-                        sb.append(A.charAt(i - 1));
-                    }
-                }
-                count = 1;
-            }
+        StringBuilder ans = new StringBuilder();
+
+        int i = 0;
+        while (i < A.length()) {
+            int j = i;
+
+            while (j < A.length() && A.charAt(i) == A.charAt(j))
+                j++;
+
+            if (j - i != B)
+                ans.append(A.substring(i, j));
+
+            i = j;
         }
-        if (count != B) {
-            while (count-- > 0) {
-                sb.append(A.charAt(A.length() - 1));
-            }
-        }
-        return sb.toString();
+
+        return ans.toString();
     }
 }
