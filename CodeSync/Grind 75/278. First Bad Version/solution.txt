@@ -5,9 +5,9 @@
  * Language: Daily Question
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: 2 ms
- * Memory: N/A
- * Synced: 2027-01-01T04:42:14.391Z
+ * Runtime: 1 ms
+ * Memory: 42.00 MB
+ * Synced: 2027-01-01T04:42:44.783Z
  */
 
 public class Solution extends VersionControl {
@@ -21,11 +21,11 @@ public class Solution extends VersionControl {
             if (isBadVersion(mid)) {
                 ans = mid;
                 high = mid - 1;
-            } else {
+            } 
+            else {
                 low = mid + 1;
             }
         }
-
         return ans;
     }
 }
