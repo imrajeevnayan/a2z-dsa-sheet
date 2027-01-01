@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-01T05:09:59.176Z
+ * Synced: 2027-01-01T05:10:03.205Z
  */
 
 }
@@ -23,9 +23,8 @@
         Set<String> neg = new HashSet<>(Arrays.asList(negative_feedback));
 
                                      int[] student_id, int k) {
-                                     String[] report,
-        String[] negative_feedback,
-    public List<Integer> topStudents(String[] positive_feedback,
+                        String[] report,
+    public List<Integer> topStudents(String[] positive_feedback,String[] negative_feedback,
 class Solution {
 
         );
