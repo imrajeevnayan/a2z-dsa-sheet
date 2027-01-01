@@ -1,13 +1,13 @@
 /*
  * Platform: InterviewBit
  * Problem: Palindrome String
- * URL: https://www.interviewbit.com/problems/palindrome-string/?utm=codolio
+ * URL: https://www.interviewbit.com/problems/palindrome-string/
  * Language: Java
  * Difficulty: Easy
- * Topics: Programming, Strings, Upcoming Masterclass: Master Claude Code, Cursor & AI Agents Register Now ->, Description, Discussion, Submissions, Hints
+ * Topics: Programming, Strings, Description, Discussion, Submissions, Hints, Amazing Subarrays 26 Minutes Easy Asked in:, String Inversion 12 Minutes Very Easy Asked in:
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T17:17:40.605Z
+ * Synced: 2027-01-01T08:08:39.774Z
  */
 
 "A man, a plan, a canal: Panama"
