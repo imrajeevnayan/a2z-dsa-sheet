@@ -5,13 +5,23 @@
  * Language: Problem List
  * Difficulty: Hard
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2027-01-01T04:42:55.683Z
+ * Synced: 2027-01-01T04:44:56.703Z
  */
 
-class Solution {
-    public long countOperationsToEmptyArray(int[] nums) {
-        
+return Integer.compare(nums[a], nums[b]);
+            }
+        });
+
+        long ans = n;
+
+        for (int i = 1; i < n; i++) {
+            if (idx[i] < idx[i - 1]) {
+                ans += n - i;
+            }
+        }
+
+        return ans;
     }
 }
