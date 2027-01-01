@@ -1,0 +1,16 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2512. Reward Top K Students
+ * URL: https://leetcode.com/problems/reward-top-k-students/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2027-01-01T05:09:18.349Z
+ */
+
+Input: positive_feedback = ["smart","brilliant","studious"], negative_feedback = ["not"], report = ["this student is studious","the student is smart"], student_id = [1,2], k = 2
+Output: [1,2]
+Explanation: 
+Both the students have 1 positive feedback and 3 points but since student 1 has a lower ID he ranks higher.
