@@ -2,13 +2,16 @@
  * Platform: LeetCode
  * Problem: 215. Kth Largest Element in an Array
  * URL: https://leetcode.com/problems/kth-largest-element-in-an-array/
- * Language: Text
+ * Language: heap (Copy-9n8xbnx1)
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-01T04:47:04.847Z
+ * Synced: 2027-01-01T04:51:39.738Z
  */
 
-Input: nums = [3,2,1,5,6,4], k = 2
-Output: 5
+class Solution {
+    public int findKthLargest(int[] nums, int k) {
+    PriorityQueue<Integer>pq=new PriorityQueue<>(Collections.reverseOrder());
+    for(int n:nums) pq.add(n);
+    for(int i=1;i< k;i++)pq.remove();
