@@ -1,12 +1,12 @@
 {
-  "totalSolved": 623,
+  "totalSolved": 624,
   "currentStreak": 3,
   "maxStreak": 36,
   "lastSyncDate": "2027-01-01",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 231,
-    "medium": 329,
+    "medium": 330,
     "hard": 38,
     "basic": 25
   },
@@ -633,7 +633,8 @@
     "LeetCode_Sales_Analysis_III": true,
     "GeeksForGeeks_Palindrome_String": true,
     "GeeksForGeeks_Split_into_Sorted_Subsequences": true,
-    "LeetCode_Kth_Largest_Element_in_an_Array": true
+    "LeetCode_Kth_Largest_Element_in_an_Array": true,
+    "LeetCode_Reward_Top_K_Students": true
   },
   "activityHistory": {
     "2026-09-26": 1,
@@ -730,7 +731,7 @@
     "2026-12-28": 4,
     "2026-12-30": 6,
     "2026-12-31": 20,
-    "2027-01-01": 2
+    "2027-01-01": 3
   },
   "todayProblems": [
     "Check Level Anagrams in Binary Trees",
@@ -1352,6 +1353,7 @@
     "Sales Analysis III",
     "Palindrome String",
     "Split into Sorted Subsequences",
-    "Kth Largest Element in an Array"
+    "Kth Largest Element in an Array",
+    "Reward Top K Students"
   ]
 }
