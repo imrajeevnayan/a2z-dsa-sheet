@@ -1,0 +1,17 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3649. Number of Perfect Pairs
+ * URL: https://leetcode.com/problems/number-of-perfect-pairs/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2027-01-01T04:45:16.477Z
+ */
+
+class Solution {
+    public long perfectPairs(int[] nums) {
+        
+    }
+}
