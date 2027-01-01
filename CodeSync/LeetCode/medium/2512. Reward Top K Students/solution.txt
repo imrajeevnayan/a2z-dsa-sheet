@@ -7,11 +7,25 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-01T05:09:21.108Z
+ * Synced: 2027-01-01T05:09:53.579Z
  */
 
-class Solution {
-    public List<Integer> topStudents(String[] positive_feedback, String[] negative_feedback, String[] report, int[] student_id, int k) {
-        
-    }
 }
+            }
+                    if (a[0] != b[0])
+                        return Integer.compare(b[0], a[0]);
+                    return Integer.compare(a[1], b[1]);
+            new Comparator<int[]>() {
+                public int compare(int[] a, int[] b) {
+
+        PriorityQueue<int[]> pq = new PriorityQueue<>(
+        Set<String> pos = new HashSet<>(Arrays.asList(positive_feedback));
+        Set<String> neg = new HashSet<>(Arrays.asList(negative_feedback));
+
+                                     int[] student_id, int k) {
+                                     String[] report,
+                                     String[] negative_feedback,
+    public List<Integer> topStudents(String[] positive_feedback,
+class Solution {
+
+        );
