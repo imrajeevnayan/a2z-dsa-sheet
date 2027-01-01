@@ -7,8 +7,11 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-01T04:42:53.201Z
+ * Synced: 2027-01-01T04:42:55.683Z
  */
 
-Input: nums = [3,4,-1]
-Output: 5
+class Solution {
+    public long countOperationsToEmptyArray(int[] nums) {
+        
+    }
+}
