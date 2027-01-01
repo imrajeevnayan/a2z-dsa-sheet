@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-01T05:05:11.344Z
+ * Synced: 2027-01-01T05:05:17.030Z
  */
 
 class Solution {
@@ -15,5 +15,5 @@ class Solution {
         PriorityQueue pq=new PriorityQueue<>(Collections.reverseOrder());
         
     }
-        for(int num:num)
+        for(int num:nums)pq.ad
 }
