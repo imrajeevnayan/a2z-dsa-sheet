@@ -7,10 +7,11 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-01T05:09:18.349Z
+ * Synced: 2027-01-01T05:09:21.108Z
  */
 
-Input: positive_feedback = ["smart","brilliant","studious"], negative_feedback = ["not"], report = ["this student is studious","the student is smart"], student_id = [1,2], k = 2
-Output: [1,2]
-Explanation: 
-Both the students have 1 positive feedback and 3 points but since student 1 has a lower ID he ranks higher.
+class Solution {
+    public List<Integer> topStudents(String[] positive_feedback, String[] negative_feedback, String[] report, int[] student_id, int k) {
+        
+    }
+}
