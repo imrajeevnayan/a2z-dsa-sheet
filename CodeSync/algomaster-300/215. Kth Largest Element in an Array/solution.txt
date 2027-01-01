@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-01T05:05:58.669Z
+ * Synced: 2027-01-01T05:06:02.758Z
  */
 
 class Solution {
@@ -16,7 +16,7 @@ class Solution {
         for(int num:nums)pq.add(num);
         
         for(int i=1;i<k;i++)pq.poll();
-        return 
+        return pq.peek
         
     }
 }
