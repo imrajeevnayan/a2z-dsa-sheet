@@ -4,10 +4,10 @@
  * URL: https://www.interviewbit.com/problems/remove-consecutive-characters/
  * Language: Java
  * Difficulty: Easy
- * Topics: Programming, Strings, Description, Discussion, Submissions, Hints, Amazing Subarrays 26 Minutes Easy Asked in:, Convert to Palindrome 40 Minutes Easy Asked in:
+ * Topics: Programming, Strings, Upcoming Masterclass: Master Claude Code, Cursor & AI Agents Register Now ->, Description, Discussion, Submissions, Hints
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-09-25T10:01:41.550Z
+ * Synced: 2027-01-01T08:10:26.862Z
  */
 
 public class Solution {
