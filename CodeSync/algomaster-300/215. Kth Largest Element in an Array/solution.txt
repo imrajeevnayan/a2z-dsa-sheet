@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-01T05:05:22.761Z
+ * Synced: 2027-01-01T05:05:28.540Z
  */
 
 class Solution {
@@ -16,4 +16,6 @@ class Solution {
         
     }
         for(int num:nums)pq.add(num);
+        
+        fp
 }
