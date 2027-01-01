@@ -660,3 +660,4 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 621 | [Market Analysis I](https://leetcode.com/problems/market-analysis-i/) | LeetCode | Medium | 31 Dec 2026 | 10:25 pm |
 | 622 | [Sales Analysis III](https://leetcode.com/problems/sales-analysis-iii/) | LeetCode | Easy | 31 Dec 2026 | 10:26 pm |
 | 623 | [Palindrome String](https://www.geeksforgeeks.org/problems/palindrome-string0817/1?utm=codolio) | GeeksForGeeks | Basic | 31 Dec 2026 | 10:49 pm |
+| 624 | [Split into Sorted Subsequences](https://www.geeksforgeeks.org/problems/split-into-subsequences/1) | GeeksForGeeks | Medium | 01 Jan 2027 | 10:25 am |
