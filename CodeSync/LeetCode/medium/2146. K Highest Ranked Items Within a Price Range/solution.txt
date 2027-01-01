@@ -5,27 +5,28 @@
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2027-01-01T05:08:55.722Z
+ * Synced: 2027-01-01T05:09:08.518Z
  */
 
-}
-                    return 0;
-                    for (int i = 0; i < 4; i++) {
-                        if (a[i] != b[i])
-                            return Integer.compare(a[i], b[i]);
-            new Comparator<int[]>() {
-                public int compare(int[] a, int[] b) {
-        PriorityQueue<int[]> pq = new PriorityQueue<>(
+while (!q.isEmpty()) {
+            int[] cur = q.poll();
 
-        boolean[][] visited = new boolean[m][n];
+            int r = cur[0], c = cur[1], d = cur[2];
 
-        Queue<int[]> q = new LinkedList<>();
+            if (grid[r][c] >= pricing[0] && grid[r][c] <= pricing[1]) {
+                pq.offer(new int[]{d, grid[r][c], r, c});
+            }
 
-        List<List<Integer>> ans = new ArrayList<>();
-    public List<List<Integer>> highestRankedKItems(int[][] grid, int[] pricing, int[] start, int k) {
-        int m = grid.length, n = grid[0].length;
-class Solution {
+            for (int[] a : dir) {
+                int nr = r + a[0];
+                int nc = c + a[1];
 
+                if (nr >= 0 && nr < m && nc >= 0 && nc < n
+                    && !visited[nr][nc] && grid[nr][nc] != 0) {
+
+                    visited[nr][nc] = true;
+                    q.offer(new int[]{nr, nc, d + 1});
                 }
+            }
