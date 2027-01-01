@@ -1,0 +1,14 @@
+/*
+ * Platform: LeetCode
+ * Problem: 215. Kth Largest Element in an Array
+ * URL: https://leetcode.com/problems/kth-largest-element-in-an-array/
+ * Language: Text
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2027-01-01T04:47:04.847Z
+ */
+
+Input: nums = [3,2,1,5,6,4], k = 2
+Output: 5
