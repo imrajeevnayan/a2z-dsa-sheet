@@ -2,12 +2,12 @@
  * Platform: LeetCode
  * Problem: 347. Top K Frequent Elements
  * URL: https://leetcode.com/problems/top-k-frequent-elements/
- * Language: Hash Table
+ * Language: heap (Copy-9n8xbnx1)
  * Difficulty: Medium
  * Topics: Uncategorized
- * Runtime: 2 ms
+ * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-27T17:14:49.645Z
+ * Synced: 2027-01-01T06:13:16.346Z
  */
 
 class Solution {
@@ -19,7 +19,8 @@ class Solution {
         
         // 2. Max-Heap banao (Zyada frequency wala upar rahega)
 
-        PriorityQueue<Integer> pq = new PriorityQueue<>((a, b) -> map.get(b) - map.get(a));
+        PriorityQueue<Integer> pq = new PriorityQueue<>((a, b) -> map.get(b) - map.get
+        (a));
         
         pq.addAll(map.keySet());
 
@@ -28,6 +29,3 @@ class Solution {
         for (int i = 0; i < k; i++) {
             ans[i] = pq.poll();
         }
-        
-        return ans;
-    }
