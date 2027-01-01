@@ -7,12 +7,12 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-01T05:03:27.927Z
+ * Synced: 2027-01-01T05:03:31.653Z
  */
 
 class Solution {
     public int findKthLargest(int[] nums, int k) {
         
     }
-        PriorityQueue pq=new Priorit
+        PriorityQueue pq=new PriorityQueue<>
 }
