@@ -1,35 +1,38 @@
 /*
  * Platform: GeeksforGeeks
  * Problem: 🌟 C++ Solution || Easy Approach and Step by Step Explanation
- * URL: https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1
- * Language: class Solution { public: int findMin(int n, vector<int>& times) { if(n == 1) return times[0]; if(n == 2) return max(times[0], times[1]); if(n == 3) return times[0]+times[1]+times[2]; int choice1 = 2*times[0]+times[n-1]+times[n-2]; int choice2 = times[0]+2*times[1]+times[n-1]; return min(choice1, choice2)+findMin(n-2, times); } int minTime(vector<int>& times) { sort(times.begin(), times.end()); return findMin(times.size(), times); } };
+ * URL: https://www.geeksforgeeks.org/problems/split-into-subsequences/1
+ * Language: class Solution { public: int minDecreasingSub(vector<int>& arr) { multiset<int> st; for (int num : arr) { // Find the smallest element greater than num auto it = st.upper_bound(num); // Extend an existing decreasing subsequence if (it != st.end()) { st.erase(it); } // Update the last element or start a new subsequence st.insert(num); } // Minimum number of decreasing subsequences return st.size(); } };
  * Difficulty: Unknown
- * Topics: Expected Complexities, Topic Tags, Dynamic Programming, Related Articles, Program Bridge Torch Problem
+ * Topics: Expected Complexities, Company Tags Google, Company Tags, Google, Topic Tags, Set, Dynamic Programming, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-30T07:19:57.432Z
+ * Synced: 2027-01-01T04:55:50.782Z
  */
 
 class Solution {
-    public int minTime(int[] times) {
-        Arrays.sort(times);
-        int n = times.length;
-        int ans = 0;
+    public int minDecreasingSub(ArrayList<Integer> arr) {
+        int n = arr.size();
+        int[] dp = new int[n];
+        int len = 0;
 
-        while (n > 3) {
-            int a = times[0];
-            int b = times[1];
-            int y = times[n - 2];
-            int z = times[n - 1];
+        for (int x : arr) {
+            int low = 0, high = len;
 
-            ans += Math.min(a + 2 * b + z, 2 * a + y + z);
-            n -= 2;
+            while (low < high) {
+                int mid = low + (high - low) / 2;
+
+                if (dp[mid] > x)
+                    high = mid;
+                else
+                    low = mid + 1;
+            }
+
+            dp[low] = x;
+
+            if (low == len) len++;
         }
 
-        if (n == 3) ans += times[0] + times[1] + times[2];
-        else if (n == 2) ans += times[1];
-        else if (n == 1) ans += times[0];
-
-        return ans;
+        return len;
     }
 }
