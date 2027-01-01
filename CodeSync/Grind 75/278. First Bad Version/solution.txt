@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 278. First Bad Version
- * URL: https://leetcode.com/problems/first-bad-version/description/?utm=codolio
+ * URL: https://leetcode.com/problems/first-bad-version/
  * Language: Text
  * Difficulty: Easy
- * Topics: Binary Search, Interactive
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-02T19:44:34.105Z
+ * Synced: 2027-01-01T04:41:03.913Z
  */
 
 Input: n = 5, bad = 4
