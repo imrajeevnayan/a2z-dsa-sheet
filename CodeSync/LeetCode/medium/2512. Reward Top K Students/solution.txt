@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-01T05:09:53.579Z
+ * Synced: 2027-01-01T05:09:59.176Z
  */
 
 }
@@ -24,7 +24,7 @@
 
                                      int[] student_id, int k) {
                                      String[] report,
-                                     String[] negative_feedback,
+        String[] negative_feedback,
     public List<Integer> topStudents(String[] positive_feedback,
 class Solution {
 
